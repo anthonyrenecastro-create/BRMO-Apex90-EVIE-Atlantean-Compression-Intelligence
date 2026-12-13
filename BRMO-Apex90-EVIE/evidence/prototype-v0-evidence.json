@@ -1,0 +1,404 @@
+{
+  "prototype": "apex90-prototype-v0",
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-56-generic-x86_64-with-glibc2.39",
+  "header_bytes": 47,
+  "note": "Generated local samples only; no enwik9 download. Times include tracemalloc overhead during compression. zlib-9 shown as a reference control, not a competitor.",
+  "samples": {
+    "synthetic_xml": {
+      "original_bytes": 32897,
+      "sha256": "02546edd81722b79c021d05a54b0c4f88e1932c29c2ae6da40ec22c8d49d3208",
+      "zlib9_bytes": 9685,
+      "configs": {
+        "order0": {
+          "archive_bytes": 19291,
+          "payload_bytes": 19244,
+          "header_bytes": 47,
+          "bits_per_byte_total": 4.6912,
+          "bits_per_byte_payload": 4.6798,
+          "ratio_total": 1.7053,
+          "compress_seconds": 1.6778,
+          "decompress_seconds": 0.2372,
+          "compress_peak_traced_bytes": 99467,
+          "sha256_verified": true
+        },
+        "order1": {
+          "archive_bytes": 12972,
+          "payload_bytes": 12925,
+          "header_bytes": 47,
+          "bits_per_byte_total": 3.1546,
+          "bits_per_byte_payload": 3.1431,
+          "ratio_total": 2.536,
+          "compress_seconds": 0.7852,
+          "decompress_seconds": 0.137,
+          "compress_peak_traced_bytes": 117107,
+          "sha256_verified": true
+        },
+        "order2": {
+          "archive_bytes": 8154,
+          "payload_bytes": 8107,
+          "header_bytes": 47,
+          "bits_per_byte_total": 1.9829,
+          "bits_per_byte_payload": 1.9715,
+          "ratio_total": 4.0345,
+          "compress_seconds": 0.7275,
+          "decompress_seconds": 0.1394,
+          "compress_peak_traced_bytes": 297172,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 7888,
+          "payload_bytes": 7841,
+          "header_bytes": 47,
+          "bits_per_byte_total": 1.9182,
+          "bits_per_byte_payload": 1.9068,
+          "ratio_total": 4.1705,
+          "compress_seconds": 18.0802,
+          "decompress_seconds": 2.9214,
+          "compress_peak_traced_bytes": 297887,
+          "sha256_verified": true
+        },
+        "order2+match": {
+          "archive_bytes": 8328,
+          "payload_bytes": 8281,
+          "header_bytes": 47,
+          "bits_per_byte_total": 2.0252,
+          "bits_per_byte_payload": 2.0138,
+          "ratio_total": 3.9502,
+          "compress_seconds": 1.9972,
+          "decompress_seconds": 0.1629,
+          "compress_peak_traced_bytes": 2217171,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 8165,
+          "payload_bytes": 8118,
+          "header_bytes": 47,
+          "bits_per_byte_total": 1.9856,
+          "bits_per_byte_payload": 1.9742,
+          "ratio_total": 4.029,
+          "compress_seconds": 10.2528,
+          "decompress_seconds": 1.3591,
+          "compress_peak_traced_bytes": 2213797,
+          "sha256_verified": true
+        }
+      }
+    },
+    "repetitive_text": {
+      "original_bytes": 32768,
+      "sha256": "3ad03b0f1ca5d71a0a90589aefe667b163470b067800d42292689d9336fe58b5",
+      "zlib9_bytes": 209,
+      "configs": {
+        "order0": {
+          "archive_bytes": 18530,
+          "payload_bytes": 18483,
+          "header_bytes": 47,
+          "bits_per_byte_total": 4.5239,
+          "bits_per_byte_payload": 4.5125,
+          "ratio_total": 1.7684,
+          "compress_seconds": 0.8756,
+          "decompress_seconds": 0.1285,
+          "compress_peak_traced_bytes": 96541,
+          "sha256_verified": true
+        },
+        "order1": {
+          "archive_bytes": 6073,
+          "payload_bytes": 6026,
+          "header_bytes": 47,
+          "bits_per_byte_total": 1.4827,
+          "bits_per_byte_payload": 1.4712,
+          "ratio_total": 5.3957,
+          "compress_seconds": 0.6449,
+          "decompress_seconds": 0.1081,
+          "compress_peak_traced_bytes": 69737,
+          "sha256_verified": true
+        },
+        "order2": {
+          "archive_bytes": 1772,
+          "payload_bytes": 1725,
+          "header_bytes": 47,
+          "bits_per_byte_total": 0.4326,
+          "bits_per_byte_payload": 0.4211,
+          "ratio_total": 18.4921,
+          "compress_seconds": 0.6735,
+          "decompress_seconds": 0.1193,
+          "compress_peak_traced_bytes": 81368,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 1813,
+          "payload_bytes": 1766,
+          "header_bytes": 47,
+          "bits_per_byte_total": 0.4426,
+          "bits_per_byte_payload": 0.4312,
+          "ratio_total": 18.0739,
+          "compress_seconds": 6.4466,
+          "decompress_seconds": 2.2326,
+          "compress_peak_traced_bytes": 82677,
+          "sha256_verified": true
+        },
+        "order2+match": {
+          "archive_bytes": 174,
+          "payload_bytes": 127,
+          "header_bytes": 47,
+          "bits_per_byte_total": 0.0425,
+          "bits_per_byte_payload": 0.031,
+          "ratio_total": 188.3218,
+          "compress_seconds": 0.5272,
+          "decompress_seconds": 0.0601,
+          "compress_peak_traced_bytes": 1404593,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 173,
+          "payload_bytes": 126,
+          "header_bytes": 47,
+          "bits_per_byte_total": 0.0422,
+          "bits_per_byte_payload": 0.0308,
+          "ratio_total": 189.4104,
+          "compress_seconds": 0.5222,
+          "decompress_seconds": 0.0678,
+          "compress_peak_traced_bytes": 1404609,
+          "sha256_verified": true
+        }
+      }
+    },
+    "random_bytes": {
+      "original_bytes": 8192,
+      "sha256": "d5ef0daa44bab75aa58cdc84868606f1abb638f8ee3537d3634927858d505b16",
+      "zlib9_bytes": 8203,
+      "configs": {
+        "order0": {
+          "archive_bytes": 8465,
+          "payload_bytes": 8418,
+          "header_bytes": 47,
+          "bits_per_byte_total": 8.2666,
+          "bits_per_byte_payload": 8.2207,
+          "ratio_total": 0.9677,
+          "compress_seconds": 0.9277,
+          "decompress_seconds": 0.1689,
+          "compress_peak_traced_bytes": 44855,
+          "sha256_verified": true
+        },
+        "order1": {
+          "archive_bytes": 9240,
+          "payload_bytes": 9193,
+          "header_bytes": 47,
+          "bits_per_byte_total": 9.0234,
+          "bits_per_byte_payload": 8.9775,
+          "ratio_total": 0.8866,
+          "compress_seconds": 0.9917,
+          "decompress_seconds": 0.1796,
+          "compress_peak_traced_bytes": 364426,
+          "sha256_verified": true
+        },
+        "order2": {
+          "archive_bytes": 9301,
+          "payload_bytes": 9254,
+          "header_bytes": 47,
+          "bits_per_byte_total": 9.083,
+          "bits_per_byte_payload": 9.0371,
+          "ratio_total": 0.8808,
+          "compress_seconds": 1.1002,
+          "decompress_seconds": 0.2032,
+          "compress_peak_traced_bytes": 3020912,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 9151,
+          "payload_bytes": 9104,
+          "header_bytes": 47,
+          "bits_per_byte_total": 8.9365,
+          "bits_per_byte_payload": 8.8906,
+          "ratio_total": 0.8952,
+          "compress_seconds": 7.4926,
+          "decompress_seconds": 0.9229,
+          "compress_peak_traced_bytes": 3035652,
+          "sha256_verified": true
+        },
+        "order2+match": {
+          "archive_bytes": 9303,
+          "payload_bytes": 9256,
+          "header_bytes": 47,
+          "bits_per_byte_total": 9.085,
+          "bits_per_byte_payload": 9.0391,
+          "ratio_total": 0.8806,
+          "compress_seconds": 1.1882,
+          "decompress_seconds": 0.2391,
+          "compress_peak_traced_bytes": 4393145,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 9152,
+          "payload_bytes": 9105,
+          "header_bytes": 47,
+          "bits_per_byte_total": 8.9375,
+          "bits_per_byte_payload": 8.8916,
+          "ratio_total": 0.8951,
+          "compress_seconds": 7.8603,
+          "decompress_seconds": 0.9438,
+          "compress_peak_traced_bytes": 4407761,
+          "sha256_verified": true
+        }
+      }
+    },
+    "multilingual_text": {
+      "original_bytes": 16451,
+      "sha256": "ec48d3b93a614b353f2e38d63acba3a54355e42a6d6883cf7dc33f64639256da",
+      "zlib9_bytes": 773,
+      "configs": {
+        "order0": {
+          "archive_bytes": 11474,
+          "payload_bytes": 11427,
+          "header_bytes": 47,
+          "bits_per_byte_total": 5.5797,
+          "bits_per_byte_payload": 5.5569,
+          "ratio_total": 1.4338,
+          "compress_seconds": 0.8619,
+          "decompress_seconds": 0.121,
+          "compress_peak_traced_bytes": 57023,
+          "sha256_verified": true
+        },
+        "order1": {
+          "archive_bytes": 4544,
+          "payload_bytes": 4497,
+          "header_bytes": 47,
+          "bits_per_byte_total": 2.2097,
+          "bits_per_byte_payload": 2.1869,
+          "ratio_total": 3.6204,
+          "compress_seconds": 0.3439,
+          "decompress_seconds": 0.0612,
+          "compress_peak_traced_bytes": 64585,
+          "sha256_verified": true
+        },
+        "order2": {
+          "archive_bytes": 1921,
+          "payload_bytes": 1874,
+          "header_bytes": 47,
+          "bits_per_byte_total": 0.9342,
+          "bits_per_byte_payload": 0.9113,
+          "ratio_total": 8.5638,
+          "compress_seconds": 0.3464,
+          "decompress_seconds": 0.0792,
+          "compress_peak_traced_bytes": 141439,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 1855,
+          "payload_bytes": 1808,
+          "header_bytes": 47,
+          "bits_per_byte_total": 0.9021,
+          "bits_per_byte_payload": 0.8792,
+          "ratio_total": 8.8685,
+          "compress_seconds": 9.2006,
+          "decompress_seconds": 1.3895,
+          "compress_peak_traced_bytes": 147670,
+          "sha256_verified": true
+        },
+        "order2+match": {
+          "archive_bytes": 834,
+          "payload_bytes": 787,
+          "header_bytes": 47,
+          "bits_per_byte_total": 0.4056,
+          "bits_per_byte_payload": 0.3827,
+          "ratio_total": 19.7254,
+          "compress_seconds": 0.4627,
+          "decompress_seconds": 0.0364,
+          "compress_peak_traced_bytes": 855948,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 829,
+          "payload_bytes": 782,
+          "header_bytes": 47,
+          "bits_per_byte_total": 0.4031,
+          "bits_per_byte_payload": 0.3803,
+          "ratio_total": 19.8444,
+          "compress_seconds": 0.5794,
+          "decompress_seconds": 0.0612,
+          "compress_peak_traced_bytes": 855769,
+          "sha256_verified": true
+        }
+      }
+    },
+    "small_text": {
+      "original_bytes": 1000,
+      "sha256": "7d4a1eed8b3ee2a7756b251580bcdde4b343da37f48c2d3c708aab634e48471d",
+      "zlib9_bytes": 115,
+      "configs": {
+        "order0": {
+          "archive_bytes": 614,
+          "payload_bytes": 567,
+          "header_bytes": 47,
+          "bits_per_byte_total": 4.912,
+          "bits_per_byte_payload": 4.536,
+          "ratio_total": 1.6287,
+          "compress_seconds": 0.0184,
+          "decompress_seconds": 0.0038,
+          "compress_peak_traced_bytes": 4846,
+          "sha256_verified": true
+        },
+        "order1": {
+          "archive_bytes": 387,
+          "payload_bytes": 340,
+          "header_bytes": 47,
+          "bits_per_byte_total": 3.096,
+          "bits_per_byte_payload": 2.72,
+          "ratio_total": 2.584,
+          "compress_seconds": 0.0177,
+          "decompress_seconds": 0.0034,
+          "compress_peak_traced_bytes": 13119,
+          "sha256_verified": true
+        },
+        "order2": {
+          "archive_bytes": 241,
+          "payload_bytes": 194,
+          "header_bytes": 47,
+          "bits_per_byte_total": 1.928,
+          "bits_per_byte_payload": 1.552,
+          "ratio_total": 4.1494,
+          "compress_seconds": 0.0196,
+          "decompress_seconds": 0.0038,
+          "compress_peak_traced_bytes": 37343,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 226,
+          "payload_bytes": 179,
+          "header_bytes": 47,
+          "bits_per_byte_total": 1.808,
+          "bits_per_byte_payload": 1.432,
+          "ratio_total": 4.4248,
+          "compress_seconds": 0.1968,
+          "decompress_seconds": 0.0702,
+          "compress_peak_traced_bytes": 40345,
+          "sha256_verified": true
+        },
+        "order2+match": {
+          "archive_bytes": 153,
+          "payload_bytes": 106,
+          "header_bytes": 47,
+          "bits_per_byte_total": 1.224,
+          "bits_per_byte_payload": 0.848,
+          "ratio_total": 6.5359,
+          "compress_seconds": 0.017,
+          "decompress_seconds": 0.0027,
+          "compress_peak_traced_bytes": 82439,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 152,
+          "payload_bytes": 105,
+          "header_bytes": 47,
+          "bits_per_byte_total": 1.216,
+          "bits_per_byte_payload": 0.84,
+          "ratio_total": 6.5789,
+          "compress_seconds": 0.0341,
+          "decompress_seconds": 0.0089,
+          "compress_peak_traced_bytes": 82485,
+          "sha256_verified": true
+        }
+      }
+    }
+  }
+}
