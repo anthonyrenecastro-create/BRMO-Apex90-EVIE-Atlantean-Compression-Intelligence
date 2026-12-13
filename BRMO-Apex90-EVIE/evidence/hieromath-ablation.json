@@ -1,0 +1,1782 @@
+{
+  "experiment": "hieromath-transform-ablation",
+  "date": "2026-12-12",
+  "seed": 20261212,
+  "compressor": "apex90 python prototype, model=order2, match=True",
+  "accounting": "total = full archive bytes; transform header, dictionaries and metadata are inside the archive and also itemized per run",
+  "platform": "Linux-7.0.0-56-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "datasets": {
+    "synthetic_xml_wiki": {
+      "original_bytes": 90381,
+      "sha256": "4527e088db0b08078eb33d05b88143e8bfcbabfd5a6bee993aab0ca5f8135731",
+      "configs": {
+        "baseline_raw": {
+          "archive_bytes": 20366,
+          "total_bytes": 20366,
+          "bpb": 1.8027,
+          "compress_s": 1.6831,
+          "decompress_s": 1.1171,
+          "peak_rss_bytes_process": 24989696,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": null,
+          "delta_vs_baseline_bytes": 0,
+          "delta_vs_baseline_pct": 0.0
+        },
+        "transform_all_off": {
+          "archive_bytes": 20420,
+          "total_bytes": 20420,
+          "bpb": 1.8075,
+          "compress_s": 1.4073,
+          "decompress_s": 1.0963,
+          "peak_rss_bytes_process": 25890816,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90381,
+            "container_bytes": 90424,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 90381,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 90381
+            }
+          },
+          "delta_vs_baseline_bytes": 54,
+          "delta_vs_baseline_pct": 0.265
+        },
+        "markup_only": {
+          "archive_bytes": 20251,
+          "total_bytes": 20251,
+          "bpb": 1.7925,
+          "compress_s": 1.3798,
+          "decompress_s": 1.0038,
+          "peak_rss_bytes_process": 25890816,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90381,
+            "container_bytes": 84838,
+            "header_bytes": 40,
+            "dictionary_bytes": 199,
+            "markup_dict_bytes": 197,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 239,
+            "stream_bytes": 84599,
+            "markup_entries": 21,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 80924,
+              "markup": 1225
+            }
+          },
+          "delta_vs_baseline_bytes": -115,
+          "delta_vs_baseline_pct": -0.565
+        },
+        "words_only": {
+          "archive_bytes": 18511,
+          "total_bytes": 18511,
+          "bpb": 1.6385,
+          "compress_s": 1.2054,
+          "decompress_s": 0.7988,
+          "peak_rss_bytes_process": 25890816,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90381,
+            "container_bytes": 75163,
+            "header_bytes": 40,
+            "dictionary_bytes": 240,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 238,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 280,
+            "stream_bytes": 74883,
+            "markup_entries": 0,
+            "word_entries": 33,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 44219,
+              "word": 7666
+            }
+          },
+          "delta_vs_baseline_bytes": -1855,
+          "delta_vs_baseline_pct": -9.108
+        },
+        "case_only": {
+          "archive_bytes": 20543,
+          "total_bytes": 20543,
+          "bpb": 1.8183,
+          "compress_s": 1.5889,
+          "decompress_s": 0.9418,
+          "peak_rss_bytes_process": 25890816,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90381,
+            "container_bytes": 96340,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 96297,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 81920,
+              "case_word": 1479
+            }
+          },
+          "delta_vs_baseline_bytes": 177,
+          "delta_vs_baseline_pct": 0.869
+        },
+        "numbers_only": {
+          "archive_bytes": 21257,
+          "total_bytes": 21257,
+          "bpb": 1.8815,
+          "compress_s": 1.2527,
+          "decompress_s": 0.6438,
+          "peak_rss_bytes_process": 25964544,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90381,
+            "container_bytes": 90344,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 90301,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 86650,
+              "number": 431,
+              "timestamp": 98
+            }
+          },
+          "delta_vs_baseline_bytes": 891,
+          "delta_vs_baseline_pct": 4.375
+        },
+        "templates_only": {
+          "archive_bytes": 20382,
+          "total_bytes": 20382,
+          "bpb": 1.8041,
+          "compress_s": 0.9669,
+          "decompress_s": 0.6065,
+          "peak_rss_bytes_process": 25985024,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90381,
+            "container_bytes": 88100,
+            "header_bytes": 40,
+            "dictionary_bytes": 116,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 114,
+            "metadata_bytes": 156,
+            "stream_bytes": 87944,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 9,
+            "token_counts": {
+              "literal_bytes": 87311,
+              "template": 211
+            }
+          },
+          "delta_vs_baseline_bytes": 16,
+          "delta_vs_baseline_pct": 0.079
+        },
+        "all": {
+          "archive_bytes": 19293,
+          "total_bytes": 19293,
+          "bpb": 1.7077,
+          "compress_s": 0.8178,
+          "decompress_s": 0.5276,
+          "peak_rss_bytes_process": 25985024,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90381,
+            "container_bytes": 68321,
+            "header_bytes": 40,
+            "dictionary_bytes": 549,
+            "markup_dict_bytes": 197,
+            "word_dict_bytes": 238,
+            "template_dict_bytes": 114,
+            "metadata_bytes": 589,
+            "stream_bytes": 67732,
+            "markup_entries": 21,
+            "word_entries": 33,
+            "template_entries": 9,
+            "token_counts": {
+              "literal_bytes": 26813,
+              "markup": 1225,
+              "case_word": 287,
+              "number": 431,
+              "timestamp": 98,
+              "word": 7666,
+              "template": 211
+            }
+          },
+          "delta_vs_baseline_bytes": -1073,
+          "delta_vs_baseline_pct": -5.269
+        },
+        "all_minus_markup": {
+          "archive_bytes": 19390,
+          "total_bytes": 19390,
+          "bpb": 1.7163,
+          "compress_s": 0.9611,
+          "decompress_s": 0.5788,
+          "peak_rss_bytes_process": 25985024,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90381,
+            "container_bytes": 73907,
+            "header_bytes": 40,
+            "dictionary_bytes": 353,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 238,
+            "template_dict_bytes": 114,
+            "metadata_bytes": 393,
+            "stream_bytes": 73514,
+            "markup_entries": 0,
+            "word_entries": 33,
+            "template_entries": 9,
+            "token_counts": {
+              "literal_bytes": 36270,
+              "case_word": 287,
+              "number": 431,
+              "timestamp": 98,
+              "word": 7666,
+              "template": 211
+            }
+          },
+          "delta_vs_baseline_bytes": -976,
+          "delta_vs_baseline_pct": -4.792
+        },
+        "all_minus_words_case": {
+          "archive_bytes": 21029,
+          "total_bytes": 21029,
+          "bpb": 1.8614,
+          "compress_s": 0.9343,
+          "decompress_s": 0.6769,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90381,
+            "container_bytes": 82434,
+            "header_bytes": 40,
+            "dictionary_bytes": 312,
+            "markup_dict_bytes": 197,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 114,
+            "metadata_bytes": 352,
+            "stream_bytes": 82082,
+            "markup_entries": 21,
+            "word_entries": 0,
+            "template_entries": 9,
+            "token_counts": {
+              "literal_bytes": 74123,
+              "markup": 1225,
+              "number": 431,
+              "timestamp": 98,
+              "template": 211
+            }
+          },
+          "delta_vs_baseline_bytes": 663,
+          "delta_vs_baseline_pct": 3.255
+        },
+        "all_minus_numbers": {
+          "archive_bytes": 18451,
+          "total_bytes": 18451,
+          "bpb": 1.6332,
+          "compress_s": 0.7978,
+          "decompress_s": 0.5066,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90381,
+            "container_bytes": 68401,
+            "header_bytes": 40,
+            "dictionary_bytes": 549,
+            "markup_dict_bytes": 197,
+            "word_dict_bytes": 238,
+            "template_dict_bytes": 114,
+            "metadata_bytes": 589,
+            "stream_bytes": 67812,
+            "markup_entries": 21,
+            "word_entries": 33,
+            "template_entries": 9,
+            "token_counts": {
+              "literal_bytes": 30544,
+              "markup": 1225,
+              "case_word": 287,
+              "word": 7666,
+              "template": 211
+            }
+          },
+          "delta_vs_baseline_bytes": -1915,
+          "delta_vs_baseline_pct": -9.403
+        },
+        "all_minus_templates": {
+          "archive_bytes": 19325,
+          "total_bytes": 19325,
+          "bpb": 1.7105,
+          "compress_s": 0.8249,
+          "decompress_s": 0.6027,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90381,
+            "container_bytes": 70645,
+            "header_bytes": 40,
+            "dictionary_bytes": 436,
+            "markup_dict_bytes": 197,
+            "word_dict_bytes": 238,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 476,
+            "stream_bytes": 70169,
+            "markup_entries": 21,
+            "word_entries": 33,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 29883,
+              "markup": 1225,
+              "case_word": 287,
+              "number": 431,
+              "timestamp": 98,
+              "word": 7666
+            }
+          },
+          "delta_vs_baseline_bytes": -1041,
+          "delta_vs_baseline_pct": -5.111
+        }
+      }
+    },
+    "multilingual": {
+      "original_bytes": 70112,
+      "sha256": "a0c7059a766d3e303e058d454ad66e8904f186454eeecdbcca8f239ea01f8bd9",
+      "configs": {
+        "baseline_raw": {
+          "archive_bytes": 3118,
+          "total_bytes": 3118,
+          "bpb": 0.3558,
+          "compress_s": 0.3728,
+          "decompress_s": 0.3077,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": null,
+          "delta_vs_baseline_bytes": 0,
+          "delta_vs_baseline_pct": 0.0
+        },
+        "transform_all_off": {
+          "archive_bytes": 3181,
+          "total_bytes": 3181,
+          "bpb": 0.363,
+          "compress_s": 0.3863,
+          "decompress_s": 0.2285,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70112,
+            "container_bytes": 70155,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 70112,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 70112
+            }
+          },
+          "delta_vs_baseline_bytes": 63,
+          "delta_vs_baseline_pct": 2.021
+        },
+        "markup_only": {
+          "archive_bytes": 3181,
+          "total_bytes": 3181,
+          "bpb": 0.363,
+          "compress_s": 0.3824,
+          "decompress_s": 0.2265,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70112,
+            "container_bytes": 70155,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 70112,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 70112
+            }
+          },
+          "delta_vs_baseline_bytes": 63,
+          "delta_vs_baseline_pct": 2.021
+        },
+        "words_only": {
+          "archive_bytes": 3268,
+          "total_bytes": 3268,
+          "bpb": 0.3729,
+          "compress_s": 0.4746,
+          "decompress_s": 0.404,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70112,
+            "container_bytes": 64658,
+            "header_bytes": 40,
+            "dictionary_bytes": 110,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 108,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 150,
+            "stream_bytes": 64508,
+            "markup_entries": 0,
+            "word_entries": 14,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 56156,
+              "word": 2088
+            }
+          },
+          "delta_vs_baseline_bytes": 150,
+          "delta_vs_baseline_pct": 4.811
+        },
+        "case_only": {
+          "archive_bytes": 3218,
+          "total_bytes": 3218,
+          "bpb": 0.3672,
+          "compress_s": 0.7042,
+          "decompress_s": 0.5793,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70112,
+            "container_bytes": 72591,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 72548,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 65811,
+              "case_word": 609
+            }
+          },
+          "delta_vs_baseline_bytes": 100,
+          "delta_vs_baseline_pct": 3.207
+        },
+        "numbers_only": {
+          "archive_bytes": 3181,
+          "total_bytes": 3181,
+          "bpb": 0.363,
+          "compress_s": 0.8175,
+          "decompress_s": 0.3836,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70112,
+            "container_bytes": 70155,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 70112,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 70112
+            }
+          },
+          "delta_vs_baseline_bytes": 63,
+          "delta_vs_baseline_pct": 2.021
+        },
+        "templates_only": {
+          "archive_bytes": 3181,
+          "total_bytes": 3181,
+          "bpb": 0.363,
+          "compress_s": 0.6034,
+          "decompress_s": 0.3856,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70112,
+            "container_bytes": 70155,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 70112,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 70112
+            }
+          },
+          "delta_vs_baseline_bytes": 63,
+          "delta_vs_baseline_pct": 2.021
+        },
+        "all": {
+          "archive_bytes": 3268,
+          "total_bytes": 3268,
+          "bpb": 0.3729,
+          "compress_s": 0.5308,
+          "decompress_s": 0.3812,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70112,
+            "container_bytes": 64658,
+            "header_bytes": 40,
+            "dictionary_bytes": 110,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 108,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 150,
+            "stream_bytes": 64508,
+            "markup_entries": 0,
+            "word_entries": 14,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 56156,
+              "word": 2088
+            }
+          },
+          "delta_vs_baseline_bytes": 150,
+          "delta_vs_baseline_pct": 4.811
+        },
+        "all_minus_markup": {
+          "archive_bytes": 3268,
+          "total_bytes": 3268,
+          "bpb": 0.3729,
+          "compress_s": 0.6844,
+          "decompress_s": 0.3209,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70112,
+            "container_bytes": 64658,
+            "header_bytes": 40,
+            "dictionary_bytes": 110,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 108,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 150,
+            "stream_bytes": 64508,
+            "markup_entries": 0,
+            "word_entries": 14,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 56156,
+              "word": 2088
+            }
+          },
+          "delta_vs_baseline_bytes": 150,
+          "delta_vs_baseline_pct": 4.811
+        },
+        "all_minus_words_case": {
+          "archive_bytes": 3181,
+          "total_bytes": 3181,
+          "bpb": 0.363,
+          "compress_s": 0.5742,
+          "decompress_s": 0.3285,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70112,
+            "container_bytes": 70155,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 70112,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 70112
+            }
+          },
+          "delta_vs_baseline_bytes": 63,
+          "delta_vs_baseline_pct": 2.021
+        },
+        "all_minus_numbers": {
+          "archive_bytes": 3268,
+          "total_bytes": 3268,
+          "bpb": 0.3729,
+          "compress_s": 0.5759,
+          "decompress_s": 0.5037,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70112,
+            "container_bytes": 64658,
+            "header_bytes": 40,
+            "dictionary_bytes": 110,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 108,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 150,
+            "stream_bytes": 64508,
+            "markup_entries": 0,
+            "word_entries": 14,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 56156,
+              "word": 2088
+            }
+          },
+          "delta_vs_baseline_bytes": 150,
+          "delta_vs_baseline_pct": 4.811
+        },
+        "all_minus_templates": {
+          "archive_bytes": 3268,
+          "total_bytes": 3268,
+          "bpb": 0.3729,
+          "compress_s": 0.7178,
+          "decompress_s": 0.3823,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70112,
+            "container_bytes": 64658,
+            "header_bytes": 40,
+            "dictionary_bytes": 110,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 108,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 150,
+            "stream_bytes": 64508,
+            "markup_entries": 0,
+            "word_entries": 14,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 56156,
+              "word": 2088
+            }
+          },
+          "delta_vs_baseline_bytes": 150,
+          "delta_vs_baseline_pct": 4.811
+        }
+      }
+    },
+    "repetitive": {
+      "original_bytes": 70000,
+      "sha256": "b0f145488aa4e6b0efe8463d6b965c186a3ae6afbcb2d41d7e4228003df940bd",
+      "configs": {
+        "baseline_raw": {
+          "archive_bytes": 157,
+          "total_bytes": 157,
+          "bpb": 0.0179,
+          "compress_s": 0.3204,
+          "decompress_s": 0.383,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": null,
+          "delta_vs_baseline_bytes": 0,
+          "delta_vs_baseline_pct": 0.0
+        },
+        "transform_all_off": {
+          "archive_bytes": 218,
+          "total_bytes": 218,
+          "bpb": 0.0249,
+          "compress_s": 0.4103,
+          "decompress_s": 0.3914,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70000,
+            "container_bytes": 70043,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 70000,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 70000
+            }
+          },
+          "delta_vs_baseline_bytes": 61,
+          "delta_vs_baseline_pct": 38.854
+        },
+        "markup_only": {
+          "archive_bytes": 219,
+          "total_bytes": 219,
+          "bpb": 0.025,
+          "compress_s": 0.2229,
+          "decompress_s": 0.1923,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70000,
+            "container_bytes": 42240,
+            "header_bytes": 40,
+            "dictionary_bytes": 31,
+            "markup_dict_bytes": 29,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 71,
+            "stream_bytes": 42169,
+            "markup_entries": 4,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "markup": 8434,
+              "literal_bytes": 16867
+            }
+          },
+          "delta_vs_baseline_bytes": 62,
+          "delta_vs_baseline_pct": 39.49
+        },
+        "words_only": {
+          "archive_bytes": 231,
+          "total_bytes": 231,
+          "bpb": 0.0264,
+          "compress_s": 0.383,
+          "decompress_s": 0.2885,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70000,
+            "container_bytes": 68368,
+            "header_bytes": 40,
+            "dictionary_bytes": 15,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 13,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 55,
+            "stream_bytes": 68313,
+            "markup_entries": 0,
+            "word_entries": 2,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 61565,
+              "word": 1687
+            }
+          },
+          "delta_vs_baseline_bytes": 74,
+          "delta_vs_baseline_pct": 47.134
+        },
+        "case_only": {
+          "archive_bytes": 218,
+          "total_bytes": 218,
+          "bpb": 0.0249,
+          "compress_s": 0.5076,
+          "decompress_s": 0.2356,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70000,
+            "container_bytes": 70043,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 70000,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 70000
+            }
+          },
+          "delta_vs_baseline_bytes": 61,
+          "delta_vs_baseline_pct": 38.854
+        },
+        "numbers_only": {
+          "archive_bytes": 229,
+          "total_bytes": 229,
+          "bpb": 0.0262,
+          "compress_s": 0.3716,
+          "decompress_s": 0.2912,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70000,
+            "container_bytes": 69202,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 69159,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 65785,
+              "number": 843
+            }
+          },
+          "delta_vs_baseline_bytes": 72,
+          "delta_vs_baseline_pct": 45.86
+        },
+        "templates_only": {
+          "archive_bytes": 218,
+          "total_bytes": 218,
+          "bpb": 0.0249,
+          "compress_s": 0.3262,
+          "decompress_s": 0.2855,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70000,
+            "container_bytes": 70043,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 70000,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 70000
+            }
+          },
+          "delta_vs_baseline_bytes": 61,
+          "delta_vs_baseline_pct": 38.854
+        },
+        "all": {
+          "archive_bytes": 241,
+          "total_bytes": 241,
+          "bpb": 0.0275,
+          "compress_s": 0.2255,
+          "decompress_s": 0.1826,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70000,
+            "container_bytes": 39724,
+            "header_bytes": 40,
+            "dictionary_bytes": 43,
+            "markup_dict_bytes": 29,
+            "word_dict_bytes": 13,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 83,
+            "stream_bytes": 39641,
+            "markup_entries": 4,
+            "word_entries": 2,
+            "template_entries": 0,
+            "token_counts": {
+              "markup": 8434,
+              "word": 1687,
+              "literal_bytes": 4217,
+              "number": 843
+            }
+          },
+          "delta_vs_baseline_bytes": 84,
+          "delta_vs_baseline_pct": 53.503
+        },
+        "all_minus_markup": {
+          "archive_bytes": 238,
+          "total_bytes": 238,
+          "bpb": 0.0272,
+          "compress_s": 0.387,
+          "decompress_s": 0.283,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70000,
+            "container_bytes": 67527,
+            "header_bytes": 40,
+            "dictionary_bytes": 15,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 13,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 55,
+            "stream_bytes": 67472,
+            "markup_entries": 0,
+            "word_entries": 2,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 57350,
+              "word": 1687,
+              "number": 843
+            }
+          },
+          "delta_vs_baseline_bytes": 81,
+          "delta_vs_baseline_pct": 51.592
+        },
+        "all_minus_words_case": {
+          "archive_bytes": 229,
+          "total_bytes": 229,
+          "bpb": 0.0262,
+          "compress_s": 0.2371,
+          "decompress_s": 0.1903,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70000,
+            "container_bytes": 41399,
+            "header_bytes": 40,
+            "dictionary_bytes": 31,
+            "markup_dict_bytes": 29,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 71,
+            "stream_bytes": 41328,
+            "markup_entries": 4,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "markup": 8434,
+              "literal_bytes": 12652,
+              "number": 843
+            }
+          },
+          "delta_vs_baseline_bytes": 72,
+          "delta_vs_baseline_pct": 45.86
+        },
+        "all_minus_numbers": {
+          "archive_bytes": 230,
+          "total_bytes": 230,
+          "bpb": 0.0263,
+          "compress_s": 0.282,
+          "decompress_s": 0.1363,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70000,
+            "container_bytes": 40565,
+            "header_bytes": 40,
+            "dictionary_bytes": 43,
+            "markup_dict_bytes": 29,
+            "word_dict_bytes": 13,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 83,
+            "stream_bytes": 40482,
+            "markup_entries": 4,
+            "word_entries": 2,
+            "template_entries": 0,
+            "token_counts": {
+              "markup": 8434,
+              "word": 1687,
+              "literal_bytes": 8432
+            }
+          },
+          "delta_vs_baseline_bytes": 73,
+          "delta_vs_baseline_pct": 46.497
+        },
+        "all_minus_templates": {
+          "archive_bytes": 241,
+          "total_bytes": 241,
+          "bpb": 0.0275,
+          "compress_s": 0.2779,
+          "decompress_s": 0.1901,
+          "peak_rss_bytes_process": 26058752,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 70000,
+            "container_bytes": 39724,
+            "header_bytes": 40,
+            "dictionary_bytes": 43,
+            "markup_dict_bytes": 29,
+            "word_dict_bytes": 13,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 83,
+            "stream_bytes": 39641,
+            "markup_entries": 4,
+            "word_entries": 2,
+            "template_entries": 0,
+            "token_counts": {
+              "markup": 8434,
+              "word": 1687,
+              "literal_bytes": 4217,
+              "number": 843
+            }
+          },
+          "delta_vs_baseline_bytes": 84,
+          "delta_vs_baseline_pct": 53.503
+        }
+      }
+    },
+    "random": {
+      "original_bytes": 40000,
+      "sha256": "d955f294b8b5e035bfc230d1af9c140e5403e9433559b95ddabfd70a1ead5287",
+      "configs": {
+        "baseline_raw": {
+          "archive_bytes": 44697,
+          "total_bytes": 44697,
+          "bpb": 8.9394,
+          "compress_s": 2.1019,
+          "decompress_s": 2.2904,
+          "peak_rss_bytes_process": 40173568,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": null,
+          "delta_vs_baseline_bytes": 0,
+          "delta_vs_baseline_pct": 0.0
+        },
+        "transform_all_off": {
+          "archive_bytes": 44796,
+          "total_bytes": 44796,
+          "bpb": 8.9592,
+          "compress_s": 2.1043,
+          "decompress_s": 2.0957,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 40000,
+            "container_bytes": 40191,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 40148,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 40000
+            }
+          },
+          "delta_vs_baseline_bytes": 99,
+          "delta_vs_baseline_pct": 0.221
+        },
+        "markup_only": {
+          "archive_bytes": 44796,
+          "total_bytes": 44796,
+          "bpb": 8.9592,
+          "compress_s": 2.3935,
+          "decompress_s": 2.1261,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 40000,
+            "container_bytes": 40191,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 40148,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 40000
+            }
+          },
+          "delta_vs_baseline_bytes": 99,
+          "delta_vs_baseline_pct": 0.221
+        },
+        "words_only": {
+          "archive_bytes": 44795,
+          "total_bytes": 44795,
+          "bpb": 8.959,
+          "compress_s": 2.195,
+          "decompress_s": 2.3116,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 40000,
+            "container_bytes": 40191,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 40148,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 40000
+            }
+          },
+          "delta_vs_baseline_bytes": 98,
+          "delta_vs_baseline_pct": 0.219
+        },
+        "case_only": {
+          "archive_bytes": 44817,
+          "total_bytes": 44817,
+          "bpb": 8.9634,
+          "compress_s": 2.3784,
+          "decompress_s": 2.0997,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 40000,
+            "container_bytes": 40219,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 40176,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 39972,
+              "case_word": 7
+            }
+          },
+          "delta_vs_baseline_bytes": 120,
+          "delta_vs_baseline_pct": 0.268
+        },
+        "numbers_only": {
+          "archive_bytes": 44845,
+          "total_bytes": 44845,
+          "bpb": 8.969,
+          "compress_s": 2.3122,
+          "decompress_s": 2.5972,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 40000,
+            "container_bytes": 40310,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 40267,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 39886,
+              "number": 55
+            }
+          },
+          "delta_vs_baseline_bytes": 148,
+          "delta_vs_baseline_pct": 0.331
+        },
+        "templates_only": {
+          "archive_bytes": 44796,
+          "total_bytes": 44796,
+          "bpb": 8.9592,
+          "compress_s": 2.278,
+          "decompress_s": 2.2197,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 40000,
+            "container_bytes": 40191,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 40148,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 40000
+            }
+          },
+          "delta_vs_baseline_bytes": 99,
+          "delta_vs_baseline_pct": 0.221
+        },
+        "all": {
+          "archive_bytes": 44866,
+          "total_bytes": 44866,
+          "bpb": 8.9732,
+          "compress_s": 1.5215,
+          "decompress_s": 2.1722,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 40000,
+            "container_bytes": 40338,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 40295,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 39858,
+              "number": 55,
+              "case_word": 7
+            }
+          },
+          "delta_vs_baseline_bytes": 169,
+          "delta_vs_baseline_pct": 0.378
+        },
+        "all_minus_markup": {
+          "archive_bytes": 44866,
+          "total_bytes": 44866,
+          "bpb": 8.9732,
+          "compress_s": 2.232,
+          "decompress_s": 2.1952,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 40000,
+            "container_bytes": 40338,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 40295,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 39858,
+              "number": 55,
+              "case_word": 7
+            }
+          },
+          "delta_vs_baseline_bytes": 169,
+          "delta_vs_baseline_pct": 0.378
+        },
+        "all_minus_words_case": {
+          "archive_bytes": 44845,
+          "total_bytes": 44845,
+          "bpb": 8.969,
+          "compress_s": 2.372,
+          "decompress_s": 2.2919,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 40000,
+            "container_bytes": 40310,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 40267,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 39886,
+              "number": 55
+            }
+          },
+          "delta_vs_baseline_bytes": 148,
+          "delta_vs_baseline_pct": 0.331
+        },
+        "all_minus_numbers": {
+          "archive_bytes": 44816,
+          "total_bytes": 44816,
+          "bpb": 8.9632,
+          "compress_s": 2.1143,
+          "decompress_s": 2.0832,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 40000,
+            "container_bytes": 40219,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 40176,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 39972,
+              "case_word": 7
+            }
+          },
+          "delta_vs_baseline_bytes": 119,
+          "delta_vs_baseline_pct": 0.266
+        },
+        "all_minus_templates": {
+          "archive_bytes": 44865,
+          "total_bytes": 44865,
+          "bpb": 8.973,
+          "compress_s": 2.1259,
+          "decompress_s": 2.0854,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 40000,
+            "container_bytes": 40338,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 40295,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 39858,
+              "number": 55,
+              "case_word": 7
+            }
+          },
+          "delta_vs_baseline_bytes": 168,
+          "delta_vs_baseline_pct": 0.376
+        }
+      }
+    },
+    "real_local_text": {
+      "original_bytes": 90000,
+      "sha256": "cce5012ce88df4513fcfc3026e611740b4972d55820c9a7a57a129c52ea897e7",
+      "configs": {
+        "baseline_raw": {
+          "archive_bytes": 26995,
+          "total_bytes": 26995,
+          "bpb": 2.3996,
+          "compress_s": 1.4728,
+          "decompress_s": 0.9261,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": null,
+          "delta_vs_baseline_bytes": 0,
+          "delta_vs_baseline_pct": 0.0
+        },
+        "transform_all_off": {
+          "archive_bytes": 27049,
+          "total_bytes": 27049,
+          "bpb": 2.4044,
+          "compress_s": 1.0744,
+          "decompress_s": 0.6803,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90000,
+            "container_bytes": 90043,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 90000,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 90000
+            }
+          },
+          "delta_vs_baseline_bytes": 54,
+          "delta_vs_baseline_pct": 0.2
+        },
+        "markup_only": {
+          "archive_bytes": 27049,
+          "total_bytes": 27049,
+          "bpb": 2.4044,
+          "compress_s": 1.0077,
+          "decompress_s": 0.6996,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90000,
+            "container_bytes": 90043,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 90000,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 90000
+            }
+          },
+          "delta_vs_baseline_bytes": 54,
+          "delta_vs_baseline_pct": 0.2
+        },
+        "words_only": {
+          "archive_bytes": 27181,
+          "total_bytes": 27181,
+          "bpb": 2.4161,
+          "compress_s": 1.1889,
+          "decompress_s": 0.6544,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90000,
+            "container_bytes": 83318,
+            "header_bytes": 40,
+            "dictionary_bytes": 2371,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 2369,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 2411,
+            "stream_bytes": 80907,
+            "markup_entries": 0,
+            "word_entries": 273,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 64443,
+              "word": 3873
+            }
+          },
+          "delta_vs_baseline_bytes": 186,
+          "delta_vs_baseline_pct": 0.689
+        },
+        "case_only": {
+          "archive_bytes": 27101,
+          "total_bytes": 27101,
+          "bpb": 2.409,
+          "compress_s": 1.0733,
+          "decompress_s": 1.2017,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90000,
+            "container_bytes": 92763,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 92720,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 86302,
+              "case_word": 680
+            }
+          },
+          "delta_vs_baseline_bytes": 106,
+          "delta_vs_baseline_pct": 0.393
+        },
+        "numbers_only": {
+          "archive_bytes": 27388,
+          "total_bytes": 27388,
+          "bpb": 2.4345,
+          "compress_s": 1.7796,
+          "decompress_s": 1.0141,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90000,
+            "container_bytes": 90582,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 90539,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 89270,
+              "number": 289,
+              "timestamp": 1
+            }
+          },
+          "delta_vs_baseline_bytes": 393,
+          "delta_vs_baseline_pct": 1.456
+        },
+        "templates_only": {
+          "archive_bytes": 27049,
+          "total_bytes": 27049,
+          "bpb": 2.4044,
+          "compress_s": 1.4843,
+          "decompress_s": 0.9912,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90000,
+            "container_bytes": 90043,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 90000,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 90000
+            }
+          },
+          "delta_vs_baseline_bytes": 54,
+          "delta_vs_baseline_pct": 0.2
+        },
+        "all": {
+          "archive_bytes": 27529,
+          "total_bytes": 27529,
+          "bpb": 2.447,
+          "compress_s": 1.5233,
+          "decompress_s": 1.0091,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90000,
+            "container_bytes": 85377,
+            "header_bytes": 40,
+            "dictionary_bytes": 2371,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 2369,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 2411,
+            "stream_bytes": 82966,
+            "markup_entries": 0,
+            "word_entries": 273,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 61979,
+              "case_word": 380,
+              "number": 289,
+              "word": 3873,
+              "timestamp": 1
+            }
+          },
+          "delta_vs_baseline_bytes": 534,
+          "delta_vs_baseline_pct": 1.978
+        },
+        "all_minus_markup": {
+          "archive_bytes": 27529,
+          "total_bytes": 27529,
+          "bpb": 2.447,
+          "compress_s": 1.5966,
+          "decompress_s": 1.1155,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90000,
+            "container_bytes": 85377,
+            "header_bytes": 40,
+            "dictionary_bytes": 2371,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 2369,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 2411,
+            "stream_bytes": 82966,
+            "markup_entries": 0,
+            "word_entries": 273,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 61979,
+              "case_word": 380,
+              "number": 289,
+              "word": 3873,
+              "timestamp": 1
+            }
+          },
+          "delta_vs_baseline_bytes": 534,
+          "delta_vs_baseline_pct": 1.978
+        },
+        "all_minus_words_case": {
+          "archive_bytes": 27388,
+          "total_bytes": 27388,
+          "bpb": 2.4345,
+          "compress_s": 1.7947,
+          "decompress_s": 1.0636,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90000,
+            "container_bytes": 90582,
+            "header_bytes": 40,
+            "dictionary_bytes": 3,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 1,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 43,
+            "stream_bytes": 90539,
+            "markup_entries": 0,
+            "word_entries": 0,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 89270,
+              "number": 289,
+              "timestamp": 1
+            }
+          },
+          "delta_vs_baseline_bytes": 393,
+          "delta_vs_baseline_pct": 1.456
+        },
+        "all_minus_numbers": {
+          "archive_bytes": 27225,
+          "total_bytes": 27225,
+          "bpb": 2.42,
+          "compress_s": 1.6361,
+          "decompress_s": 1.0891,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90000,
+            "container_bytes": 84838,
+            "header_bytes": 40,
+            "dictionary_bytes": 2371,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 2369,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 2411,
+            "stream_bytes": 82427,
+            "markup_entries": 0,
+            "word_entries": 273,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 62709,
+              "case_word": 380,
+              "word": 3873
+            }
+          },
+          "delta_vs_baseline_bytes": 230,
+          "delta_vs_baseline_pct": 0.852
+        },
+        "all_minus_templates": {
+          "archive_bytes": 27529,
+          "total_bytes": 27529,
+          "bpb": 2.447,
+          "compress_s": 1.5118,
+          "decompress_s": 1.0658,
+          "peak_rss_bytes_process": 41148416,
+          "exact": true,
+          "sha256_ok": true,
+          "transform": {
+            "original_bytes": 90000,
+            "container_bytes": 85377,
+            "header_bytes": 40,
+            "dictionary_bytes": 2371,
+            "markup_dict_bytes": 1,
+            "word_dict_bytes": 2369,
+            "template_dict_bytes": 1,
+            "metadata_bytes": 2411,
+            "stream_bytes": 82966,
+            "markup_entries": 0,
+            "word_entries": 273,
+            "template_entries": 0,
+            "token_counts": {
+              "literal_bytes": 61979,
+              "case_word": 380,
+              "number": 289,
+              "word": 3873,
+              "timestamp": 1
+            }
+          },
+          "delta_vs_baseline_bytes": 534,
+          "delta_vs_baseline_pct": 1.978
+        }
+      }
+    }
+  }
+}

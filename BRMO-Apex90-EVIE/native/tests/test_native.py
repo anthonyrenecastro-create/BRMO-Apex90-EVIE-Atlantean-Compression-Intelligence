@@ -132,12 +132,78 @@ class RoundTripTests(NativeTestCase):
         data = samples()["repetitive"]
         archive = self.compress(data, "--model", "order3", "--match")
         self.assertEqual(archive[:4], b"APX9")
-        self.assertEqual(archive[4], 2)          # format version
+        self.assertEqual(archive[4], 3)          # format version
         self.assertEqual(archive[5], 4)          # order3 model id
         self.assertEqual(archive[6] & 0x01, 1)   # match flag
         length = struct.unpack(">Q", archive[7:15])[0]
         self.assertEqual(length, len(data))
         self.assertEqual(archive[15:47], hashlib.sha256(data).digest())
+
+    def test_bounded_context_pruning_random(self):
+        # 256 KiB of random bytes proliferates order-2/3/word contexts far
+        # past the bounded-table caps. Pruning must trigger, stay within
+        # caps, and reconstruct exactly (encoder/decoder prune in sync).
+        rng = random.Random(99)
+        data = bytes(rng.randrange(256) for _ in range(262144))
+        src = self.write("rand.bin", data)
+        arc = os.path.join(self.tmp.name, "rand.apx")
+        result = self.run_cli("compress", src, arc,
+                              "--model", "mixed", "--match")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        stats = dict(
+            part.split("=", 1) for part in
+            result.stdout.split("(", 1)[1].rstrip(")\n").split(", ")
+            if "=" in part)
+        self.assertGreater(int(stats["prune_events"]), 0)
+        self.assertGreater(int(stats["contexts_evicted"]), 0)
+        self.assertLessEqual(int(stats["order2_contexts"]), 12288)
+        self.assertLessEqual(int(stats["order3_contexts"]), 49152)
+        self.assertLessEqual(int(stats["word_contexts"]), 12288)
+        with open(arc, "rb") as fh:
+            archive = fh.read()
+        result, out = self.decompress(archive)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        with open(out, "rb") as fh:
+            restored = fh.read()
+        self.assertEqual(hashlib.sha256(restored).hexdigest(),
+                         hashlib.sha256(data).hexdigest())
+
+    def test_legacy_v2_mixed_archive_decodes(self):
+        # A v2 mixed archive's coded stream does not depend on context
+        # entry order, so relabeling exercises the legacy unbounded-model
+        # decode path selected by the version byte.
+        data = samples()["xml"]
+        archive = bytearray(self.compress(data, "--model", "mixed",
+                                          "--match"))
+        archive[4] = 2
+        result, out = self.decompress(bytes(archive))
+        self.assertEqual(result.returncode, 0, result.stderr)
+        with open(out, "rb") as fh:
+            self.assertEqual(fh.read(), data)
+
+    def test_streaming_cross_block_match(self):
+        # Small blocks with a repeat spanning many blocks: exercises the
+        # streaming history window and per-block match finder rebuild.
+        rng = random.Random(4242)
+        pattern = b" ".join(
+            rng.choice([b"alpha", b"beta", b"gamma", b"delta", b"epsilon"])
+            for _ in range(800))
+        filler = b" ".join(
+            rng.choice([b"one", b"two", b"three", b"four"])
+            for _ in range(4000))
+        data = pattern + b" " + filler + b" " + pattern
+        archive = self.compress(data, "--model", "mixed", "--match",
+                                "--block-size", "2048")
+        result, out = self.decompress(archive)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        with open(out, "rb") as fh:
+            self.assertEqual(fh.read(), data)
+        arc = self.write("stream.apx", archive)
+        info = self.run_cli("info", arc)
+        self.assertEqual(info.returncode, 0, info.stderr)
+        self.assertIn("version: 3", info.stdout)
+        blocks = int(info.stdout.split("blocks: ")[1].split()[0])
+        self.assertGreater(blocks, 4)
 
     def test_verify_and_info(self):
         data = samples()["multilingual"]
@@ -206,6 +272,11 @@ class MalformedArchiveTests(NativeTestCase):
     def test_forged_digest_rejected(self):
         bad = bytearray(self.archive)
         bad[15] ^= 0xFF
+        self.assert_rejected(bytes(bad))
+
+    def test_forged_payload_length_rejected(self):
+        bad = bytearray(self.archive)
+        bad[HEADER_SIZE + 5:HEADER_SIZE + 9] = struct.pack(">I", 0xFFFFFFFF)
         self.assert_rejected(bytes(bad))
 
     def test_unknown_block_type_rejected(self):

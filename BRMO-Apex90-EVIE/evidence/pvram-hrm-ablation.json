@@ -1,0 +1,530 @@
+{
+  "seed": 20261212,
+  "note": "clean-room adaptations; original E1-E48 spec unavailable, no fidelity claimed",
+  "datasets": {
+    "xml_generated": {
+      "bytes": 16384,
+      "sha256": "7a60f00e1776871b79605b242e03aced2756276ede5211d9af1242673dd9f028",
+      "provenance": "generated seed 20261212"
+    },
+    "multilingual_generated": {
+      "bytes": 16384,
+      "sha256": "94976e9b724d097f82da9ab07b392bb871562084d4a6ed0a8ff868e315c8cea1",
+      "provenance": "generated"
+    },
+    "repetitive_generated": {
+      "bytes": 16384,
+      "sha256": "401a0a44c109aea06aa500fcbf92f9e30e61013b018490dfeef1357c32d34a16",
+      "provenance": "generated"
+    },
+    "random_generated": {
+      "bytes": 8192,
+      "sha256": "6833249c3438bcb30e0e7acd411e680c55bc2c01c8c898054764c0d44ac8214f",
+      "provenance": "generated incompressible"
+    },
+    "real_docs": {
+      "bytes": 16384,
+      "sha256": "46dabea561b5469daa253335b415ab92c06ff73e050310a7002a5653d3f4ad61",
+      "provenance": "local files ['README.md', 'docs/PROTOTYPE_V0.md', 'docs/SOURCE_AUDIT_2026-12-12.md']"
+    },
+    "real_code": {
+      "bytes": 16384,
+      "sha256": "bf31f7f7b001acc14f96bc29083321b6b74b4a2b6219e78b720731fb08742bc7",
+      "provenance": "local files ['src/brmo/apex90.py']"
+    }
+  },
+  "results": {
+    "xml_generated": {
+      "order2": {
+        "bpb": 1.0050955764989282,
+        "archive_bytes": 2128,
+        "runtime_s": 1.1396028949998254,
+        "peak_bytes": 19333120
+      },
+      "order3": {
+        "bpb": 0.7861529994437164,
+        "archive_bytes": 1665,
+        "runtime_s": 1.3233936599999652,
+        "peak_bytes": 19464192
+      },
+      "interp_mix": {
+        "bpb": 1.4906549180483062,
+        "archive_bytes": 3128,
+        "runtime_s": 2.5415702960003728,
+        "peak_bytes": 19595264
+      },
+      "logistic": {
+        "bpb": 0.8006746007929737,
+        "archive_bytes": 1697,
+        "runtime_s": 6.132463137999821,
+        "peak_bytes": 19595264
+      },
+      "recursive": {
+        "bpb": 0.8375845202918059,
+        "archive_bytes": 1781,
+        "runtime_s": 2.705137354999806,
+        "peak_bytes": 19595264
+      },
+      "temperature": {
+        "bpb": 1.4662458719522495,
+        "archive_bytes": 3078,
+        "runtime_s": 2.825366017000306,
+        "peak_bytes": 19595264
+      },
+      "fractal": {
+        "bpb": 1.5342092908373546,
+        "archive_bytes": 3218,
+        "runtime_s": 4.165222150999853,
+        "peak_bytes": 19726336
+      },
+      "diffusion": {
+        "bpb": 1.4912831380355522,
+        "archive_bytes": 3130,
+        "runtime_s": 3.17982003599991,
+        "peak_bytes": 19726336
+      },
+      "semantic": {
+        "bpb": 1.5574743917431835,
+        "archive_bytes": 3250,
+        "runtime_s": 6.297394792999967,
+        "peak_bytes": 21299200
+      },
+      "resource_cap3000": {
+        "bpb": 1.4964169002215002,
+        "archive_bytes": 3140,
+        "runtime_s": 2.4906663809997553,
+        "peak_bytes": 21299200,
+        "policy": {
+          "residents": 331,
+          "candidates": 241,
+          "admissions": 331,
+          "prunes": 0,
+          "rejections": 572
+        }
+      },
+      "all_combined": {
+        "bpb": 0.8429859502704787,
+        "archive_bytes": 1804,
+        "runtime_s": 17.24230215999978,
+        "peak_bytes": 21561344,
+        "policy": {
+          "residents": 331,
+          "candidates": 241,
+          "admissions": 331,
+          "prunes": 0,
+          "rejections": 572
+        }
+      }
+    },
+    "multilingual_generated": {
+      "order2": {
+        "bpb": 0.9663097472749648,
+        "archive_bytes": 2064,
+        "runtime_s": 2.294224548999864,
+        "peak_bytes": 21561344
+      },
+      "order3": {
+        "bpb": 0.5066304927444428,
+        "archive_bytes": 1126,
+        "runtime_s": 2.712865746999796,
+        "peak_bytes": 21561344
+      },
+      "interp_mix": {
+        "bpb": 1.3883308209501293,
+        "archive_bytes": 2911,
+        "runtime_s": 3.98698836199992,
+        "peak_bytes": 21561344
+      },
+      "logistic": {
+        "bpb": 0.5542295493677306,
+        "archive_bytes": 1223,
+        "runtime_s": 9.02642119200027,
+        "peak_bytes": 21561344
+      },
+      "recursive": {
+        "bpb": 0.5709522581404809,
+        "archive_bytes": 1257,
+        "runtime_s": 4.3337410079998335,
+        "peak_bytes": 21561344
+      },
+      "temperature": {
+        "bpb": 1.4290559742458657,
+        "archive_bytes": 2994,
+        "runtime_s": 4.515010230999906,
+        "peak_bytes": 21561344
+      },
+      "fractal": {
+        "bpb": 1.5137958409238872,
+        "archive_bytes": 3169,
+        "runtime_s": 9.037892138999723,
+        "peak_bytes": 21561344
+      },
+      "diffusion": {
+        "bpb": 1.3980661107156755,
+        "archive_bytes": 2931,
+        "runtime_s": 4.890880562999882,
+        "peak_bytes": 21561344
+      },
+      "semantic": {
+        "bpb": 1.4671861866638383,
+        "archive_bytes": 3056,
+        "runtime_s": 6.09040065399995,
+        "peak_bytes": 21561344
+      },
+      "resource_cap3000": {
+        "bpb": 1.4036051845102517,
+        "archive_bytes": 2942,
+        "runtime_s": 4.031614660999821,
+        "peak_bytes": 21561344,
+        "policy": {
+          "residents": 464,
+          "candidates": 3,
+          "admissions": 464,
+          "prunes": 0,
+          "rejections": 467
+        }
+      },
+      "all_combined": {
+        "bpb": 0.6724020938282949,
+        "archive_bytes": 1461,
+        "runtime_s": 23.368432699000095,
+        "peak_bytes": 21954560,
+        "policy": {
+          "residents": 464,
+          "candidates": 3,
+          "admissions": 464,
+          "prunes": 0,
+          "rejections": 467
+        }
+      }
+    },
+    "repetitive_generated": {
+      "order2": {
+        "bpb": 0.5046555934524284,
+        "archive_bytes": 1101,
+        "runtime_s": 0.4448886800000764,
+        "peak_bytes": 21954560
+      },
+      "order3": {
+        "bpb": 0.4349878063960502,
+        "archive_bytes": 947,
+        "runtime_s": 0.749110920000021,
+        "peak_bytes": 21954560
+      },
+      "interp_mix": {
+        "bpb": 0.7827322590503104,
+        "archive_bytes": 1686,
+        "runtime_s": 1.0044692860001305,
+        "peak_bytes": 21954560
+      },
+      "logistic": {
+        "bpb": 0.437281779137334,
+        "archive_bytes": 952,
+        "runtime_s": 2.2035827980002978,
+        "peak_bytes": 21954560
+      },
+      "recursive": {
+        "bpb": 0.4777487526274283,
+        "archive_bytes": 1054,
+        "runtime_s": 1.1700936709999041,
+        "peak_bytes": 21954560
+      },
+      "temperature": {
+        "bpb": 0.78944427510564,
+        "archive_bytes": 1699,
+        "runtime_s": 1.2481380079998416,
+        "peak_bytes": 21954560
+      },
+      "fractal": {
+        "bpb": 0.7521602200405483,
+        "archive_bytes": 1623,
+        "runtime_s": 2.5455588489999172,
+        "peak_bytes": 21954560
+      },
+      "diffusion": {
+        "bpb": 0.7828027587643172,
+        "archive_bytes": 1686,
+        "runtime_s": 1.2443803609999122,
+        "peak_bytes": 21954560
+      },
+      "semantic": {
+        "bpb": 0.7051168871314608,
+        "archive_bytes": 1515,
+        "runtime_s": 4.720548546000373,
+        "peak_bytes": 21954560
+      },
+      "resource_cap3000": {
+        "bpb": 0.7827912761434002,
+        "archive_bytes": 1686,
+        "runtime_s": 1.0486983000000691,
+        "peak_bytes": 21954560,
+        "policy": {
+          "residents": 20,
+          "candidates": 42,
+          "admissions": 20,
+          "prunes": 0,
+          "rejections": 62
+        }
+      },
+      "all_combined": {
+        "bpb": 0.4390659306577066,
+        "archive_bytes": 978,
+        "runtime_s": 9.290869992999887,
+        "peak_bytes": 21954560,
+        "policy": {
+          "residents": 20,
+          "candidates": 42,
+          "admissions": 20,
+          "prunes": 0,
+          "rejections": 62
+        }
+      }
+    },
+    "random_generated": {
+      "order2": {
+        "bpb": 8.857545822557066,
+        "archive_bytes": 9120,
+        "runtime_s": 1.9014429600001677,
+        "peak_bytes": 23265280
+      },
+      "order3": {
+        "bpb": 8.857688635667593,
+        "archive_bytes": 9120,
+        "runtime_s": 2.221239301999958,
+        "peak_bytes": 25759744
+      },
+      "interp_mix": {
+        "bpb": 8.559074104768102,
+        "archive_bytes": 8814,
+        "runtime_s": 2.7183624620001865,
+        "peak_bytes": 25772032
+      },
+      "logistic": {
+        "bpb": 8.07820547328824,
+        "archive_bytes": 8322,
+        "runtime_s": 8.40955375600015,
+        "peak_bytes": 26914816
+      },
+      "recursive": {
+        "bpb": 8.170973134920086,
+        "archive_bytes": 8417,
+        "runtime_s": 3.768248613999731,
+        "peak_bytes": 26914816
+      },
+      "temperature": {
+        "bpb": 8.5640122059071,
+        "archive_bytes": 8819,
+        "runtime_s": 4.729626463000386,
+        "peak_bytes": 26914816
+      },
+      "fractal": {
+        "bpb": 8.454214251176886,
+        "archive_bytes": 8707,
+        "runtime_s": 6.408733419999862,
+        "peak_bytes": 29601792
+      },
+      "diffusion": {
+        "bpb": 8.554265393573152,
+        "archive_bytes": 8809,
+        "runtime_s": 3.770241523000095,
+        "peak_bytes": 29601792
+      },
+      "semantic": {
+        "bpb": 8.518938357116864,
+        "archive_bytes": 8773,
+        "runtime_s": 3.030956651999986,
+        "peak_bytes": 29601792
+      },
+      "resource_cap3000": {
+        "bpb": 8.559057447037853,
+        "archive_bytes": 8814,
+        "runtime_s": 2.7412464679996447,
+        "peak_bytes": 29601792,
+        "policy": {
+          "residents": 2,
+          "candidates": 8188,
+          "admissions": 2,
+          "prunes": 0,
+          "rejections": 8190
+        }
+      },
+      "all_combined": {
+        "bpb": 8.152710652520142,
+        "archive_bytes": 8398,
+        "runtime_s": 23.619822140999986,
+        "peak_bytes": 29995008,
+        "policy": {
+          "residents": 2,
+          "candidates": 8188,
+          "admissions": 2,
+          "prunes": 0,
+          "rejections": 8190
+        }
+      }
+    },
+    "real_docs": {
+      "order2": {
+        "bpb": 3.7339117679806026,
+        "archive_bytes": 7701,
+        "runtime_s": 2.3536790699999983,
+        "peak_bytes": 29995008
+      },
+      "order3": {
+        "bpb": 3.5358123480079815,
+        "archive_bytes": 7277,
+        "runtime_s": 2.7875647859996207,
+        "peak_bytes": 29995008
+      },
+      "interp_mix": {
+        "bpb": 3.6412277694616915,
+        "archive_bytes": 7522,
+        "runtime_s": 4.111884646000362,
+        "peak_bytes": 29995008
+      },
+      "logistic": {
+        "bpb": 3.484349978161719,
+        "archive_bytes": 7181,
+        "runtime_s": 10.145255726000414,
+        "peak_bytes": 29995008
+      },
+      "recursive": {
+        "bpb": 3.478745165850037,
+        "archive_bytes": 7181,
+        "runtime_s": 4.5005752679999205,
+        "peak_bytes": 29995008
+      },
+      "temperature": {
+        "bpb": 3.6404107370717105,
+        "archive_bytes": 7520,
+        "runtime_s": 4.682203208999908,
+        "peak_bytes": 29995008
+      },
+      "fractal": {
+        "bpb": 3.660710865506651,
+        "archive_bytes": 7562,
+        "runtime_s": 8.912098779999724,
+        "peak_bytes": 29995008
+      },
+      "diffusion": {
+        "bpb": 3.662134639626383,
+        "archive_bytes": 7564,
+        "runtime_s": 3.7814729810002063,
+        "peak_bytes": 29995008
+      },
+      "semantic": {
+        "bpb": 3.684209316210825,
+        "archive_bytes": 7595,
+        "runtime_s": 5.6246128560001125,
+        "peak_bytes": 29995008
+      },
+      "resource_cap3000": {
+        "bpb": 3.683905307897581,
+        "archive_bytes": 7609,
+        "runtime_s": 2.869479968000178,
+        "peak_bytes": 29995008,
+        "policy": {
+          "residents": 2307,
+          "candidates": 2590,
+          "admissions": 2307,
+          "prunes": 0,
+          "rejections": 4897
+        }
+      },
+      "all_combined": {
+        "bpb": 3.5067885615898087,
+        "archive_bytes": 7245,
+        "runtime_s": 23.794133346999843,
+        "peak_bytes": 29995008,
+        "policy": {
+          "residents": 2307,
+          "candidates": 2590,
+          "admissions": 2307,
+          "prunes": 0,
+          "rejections": 4897
+        }
+      }
+    },
+    "real_code": {
+      "order2": {
+        "bpb": 2.492371306883185,
+        "archive_bytes": 5169,
+        "runtime_s": 2.198205311000038,
+        "peak_bytes": 29995008
+      },
+      "order3": {
+        "bpb": 2.2380147613985524,
+        "archive_bytes": 4629,
+        "runtime_s": 2.49038891400005,
+        "peak_bytes": 29995008
+      },
+      "interp_mix": {
+        "bpb": 2.5902151934774555,
+        "archive_bytes": 5373,
+        "runtime_s": 3.066360937999889,
+        "peak_bytes": 29995008
+      },
+      "logistic": {
+        "bpb": 2.2191946052759626,
+        "archive_bytes": 4601,
+        "runtime_s": 6.718572906999725,
+        "peak_bytes": 29995008
+      },
+      "recursive": {
+        "bpb": 2.2402709219501524,
+        "archive_bytes": 4654,
+        "runtime_s": 3.1103131350000695,
+        "peak_bytes": 29995008
+      },
+      "temperature": {
+        "bpb": 2.6221434030239172,
+        "archive_bytes": 5437,
+        "runtime_s": 4.036062061999928,
+        "peak_bytes": 29995008
+      },
+      "fractal": {
+        "bpb": 2.6274082602323694,
+        "archive_bytes": 5450,
+        "runtime_s": 8.63270220700042,
+        "peak_bytes": 29995008
+      },
+      "diffusion": {
+        "bpb": 2.6157110515103095,
+        "archive_bytes": 5425,
+        "runtime_s": 4.4095202469998185,
+        "peak_bytes": 29995008
+      },
+      "semantic": {
+        "bpb": 2.6346446503427545,
+        "archive_bytes": 5446,
+        "runtime_s": 5.514763262000088,
+        "peak_bytes": 29995008
+      },
+      "resource_cap3000": {
+        "bpb": 2.6205317628898404,
+        "archive_bytes": 5435,
+        "runtime_s": 2.6998425029996724,
+        "peak_bytes": 29995008,
+        "policy": {
+          "residents": 1620,
+          "candidates": 1296,
+          "admissions": 1620,
+          "prunes": 0,
+          "rejections": 2916
+        }
+      },
+      "all_combined": {
+        "bpb": 2.3109367157942073,
+        "archive_bytes": 4800,
+        "runtime_s": 18.20409337000001,
+        "peak_bytes": 29995008,
+        "policy": {
+          "residents": 1620,
+          "candidates": 1296,
+          "admissions": 1620,
+          "prunes": 0,
+          "rejections": 2916
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1359 @@
+{
+  "engine": "apex90-native-v2",
+  "format_version": 3,
+  "platform": "Linux-7.0.0-56-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "executable_bytes": 101552,
+  "header_bytes": 47,
+  "block_header_bytes": 9,
+  "context_caps": {
+    "order2": 12288,
+    "order3": 49152,
+    "word": 12288
+  },
+  "note": "Generated samples plus real local text/code corpora assembled from the staging tree (disjoint 64 KiB windows, manifest below); no downloads, no enwik9. Archive sizes include the 47-byte header (with SHA-256) and 9-byte block headers. Times are best-of-repeats wall time including process startup and the compressor's streaming decode-verify pass. Peak RSS is the child process ru_maxrss. zlib-9/xz-9 (lzma preset 9) are reference controls only.",
+  "real_corpus": {
+    "assembly": "staging text/code files sorted by relative path, newline-joined; evidence/ and native/BENCHMARKS_NATIVE.md and native/README.md excluded",
+    "total_bytes": 325040,
+    "sha256": "717eaecace7c79fc9f3bff11d6d79f05012c16b1318124fb117a3684278f64a5",
+    "window_bytes": 65536,
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 2882,
+        "sha256": "ca3422f442be8a45a0e95e455cdb2e23dc98a8d30df97aaad3c858b3cc6c8d09"
+      },
+      {
+        "path": "ablations/HIEROMATH.md",
+        "bytes": 2251,
+        "sha256": "6e4d5a1c23e48533f769361335b1c8ad3385c16e09dac5909f76979fb820bdc2"
+      },
+      {
+        "path": "ablations/README.md",
+        "bytes": 128,
+        "sha256": "4d6c92c15066975fb60d539027a0b9b8fb492e668d9de44eed54999233a0173f"
+      },
+      {
+        "path": "ablations/pvram_hrm_ablation.py",
+        "bytes": 8891,
+        "sha256": "815e33bfffe4a3754a3b4d493d72c93314c4c146998c8ee0bc01211f658ad8f2"
+      },
+      {
+        "path": "benchmarks/BENCHMARKS.md",
+        "bytes": 3592,
+        "sha256": "fbedc331550590ad47b951b93b5008ef70857b6004deed6cfe74c9333f7bedfe"
+      },
+      {
+        "path": "benchmarks/ablation_hieromath.py",
+        "bytes": 9412,
+        "sha256": "4c8e0db00ce44095f24ea9bc312e2b5a0ef39d4afe551c83d0edc9693a97c582"
+      },
+      {
+        "path": "benchmarks/benchmark.py",
+        "bytes": 8592,
+        "sha256": "3398973c9f0727c04c9615f6137a958b968d655db334b510dd80612ec86a7617"
+      },
+      {
+        "path": "checkpoints/README.md",
+        "bytes": 149,
+        "sha256": "3bd577a086daf1e38217fb95a7f7e3ee285c692b81c6fa64f611cd4afa3976b3"
+      },
+      {
+        "path": "configs/README.md",
+        "bytes": 149,
+        "sha256": "b7321692ba882a51656374d3612803e7de2bd79d50a49120eadc7a305e580433"
+      },
+      {
+        "path": "docs/HUTTER_RULES_2026-12-12.md",
+        "bytes": 14058,
+        "sha256": "44cda6c5371374f2e80e244cc0f343873793ef3121510cca5c88d3394a6af650"
+      },
+      {
+        "path": "docs/PROTOTYPE_V0.md",
+        "bytes": 6024,
+        "sha256": "9736b17970609ccf7e7636c15bb219ed3c8f9e22405cf49296de91d2484180f1"
+      },
+      {
+        "path": "docs/SOURCE_AUDIT_2026-12-12.md",
+        "bytes": 16029,
+        "sha256": "5a97bb8e14e7a9cb9f1f6ca84de2bee0e5376cb91e14df44553b99417c7d04ca"
+      },
+      {
+        "path": "licenses/README.md",
+        "bytes": 110,
+        "sha256": "9416fd0f091f43f03927d3a317253e125137368223da78c515b8d0145e0c848f"
+      },
+      {
+        "path": "native/apex90_native.cpp",
+        "bytes": 65219,
+        "sha256": "bc333b6df836f8b90fd9e0a47864b8a88c9bde742ba657a4f8612337bf3f8081"
+      },
+      {
+        "path": "native/benchmark_native.py",
+        "bytes": 16662,
+        "sha256": "0882c43be1cd7a167791f209a8d9ead3cc3aa5d200f4b069dca6f1b2b4505f55"
+      },
+      {
+        "path": "native/build.ps1",
+        "bytes": 1432,
+        "sha256": "cd1a03812a7da0b93936910c282ba41d71c7bc0dc108521e1d76162d2226a485"
+      },
+      {
+        "path": "native/build.sh",
+        "bytes": 474,
+        "sha256": "3c716de75e5f8e2442aaea03b50b2ac2d37224192d35d1cb2b3de85f81e66d26"
+      },
+      {
+        "path": "native/tests/test_native.py",
+        "bytes": 11746,
+        "sha256": "1f32b13b3de382404a2e7f51b6ce6076028400ed00f3e73b3906ee8194fed72d"
+      },
+      {
+        "path": "scripts/run_benchmark.ps1",
+        "bytes": 107,
+        "sha256": "693a5a4557883eaa5b0ba4f55fa314b4713d6ae052fc88b4e5097d79048ca202"
+      },
+      {
+        "path": "scripts/run_benchmark.sh",
+        "bytes": 94,
+        "sha256": "4d0e297b52e7651135322c1bdb2ce76f60ae5e548bcce35f1194f5ff2403d9d5"
+      },
+      {
+        "path": "scripts/run_tests.ps1",
+        "bytes": 143,
+        "sha256": "220c8ea62792a4a6f3249c0d90042250c58739ca8caa42a560b0a5a557442fe7"
+      },
+      {
+        "path": "scripts/run_tests.sh",
+        "bytes": 130,
+        "sha256": "10790c388f900452edfd75775522f04c5f4b1e017fbd133fefec080b189b2157"
+      },
+      {
+        "path": "src/atlantean/README.md",
+        "bytes": 183,
+        "sha256": "d2ecee98441ca62b098bb39b1d9ac488f193626d957d30aa507c9e24ee3c89fc"
+      },
+      {
+        "path": "src/brmo/apex90.py",
+        "bytes": 24647,
+        "sha256": "002df29235359c472f8e766177718eed9c0d470974dd59cc29156538c7a41521"
+      },
+      {
+        "path": "src/entropy/README.md",
+        "bytes": 92,
+        "sha256": "6e1958ced32c3f47fa9a76f9eea24016fad8b7c000f622eb00dc89de53adb64d"
+      },
+      {
+        "path": "src/evie/README.md",
+        "bytes": 1023,
+        "sha256": "5f3c2f13fe9c6fff68099674a0bf00f64390e2b5e4945585f02831a2b2ebb38f"
+      },
+      {
+        "path": "src/evie/__init__.py",
+        "bytes": 461,
+        "sha256": "090fd072fa7e772a1f714d0987961c6315df705be7148c037ab6cb15512ea2d2"
+      },
+      {
+        "path": "src/evie/config.py",
+        "bytes": 6241,
+        "sha256": "1c6fdc6276bd5654869d05d74bf62c11e34821fe48bd94fe0888f219eee04310"
+      },
+      {
+        "path": "src/evie/data.py",
+        "bytes": 5380,
+        "sha256": "77e0ba02c76993cf913f032b99745cbf8e94c1344d74fcf3808f7cdb0fc74a36"
+      },
+      {
+        "path": "src/evie/model_numpy.py",
+        "bytes": 5441,
+        "sha256": "28a7aafad7921f0219ef88e6b7dd9075e0ed7af9e739b71192aa293145c92ea1"
+      },
+      {
+        "path": "src/evie/predictor.py",
+        "bytes": 2673,
+        "sha256": "1ab830ac73a7ef6bbb56f2daafeb273291391731ed6601054c97cc7632256359"
+      },
+      {
+        "path": "src/evie/torch_model.py",
+        "bytes": 4523,
+        "sha256": "595c8365a763b965f811bd4c43ad2e6011281e716e5d78bd520159a0074591b8"
+      },
+      {
+        "path": "src/hieromath/README.md",
+        "bytes": 2327,
+        "sha256": "0d5cf1881f67be9bb811ccfa2a3acda07c4738a2095fab4321dffccbcba6991a"
+      },
+      {
+        "path": "src/hieromath/__init__.py",
+        "bytes": 301,
+        "sha256": "8a86bfa5bebed5ad07079e7201a0d6a24bc35cf642c01c4662efb1b23d05eafb"
+      },
+      {
+        "path": "src/hieromath/transform.py",
+        "bytes": 20998,
+        "sha256": "c528911ea359344786d0b5fe92d8892db4dfa25a8f73d556b717c6027e1d7192"
+      },
+      {
+        "path": "src/hrm/README.md",
+        "bytes": 742,
+        "sha256": "01b947519da3e0eebf368dd6f2c8559699d6df2f2c61dfdb4548dafe8978bba0"
+      },
+      {
+        "path": "src/hrm/__init__.py",
+        "bytes": 305,
+        "sha256": "96930a720ca7019818f83f99499a68f0f5c88a421b28504db91c5cc4b371dc2c"
+      },
+      {
+        "path": "src/hrm/ensemble.py",
+        "bytes": 8817,
+        "sha256": "f4a27b20343a576b1b46a94ae2f9ad01b3043e40ca6cf6218e75c0e9125ed2e9"
+      },
+      {
+        "path": "src/hrm/mixer.py",
+        "bytes": 3272,
+        "sha256": "c783ce90f28944627df59263393bea73ff14550b3eaf07aa33e6ae9206ce5220"
+      },
+      {
+        "path": "src/mixer/README.md",
+        "bytes": 135,
+        "sha256": "35c32ce857ab510ce976cd3df90be85ccc1d3407468de508f36b31abd7427bdc"
+      },
+      {
+        "path": "src/packaging/README.md",
+        "bytes": 149,
+        "sha256": "7374ea3f40cb7933bbc79822b9f298f2356ca627f213e7dc06150b6ebed7d41d"
+      },
+      {
+        "path": "src/predictors/README.md",
+        "bytes": 175,
+        "sha256": "05024ee713b1bcd4288241ee8adb9aab413038da4955b60afc30609e11872f52"
+      },
+      {
+        "path": "src/pvram/README.md",
+        "bytes": 1140,
+        "sha256": "38ba7847b5b7c650ae4e5fdf696d1dc2820c013d94914341a59b82632c11ee4a"
+      },
+      {
+        "path": "src/pvram/__init__.py",
+        "bytes": 698,
+        "sha256": "b5eb18ec8c33d3b04f9d6b1c39649f6ebe5b59e59cc8aee974d81d5ec0710c82"
+      },
+      {
+        "path": "src/pvram/dist.py",
+        "bytes": 3061,
+        "sha256": "16a8f2bf7c6a1e70f08b669ed999a3418914db66acdc05f17ec8dafe04ca116a"
+      },
+      {
+        "path": "src/pvram/fractal.py",
+        "bytes": 4411,
+        "sha256": "9147bd6501638dc5df5b9a12a5f34726ec5a0833d49f2572e0dd88ebfc802c7e"
+      },
+      {
+        "path": "src/pvram/recursive.py",
+        "bytes": 1840,
+        "sha256": "c02914c094def63002137eb8d32f09255d5893558643d42c0fffe40e30f5baf3"
+      },
+      {
+        "path": "src/pvram/resource.py",
+        "bytes": 2912,
+        "sha256": "9f894f4b7c5a7f8bd3db2a785be4c9834c15d2436486bd8c090a3211ab7b2b18"
+      },
+      {
+        "path": "src/pvram/semantic.py",
+        "bytes": 3596,
+        "sha256": "d51d59c8c6965f9f0f1f594332b2849537ba40c9bb1564a1b30ed7039d0302e0"
+      },
+      {
+        "path": "src/pvram/temperature.py",
+        "bytes": 2434,
+        "sha256": "987c82803dfb5a636cdb5f622f6b838365466950ab1eef6913f3b5e0d27511e7"
+      },
+      {
+        "path": "src/quadra_spi/README.md",
+        "bytes": 95,
+        "sha256": "07ba18d91377d8ab532eb9ae71fcce9e1d6480c948ae8dc785ac6599690aa196"
+      },
+      {
+        "path": "src/transforms/README.md",
+        "bytes": 834,
+        "sha256": "4f8162fcdb2cbecbb9635caa39dc21a90c1e6fe946718e61158255f0758c1f07"
+      },
+      {
+        "path": "src/transforms/__init__.py",
+        "bytes": 307,
+        "sha256": "e679c2202bc503beeb717289ef373bd721c102d8b8d7e7e05da43e3ea42f3890"
+      },
+      {
+        "path": "src/transforms/pipeline.py",
+        "bytes": 2012,
+        "sha256": "da0a4c47f7aa4261d4e4cbd8edecf94d873d7e4696e1283f16370a8f9d29dd43"
+      },
+      {
+        "path": "tests/test_apex90.py",
+        "bytes": 6933,
+        "sha256": "7e0a1e269879daf05cf1479a66d161c536293d2c4e2d46043c0b777d4eb1585e"
+      },
+      {
+        "path": "tests/test_hieromath.py",
+        "bytes": 6110,
+        "sha256": "864ccd06b5ec997c94183f16efcbd9f91f4bcdde91398f87d6443fa39c608a6f"
+      },
+      {
+        "path": "tests/test_pvram_hrm.py",
+        "bytes": 5720,
+        "sha256": "319217a347b3592d1127d9f331a548ea1ac946a7fc5e0cac89b98600146bf6f1"
+      },
+      {
+        "path": "training/README.md",
+        "bytes": 5978,
+        "sha256": "cbe75e2f27a12fc6e574fd917e76b89459b85fa6c09a02c83d7dcb382d15db10"
+      },
+      {
+        "path": "training/ablation.py",
+        "bytes": 7283,
+        "sha256": "d714a6b0243c5988f89b6e13c55db038359e1c208fdc250ac78d6e82e996125c"
+      },
+      {
+        "path": "training/corpus.py",
+        "bytes": 2291,
+        "sha256": "b4c3ec31709ca4848fab0687d7a6ef0996d83c7fac7ca7e9721f035a1e6b7757"
+      },
+      {
+        "path": "training/test_evie_ce.py",
+        "bytes": 4047,
+        "sha256": "35e7b7eb492a86b9240249ef5b0944488a3f271079b973506673df3eededc81b"
+      },
+      {
+        "path": "training/train.py",
+        "bytes": 6906,
+        "sha256": "1bfd25518c871731c4d207051b46a92c9ba8d439aa36957ec8ffdd3f342825ae"
+      },
+      {
+        "path": "upstream/README.md",
+        "bytes": 211,
+        "sha256": "93e4b380fe4081c735de7c6201c19aa81c44911d05fdd1020559d9b63d11e283"
+      }
+    ]
+  },
+  "samples": {
+    "synthetic_xml": {
+      "original_bytes": 32897,
+      "sha256": "02546edd81722b79c021d05a54b0c4f88e1932c29c2ae6da40ec22c8d49d3208",
+      "configs": {
+        "order3": {
+          "archive_bytes": 7406,
+          "bits_per_byte_total": 1.801,
+          "ratio_total": 4.4419,
+          "compress_seconds_best": 0.0198,
+          "decompress_seconds_best": 0.0111,
+          "compress_peak_rss_kib": 11728,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 520,
+          "order3_contexts": 1573,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 6670,
+          "bits_per_byte_total": 1.622,
+          "ratio_total": 4.9321,
+          "compress_seconds_best": 0.046,
+          "decompress_seconds_best": 0.0546,
+          "compress_peak_rss_kib": 11580,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 520,
+          "order3_contexts": 1573,
+          "word_contexts": 312,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 6621,
+          "bits_per_byte_total": 1.6101,
+          "ratio_total": 4.9686,
+          "compress_seconds_best": 0.0649,
+          "decompress_seconds_best": 0.0231,
+          "compress_peak_rss_kib": 11728,
+          "decompress_peak_rss_kib": 11584,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 520,
+          "order3_contexts": 1573,
+          "word_contexts": 312,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 9685,
+          "bits_per_byte_total": 2.3552,
+          "compress_seconds_best": 0.0025,
+          "compress_peak_rss_kib": 22840,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 8912,
+          "bits_per_byte_total": 2.1672,
+          "compress_seconds_best": 0.0581,
+          "compress_peak_rss_kib": 76896,
+          "sha256_verified": true
+        }
+      },
+      "python_v0": {
+        "order2": {
+          "archive_bytes": 8154,
+          "compress_seconds": 0.7275
+        },
+        "mixed": {
+          "archive_bytes": 7888,
+          "compress_seconds": 18.0802
+        },
+        "mixed+match": {
+          "archive_bytes": 8165,
+          "compress_seconds": 10.2528
+        }
+      }
+    },
+    "repetitive_text": {
+      "original_bytes": 32768,
+      "sha256": "3ad03b0f1ca5d71a0a90589aefe667b163470b067800d42292689d9336fe58b5",
+      "configs": {
+        "order3": {
+          "archive_bytes": 701,
+          "bits_per_byte_total": 0.1711,
+          "ratio_total": 46.7447,
+          "compress_seconds_best": 0.0134,
+          "decompress_seconds_best": 0.0082,
+          "compress_peak_rss_kib": 11488,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 67,
+          "order3_contexts": 84,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 715,
+          "bits_per_byte_total": 0.1746,
+          "ratio_total": 45.8294,
+          "compress_seconds_best": 0.028,
+          "decompress_seconds_best": 0.0154,
+          "compress_peak_rss_kib": 11488,
+          "decompress_peak_rss_kib": 11612,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 67,
+          "order3_contexts": 84,
+          "word_contexts": 57,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 185,
+          "bits_per_byte_total": 0.0452,
+          "ratio_total": 177.1243,
+          "compress_seconds_best": 0.0163,
+          "decompress_seconds_best": 0.0086,
+          "compress_peak_rss_kib": 11584,
+          "decompress_peak_rss_kib": 11500,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 67,
+          "order3_contexts": 84,
+          "word_contexts": 57,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 209,
+          "bits_per_byte_total": 0.051,
+          "compress_seconds_best": 0.0003,
+          "compress_peak_rss_kib": 22984,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 212,
+          "bits_per_byte_total": 0.0518,
+          "compress_seconds_best": 0.0773,
+          "compress_peak_rss_kib": 76900,
+          "sha256_verified": true
+        }
+      },
+      "python_v0": {
+        "order2": {
+          "archive_bytes": 1772,
+          "compress_seconds": 0.6735
+        },
+        "mixed": {
+          "archive_bytes": 1813,
+          "compress_seconds": 6.4466
+        },
+        "mixed+match": {
+          "archive_bytes": 173,
+          "compress_seconds": 0.5222
+        }
+      }
+    },
+    "random_bytes": {
+      "original_bytes": 8192,
+      "sha256": "d5ef0daa44bab75aa58cdc84868606f1abb638f8ee3537d3634927858d505b16",
+      "configs": {
+        "order3": {
+          "archive_bytes": 8248,
+          "bits_per_byte_total": 8.0547,
+          "ratio_total": 0.9932,
+          "compress_seconds_best": 0.0163,
+          "decompress_seconds_best": 0.0544,
+          "compress_peak_rss_kib": 11728,
+          "decompress_peak_rss_kib": 11728,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "order2_contexts": 7692,
+          "order3_contexts": 8189,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 8248,
+          "bits_per_byte_total": 8.0547,
+          "ratio_total": 0.9932,
+          "compress_seconds_best": 0.0523,
+          "decompress_seconds_best": 0.0096,
+          "compress_peak_rss_kib": 11612,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "order2_contexts": 7692,
+          "order3_contexts": 8189,
+          "word_contexts": 4112,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 8248,
+          "bits_per_byte_total": 8.0547,
+          "ratio_total": 0.9932,
+          "compress_seconds_best": 0.0536,
+          "decompress_seconds_best": 0.0096,
+          "compress_peak_rss_kib": 11728,
+          "decompress_peak_rss_kib": 11728,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "order2_contexts": 7692,
+          "order3_contexts": 8189,
+          "word_contexts": 4112,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 8203,
+          "bits_per_byte_total": 8.0107,
+          "compress_seconds_best": 0.0003,
+          "compress_peak_rss_kib": 22984,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 8252,
+          "bits_per_byte_total": 8.0586,
+          "compress_seconds_best": 0.0497,
+          "compress_peak_rss_kib": 76480,
+          "sha256_verified": true
+        }
+      },
+      "python_v0": {
+        "order2": {
+          "archive_bytes": 9301,
+          "compress_seconds": 1.1002
+        },
+        "mixed": {
+          "archive_bytes": 9151,
+          "compress_seconds": 7.4926
+        },
+        "mixed+match": {
+          "archive_bytes": 9152,
+          "compress_seconds": 7.8603
+        }
+      }
+    },
+    "multilingual_text": {
+      "original_bytes": 16451,
+      "sha256": "ec48d3b93a614b353f2e38d63acba3a54355e42a6d6883cf7dc33f64639256da",
+      "configs": {
+        "order3": {
+          "archive_bytes": 1131,
+          "bits_per_byte_total": 0.55,
+          "ratio_total": 14.5455,
+          "compress_seconds_best": 0.012,
+          "decompress_seconds_best": 0.0073,
+          "compress_peak_rss_kib": 11612,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 245,
+          "order3_contexts": 341,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 975,
+          "bits_per_byte_total": 0.4741,
+          "ratio_total": 16.8728,
+          "compress_seconds_best": 0.0277,
+          "decompress_seconds_best": 0.0151,
+          "compress_peak_rss_kib": 11552,
+          "decompress_peak_rss_kib": 11508,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 245,
+          "order3_contexts": 341,
+          "word_contexts": 383,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 853,
+          "bits_per_byte_total": 0.4148,
+          "ratio_total": 19.286,
+          "compress_seconds_best": 0.0204,
+          "decompress_seconds_best": 0.0099,
+          "compress_peak_rss_kib": 11552,
+          "decompress_peak_rss_kib": 11728,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 245,
+          "order3_contexts": 341,
+          "word_contexts": 383,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 773,
+          "bits_per_byte_total": 0.3759,
+          "compress_seconds_best": 0.0003,
+          "compress_peak_rss_kib": 22984,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 816,
+          "bits_per_byte_total": 0.3968,
+          "compress_seconds_best": 0.0745,
+          "compress_peak_rss_kib": 76672,
+          "sha256_verified": true
+        }
+      },
+      "python_v0": {
+        "order2": {
+          "archive_bytes": 1921,
+          "compress_seconds": 0.3464
+        },
+        "mixed": {
+          "archive_bytes": 1855,
+          "compress_seconds": 9.2006
+        },
+        "mixed+match": {
+          "archive_bytes": 829,
+          "compress_seconds": 0.5794
+        }
+      }
+    },
+    "small_text": {
+      "original_bytes": 1000,
+      "sha256": "7d4a1eed8b3ee2a7756b251580bcdde4b343da37f48c2d3c708aab634e48471d",
+      "configs": {
+        "order3": {
+          "archive_bytes": 205,
+          "bits_per_byte_total": 1.64,
+          "ratio_total": 4.878,
+          "compress_seconds_best": 0.0093,
+          "decompress_seconds_best": 0.006,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11552,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 83,
+          "order3_contexts": 111,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 177,
+          "bits_per_byte_total": 1.416,
+          "ratio_total": 5.6497,
+          "compress_seconds_best": 0.0117,
+          "decompress_seconds_best": 0.0069,
+          "compress_peak_rss_kib": 11584,
+          "decompress_peak_rss_kib": 11612,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 83,
+          "order3_contexts": 111,
+          "word_contexts": 80,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 164,
+          "bits_per_byte_total": 1.312,
+          "ratio_total": 6.0976,
+          "compress_seconds_best": 0.0118,
+          "decompress_seconds_best": 0.0066,
+          "compress_peak_rss_kib": 11576,
+          "decompress_peak_rss_kib": 11728,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 83,
+          "order3_contexts": 111,
+          "word_contexts": 80,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 115,
+          "bits_per_byte_total": 0.92,
+          "compress_seconds_best": 0.0001,
+          "compress_peak_rss_kib": 22984,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 180,
+          "bits_per_byte_total": 1.44,
+          "compress_seconds_best": 0.0506,
+          "compress_peak_rss_kib": 76644,
+          "sha256_verified": true
+        }
+      },
+      "python_v0": {
+        "order2": {
+          "archive_bytes": 241,
+          "compress_seconds": 0.0196
+        },
+        "mixed": {
+          "archive_bytes": 226,
+          "compress_seconds": 0.1968
+        },
+        "mixed+match": {
+          "archive_bytes": 152,
+          "compress_seconds": 0.0341
+        }
+      }
+    },
+    "synthetic_xml_1m": {
+      "original_bytes": 1049045,
+      "sha256": "2b2feff899ccc10bd788d3f7c513f35bf0070f4c58ddb6d8d2e6f3beeee32e0d",
+      "configs": {
+        "order3": {
+          "archive_bytes": 177812,
+          "bits_per_byte_total": 1.356,
+          "ratio_total": 5.8997,
+          "compress_seconds_best": 0.3555,
+          "decompress_seconds_best": 0.1816,
+          "compress_peak_rss_kib": 11600,
+          "decompress_peak_rss_kib": 11488,
+          "blocks": 2,
+          "stored_blocks": 0,
+          "order2_contexts": 615,
+          "order3_contexts": 3187,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 176474,
+          "bits_per_byte_total": 1.3458,
+          "ratio_total": 5.9445,
+          "compress_seconds_best": 1.0813,
+          "decompress_seconds_best": 0.5697,
+          "compress_peak_rss_kib": 11648,
+          "decompress_peak_rss_kib": 11728,
+          "blocks": 2,
+          "stored_blocks": 0,
+          "order2_contexts": 615,
+          "order3_contexts": 3187,
+          "word_contexts": 312,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 175035,
+          "bits_per_byte_total": 1.3348,
+          "ratio_total": 5.9933,
+          "compress_seconds_best": 5.313,
+          "decompress_seconds_best": 0.5565,
+          "compress_peak_rss_kib": 16324,
+          "decompress_peak_rss_kib": 11580,
+          "blocks": 2,
+          "stored_blocks": 0,
+          "order2_contexts": 615,
+          "order3_contexts": 3187,
+          "word_contexts": 312,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 274081,
+          "bits_per_byte_total": 2.0901,
+          "compress_seconds_best": 0.182,
+          "compress_peak_rss_kib": 22984,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 225796,
+          "bits_per_byte_total": 1.7219,
+          "compress_seconds_best": 0.8224,
+          "compress_peak_rss_kib": 87476,
+          "sha256_verified": true
+        }
+      }
+    },
+    "repetitive_text_1m": {
+      "original_bytes": 1048576,
+      "sha256": "b6516c0cb687e535d9d3305610c5266bfdb637a2b306721df40db933ad134e6d",
+      "configs": {
+        "order3": {
+          "archive_bytes": 15529,
+          "bits_per_byte_total": 0.1185,
+          "ratio_total": 67.5237,
+          "compress_seconds_best": 0.2004,
+          "decompress_seconds_best": 0.11,
+          "compress_peak_rss_kib": 11612,
+          "decompress_peak_rss_kib": 11728,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 67,
+          "order3_contexts": 84,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 18330,
+          "bits_per_byte_total": 0.1398,
+          "ratio_total": 57.2055,
+          "compress_seconds_best": 0.695,
+          "decompress_seconds_best": 0.3424,
+          "compress_peak_rss_kib": 11404,
+          "decompress_peak_rss_kib": 11584,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 67,
+          "order3_contexts": 84,
+          "word_contexts": 57,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 254,
+          "bits_per_byte_total": 0.0019,
+          "ratio_total": 4128.252,
+          "compress_seconds_best": 0.2185,
+          "decompress_seconds_best": 0.1062,
+          "compress_peak_rss_kib": 15708,
+          "decompress_peak_rss_kib": 11612,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 67,
+          "order3_contexts": 84,
+          "word_contexts": 57,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 3653,
+          "bits_per_byte_total": 0.0279,
+          "compress_seconds_best": 0.0048,
+          "compress_peak_rss_kib": 25948,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 364,
+          "bits_per_byte_total": 0.0028,
+          "compress_seconds_best": 0.0987,
+          "compress_peak_rss_kib": 86836,
+          "sha256_verified": true
+        }
+      }
+    },
+    "random_bytes_256k": {
+      "original_bytes": 262144,
+      "sha256": "cd8525a0e4f874c8beb78c3a1e6771d5bc17b940391fe33225cc6e56fa4c6a5f",
+      "configs": {
+        "order3": {
+          "archive_bytes": 262200,
+          "bits_per_byte_total": 8.0017,
+          "ratio_total": 0.9998,
+          "compress_seconds_best": 0.3737,
+          "decompress_seconds_best": 0.1236,
+          "compress_peak_rss_kib": 16072,
+          "decompress_peak_rss_kib": 12316,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "order2_contexts": 3631,
+          "order3_contexts": 16015,
+          "word_contexts": 0,
+          "prune_events": 24,
+          "contexts_evicted": 479117,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 262200,
+          "bits_per_byte_total": 8.0017,
+          "ratio_total": 0.9998,
+          "compress_seconds_best": 0.9965,
+          "decompress_seconds_best": 0.2192,
+          "compress_peak_rss_kib": 17956,
+          "decompress_peak_rss_kib": 17044,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "order2_contexts": 3631,
+          "order3_contexts": 16015,
+          "word_contexts": 4636,
+          "prune_events": 34,
+          "contexts_evicted": 600675,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 262200,
+          "bits_per_byte_total": 8.0017,
+          "ratio_total": 0.9998,
+          "compress_seconds_best": 1.0618,
+          "decompress_seconds_best": 0.221,
+          "compress_peak_rss_kib": 20104,
+          "decompress_peak_rss_kib": 17248,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "order2_contexts": 3631,
+          "order3_contexts": 16015,
+          "word_contexts": 4636,
+          "prune_events": 34,
+          "contexts_evicted": 600675,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 262230,
+          "bits_per_byte_total": 8.0026,
+          "compress_seconds_best": 0.0094,
+          "compress_peak_rss_kib": 25948,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 262216,
+          "bits_per_byte_total": 8.0022,
+          "compress_seconds_best": 0.193,
+          "compress_peak_rss_kib": 79796,
+          "sha256_verified": true
+        }
+      }
+    },
+    "real_text_code_w1": {
+      "original_bytes": 65536,
+      "sha256": "84b9fb6930e2d945e50e426ed6a1c93253dadff803ec033a438a126348a1c88e",
+      "configs": {
+        "order3": {
+          "archive_bytes": 25780,
+          "bits_per_byte_total": 3.147,
+          "ratio_total": 2.5421,
+          "compress_seconds_best": 0.0492,
+          "decompress_seconds_best": 0.0531,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11596,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2776,
+          "order3_contexts": 10926,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 24421,
+          "bits_per_byte_total": 2.9811,
+          "ratio_total": 2.6836,
+          "compress_seconds_best": 0.2191,
+          "decompress_seconds_best": 0.1118,
+          "compress_peak_rss_kib": 11480,
+          "decompress_peak_rss_kib": 11584,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2776,
+          "order3_contexts": 10926,
+          "word_contexts": 5787,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 23697,
+          "bits_per_byte_total": 2.8927,
+          "ratio_total": 2.7656,
+          "compress_seconds_best": 0.2835,
+          "decompress_seconds_best": 0.1013,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11576,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2776,
+          "order3_contexts": 10926,
+          "word_contexts": 5787,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 24678,
+          "bits_per_byte_total": 3.0125,
+          "compress_seconds_best": 0.0051,
+          "compress_peak_rss_kib": 25948,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 22592,
+          "bits_per_byte_total": 2.7578,
+          "compress_seconds_best": 0.1405,
+          "compress_peak_rss_kib": 77240,
+          "sha256_verified": true
+        }
+      }
+    },
+    "real_text_code_w2": {
+      "original_bytes": 65536,
+      "sha256": "60adc50090886283b86de76f42b6e53a7c5b93cbd5ff4f96fc2a8f46fe44b1f2",
+      "configs": {
+        "order3": {
+          "archive_bytes": 21534,
+          "bits_per_byte_total": 2.6287,
+          "ratio_total": 3.0434,
+          "compress_seconds_best": 0.0406,
+          "decompress_seconds_best": 0.0208,
+          "compress_peak_rss_kib": 11612,
+          "decompress_peak_rss_kib": 11612,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2123,
+          "order3_contexts": 8364,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 20322,
+          "bits_per_byte_total": 2.4807,
+          "ratio_total": 3.2249,
+          "compress_seconds_best": 0.1827,
+          "decompress_seconds_best": 0.0958,
+          "compress_peak_rss_kib": 11580,
+          "decompress_peak_rss_kib": 11728,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2123,
+          "order3_contexts": 8364,
+          "word_contexts": 3940,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 19335,
+          "bits_per_byte_total": 2.3602,
+          "ratio_total": 3.3895,
+          "compress_seconds_best": 0.2453,
+          "decompress_seconds_best": 0.0646,
+          "compress_peak_rss_kib": 11580,
+          "decompress_peak_rss_kib": 11536,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2123,
+          "order3_contexts": 8364,
+          "word_contexts": 3940,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 20518,
+          "bits_per_byte_total": 2.5046,
+          "compress_seconds_best": 0.0067,
+          "compress_peak_rss_kib": 25948,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 19008,
+          "bits_per_byte_total": 2.3203,
+          "compress_seconds_best": 0.1146,
+          "compress_peak_rss_kib": 77244,
+          "sha256_verified": true
+        }
+      }
+    },
+    "real_text_code_w3": {
+      "original_bytes": 65536,
+      "sha256": "e28ec9bf26d97c690bffefe7e36bea47c03dce9526cf694526db8dc021517b73",
+      "configs": {
+        "order3": {
+          "archive_bytes": 19851,
+          "bits_per_byte_total": 2.4232,
+          "ratio_total": 3.3014,
+          "compress_seconds_best": 0.0377,
+          "decompress_seconds_best": 0.0203,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11504,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2026,
+          "order3_contexts": 7589,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 18790,
+          "bits_per_byte_total": 2.2937,
+          "ratio_total": 3.4878,
+          "compress_seconds_best": 0.1495,
+          "decompress_seconds_best": 0.0915,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11584,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2026,
+          "order3_contexts": 7589,
+          "word_contexts": 3168,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 17579,
+          "bits_per_byte_total": 2.1459,
+          "ratio_total": 3.7281,
+          "compress_seconds_best": 0.2136,
+          "decompress_seconds_best": 0.0531,
+          "compress_peak_rss_kib": 11584,
+          "decompress_peak_rss_kib": 11552,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2026,
+          "order3_contexts": 7589,
+          "word_contexts": 3168,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 17778,
+          "bits_per_byte_total": 2.1702,
+          "compress_seconds_best": 0.0093,
+          "compress_peak_rss_kib": 25948,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 16708,
+          "bits_per_byte_total": 2.0396,
+          "compress_seconds_best": 0.0996,
+          "compress_peak_rss_kib": 77216,
+          "sha256_verified": true
+        }
+      }
+    },
+    "real_text_code_w4": {
+      "original_bytes": 65536,
+      "sha256": "a2970d4f71aaa5e5353c8a3785642f2216fe2e7bbea277366af89da1d749ea34",
+      "configs": {
+        "order3": {
+          "archive_bytes": 21698,
+          "bits_per_byte_total": 2.6487,
+          "ratio_total": 3.0204,
+          "compress_seconds_best": 0.0684,
+          "decompress_seconds_best": 0.0211,
+          "compress_peak_rss_kib": 11728,
+          "decompress_peak_rss_kib": 11480,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2022,
+          "order3_contexts": 8192,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 20507,
+          "bits_per_byte_total": 2.5033,
+          "ratio_total": 3.1958,
+          "compress_seconds_best": 0.1787,
+          "decompress_seconds_best": 0.0625,
+          "compress_peak_rss_kib": 11580,
+          "decompress_peak_rss_kib": 11728,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2022,
+          "order3_contexts": 8192,
+          "word_contexts": 3580,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 19566,
+          "bits_per_byte_total": 2.3884,
+          "ratio_total": 3.3495,
+          "compress_seconds_best": 0.2102,
+          "decompress_seconds_best": 0.081,
+          "compress_peak_rss_kib": 11432,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2022,
+          "order3_contexts": 8192,
+          "word_contexts": 3580,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 19994,
+          "bits_per_byte_total": 2.4407,
+          "compress_seconds_best": 0.0099,
+          "compress_peak_rss_kib": 25948,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 18808,
+          "bits_per_byte_total": 2.2959,
+          "compress_seconds_best": 0.1314,
+          "compress_peak_rss_kib": 77152,
+          "sha256_verified": true
+        }
+      }
+    },
+    "real_text_code_w5": {
+      "original_bytes": 62896,
+      "sha256": "c5b8cfe022d6bd93ee1ec5bf240f8ef5d120be0c6ab7b95034b1b08755674590",
+      "configs": {
+        "order3": {
+          "archive_bytes": 20733,
+          "bits_per_byte_total": 2.6371,
+          "ratio_total": 3.0336,
+          "compress_seconds_best": 0.0377,
+          "decompress_seconds_best": 0.0198,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2118,
+          "order3_contexts": 8303,
+          "word_contexts": 0,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 19557,
+          "bits_per_byte_total": 2.4875,
+          "ratio_total": 3.216,
+          "compress_seconds_best": 0.1571,
+          "decompress_seconds_best": 0.0958,
+          "compress_peak_rss_kib": 11612,
+          "decompress_peak_rss_kib": 11444,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2118,
+          "order3_contexts": 8303,
+          "word_contexts": 3885,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 18492,
+          "bits_per_byte_total": 2.3521,
+          "ratio_total": 3.4013,
+          "compress_seconds_best": 0.2065,
+          "decompress_seconds_best": 0.0554,
+          "compress_peak_rss_kib": 11728,
+          "decompress_peak_rss_kib": 11552,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "order2_contexts": 2118,
+          "order3_contexts": 8303,
+          "word_contexts": 3885,
+          "prune_events": 0,
+          "contexts_evicted": 0,
+          "sha256_verified": true
+        }
+      },
+      "references": {
+        "zlib9": {
+          "archive_bytes": 18738,
+          "bits_per_byte_total": 2.3834,
+          "compress_seconds_best": 0.0063,
+          "compress_peak_rss_kib": 25948,
+          "sha256_verified": true
+        },
+        "xz9": {
+          "archive_bytes": 17644,
+          "bits_per_byte_total": 2.2442,
+          "compress_seconds_best": 0.0705,
+          "compress_peak_rss_kib": 77152,
+          "sha256_verified": true
+        }
+      }
+    }
+  }
+}

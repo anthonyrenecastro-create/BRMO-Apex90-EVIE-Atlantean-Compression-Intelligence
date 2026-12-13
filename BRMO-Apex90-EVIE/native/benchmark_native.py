@@ -1,20 +1,29 @@
 #!/usr/bin/env python3
-"""Benchmark apex90-native on generated local samples only. No downloads.
+"""Benchmark apex90-native on generated samples and real local corpora.
 
-Samples are the same deterministic generated samples as the Python v0
-prototype benchmark (benchmarks/benchmark.py), plus larger 1 MiB variants
-for speed. Python v0 comparison numbers are read from
-evidence/prototype-v0-evidence.json when the sample hashes match (those
-times include tracemalloc overhead and are not apples-to-apples).
-zlib-9 is a reference control only.
+No downloads. Generated samples are the deterministic samples from the
+Python v0 prototype benchmark (benchmarks/benchmark.py), plus 1 MiB
+variants. Real corpora are assembled at run time from this staging tree's
+text/code files (docs, src, native, training, tests, benchmarks; evidence
+and this benchmark's own output excluded), concatenated in sorted path
+order with a newline separator, and split into disjoint 64 KiB windows.
+The file manifest (path, bytes, SHA-256) and every window hash are
+recorded in the evidence JSON, so a run is reproducible from the tree.
 
-Writes ../evidence/native-v1-evidence.json and BENCHMARKS_NATIVE.md.
+Configs: order3, mixed, mixed+match, plus zlib-9 and xz-9 (lzma preset 9)
+reference controls. Every cell verifies exact SHA-256 reconstruction.
+Archive sizes include the 47-byte header and 9-byte block headers.
+Compress times include process startup and the compressor's streaming
+decode-verify pass. Peak RSS is child-process ru_maxrss.
+
+Writes ../evidence/native-v2-evidence.json and BENCHMARKS_NATIVE.md.
 Run native/build.sh first.
 """
 from __future__ import annotations
 
 import hashlib
 import json
+import lzma
 import os
 import platform
 import random
@@ -34,16 +43,17 @@ BIN = os.environ.get(
                  else "apex90-native"))
 
 CONFIGS = [
-    ("order2", ["--model", "order2", "--no-match"]),
     ("order3", ["--model", "order3", "--no-match"]),
-    ("mixed2", ["--model", "mixed2", "--no-match"]),
-    ("mixed3", ["--model", "mixed3", "--no-match"]),
     ("mixed", ["--model", "mixed", "--no-match"]),
     ("mixed+match", ["--model", "mixed", "--match"]),
 ]
 
+TEXT_EXTS = {".py", ".md", ".cpp", ".h", ".sh", ".ps1", ".json", ".txt",
+             ".toml", ".yml", ".yaml"}
+
 # Wrapper: time one child run and report its peak RSS (ru_maxrss of
-# terminated children; KiB on Linux, bytes on macOS).
+# terminated children; KiB on Linux, bytes on macOS). Also forwards the
+# child's stdout so compress stats can be parsed.
 WRAPPER = r"""
 import resource, subprocess, sys, time
 start = time.perf_counter()
@@ -51,26 +61,94 @@ result = subprocess.run(sys.argv[1:], capture_output=True)
 elapsed = time.perf_counter() - start
 rss = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
 sys.stdout.write(f"{elapsed:.6f} {rss} {result.returncode}\n")
+sys.stdout.write(result.stdout.decode(errors="replace"))
 sys.stderr.write(result.stderr.decode(errors="replace"))
 """
 
+# Reference compressors run in a child python process so timing/RSS are
+# measured the same way as the native binary.
+REF_WRAPPER = r"""
+import lzma, resource, sys, time, zlib
+kind, src_path, arc_path = sys.argv[1], sys.argv[2], sys.argv[3]
+data = open(src_path, "rb").read()
+start = time.perf_counter()
+if kind == "zlib9":
+    archive = zlib.compress(data, 9)
+else:
+    archive = lzma.compress(data, preset=9)
+elapsed = time.perf_counter() - start
+open(arc_path, "wb").write(archive)
+rss = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+sys.stdout.write(f"{elapsed:.6f} {rss} 0\n")
+"""
 
-def run_timed(args, repeats):
+
+def run_timed(argv, repeats):
     best = None
     peak_rss = 0
+    stdout = ""
     for _ in range(repeats):
-        result = subprocess.run([sys.executable, "-c", WRAPPER, BIN, *args],
+        result = subprocess.run([sys.executable, "-c", WRAPPER, *argv],
                                 capture_output=True, text=True)
-        elapsed_s, rss_s, rc_s = result.stdout.split()
+        first, _, rest = result.stdout.partition("\n")
+        elapsed_s, rss_s, rc_s = first.split()
         if int(rc_s) != 0:
-            raise RuntimeError(f"{args} failed: {result.stderr}")
+            raise RuntimeError(f"{argv} failed: {result.stderr}")
         elapsed = float(elapsed_s)
         rss = int(rss_s)
         if sys.platform == "darwin":
             rss //= 1024
         peak_rss = max(peak_rss, rss)
         best = elapsed if best is None else min(best, elapsed)
-    return best, peak_rss
+        stdout = rest
+    return best, peak_rss, stdout
+
+
+def parse_stats(stdout):
+    stats = {}
+    if "(" in stdout:
+        for part in stdout.split("(", 1)[1].rstrip(")\n").split(", "):
+            if "=" in part:
+                key, value = part.split("=", 1)
+                if value.isdigit():
+                    stats[key] = int(value)
+    return stats
+
+
+def bench_reference(kind, data, repeats, tmp, name):
+    src = os.path.join(tmp, name + ".bin")
+    arc = os.path.join(tmp, name + "." + kind)
+    best = None
+    peak_rss = 0
+    for _ in range(repeats):
+        result = subprocess.run(
+            [sys.executable, "-c", REF_WRAPPER, kind, src, arc],
+            capture_output=True, text=True)
+        elapsed_s, rss_s, rc_s = result.stdout.split()
+        if int(rc_s) != 0:
+            raise RuntimeError(f"{kind} failed: {result.stderr}")
+        rss = int(rss_s)
+        if sys.platform == "darwin":
+            rss //= 1024
+        peak_rss = max(peak_rss, rss)
+        elapsed = float(elapsed_s)
+        best = elapsed if best is None else min(best, elapsed)
+    with open(arc, "rb") as fh:
+        archive = fh.read()
+    restored = (zlib.decompress(archive) if kind == "zlib9"
+                else lzma.decompress(archive))
+    verified = (restored == data and
+                hashlib.sha256(restored).digest() ==
+                hashlib.sha256(data).digest())
+    assert verified, (name, kind)
+    return {
+        "archive_bytes": len(archive),
+        "bits_per_byte_total": round(8 * len(archive) / len(data), 4)
+        if data else 0,
+        "compress_seconds_best": round(best, 4),
+        "compress_peak_rss_kib": peak_rss,
+        "sha256_verified": verified,
+    }
 
 
 def bench_sample(name, data, repeats, tmp):
@@ -80,25 +158,27 @@ def bench_sample(name, data, repeats, tmp):
     entry = {
         "original_bytes": len(data),
         "sha256": hashlib.sha256(data).hexdigest(),
-        "zlib9_bytes": len(zlib.compress(data, 9)),
         "configs": {},
+        "references": {},
     }
+    for kind in ("zlib9", "xz9"):
+        entry["references"][kind] = bench_reference(
+            kind, data, repeats, tmp, name)
     for config_name, opts in CONFIGS:
         arc = os.path.join(tmp, name + ".apx")
         out = os.path.join(tmp, name + ".out")
-        compress_s, compress_rss = run_timed(
-            ["compress", src, arc, *opts], repeats)
+        compress_s, compress_rss, stdout = run_timed(
+            [BIN, "compress", src, arc, *opts], repeats)
         with open(arc, "rb") as fh:
             archive = fh.read()
-        decompress_s, decompress_rss = run_timed(
-            ["decompress", arc, out], repeats)
+        decompress_s, decompress_rss, _ = run_timed(
+            [BIN, "decompress", arc, out], repeats)
         with open(out, "rb") as fh:
             restored = fh.read()
         verified = (restored == data and
                     hashlib.sha256(restored).digest() ==
                     hashlib.sha256(data).digest())
         assert verified, (name, config_name)
-        # Stored blocks: type byte 0 at each block header.
         stored_blocks = 0
         blocks = 0
         pos = 47
@@ -111,6 +191,7 @@ def bench_sample(name, data, repeats, tmp):
             blocks += 1
             covered += block_len
             pos += 9 + payload_len
+        stats = parse_stats(stdout)
         entry["configs"][config_name] = {
             "archive_bytes": len(archive),
             "bits_per_byte_total": round(8 * len(archive) / len(data), 4)
@@ -122,14 +203,51 @@ def bench_sample(name, data, repeats, tmp):
             "decompress_peak_rss_kib": decompress_rss,
             "blocks": blocks,
             "stored_blocks": stored_blocks,
+            "order2_contexts": stats.get("order2_contexts"),
+            "order3_contexts": stats.get("order3_contexts"),
+            "word_contexts": stats.get("word_contexts"),
+            "prune_events": stats.get("prune_events"),
+            "contexts_evicted": stats.get("contexts_evicted"),
             "sha256_verified": verified,
         }
         r = entry["configs"][config_name]
         print(f"{name:22s} {config_name:12s} {len(data):8d} -> "
               f"{len(archive):8d} bytes ({r['bits_per_byte_total']:.3f} bpb, "
               f"{compress_s * 1000:.1f} ms compress, "
-              f"{decompress_s * 1000:.1f} ms decompress)")
+              f"{decompress_s * 1000:.1f} ms decompress, "
+              f"RSS {compress_rss}/{decompress_rss} KiB)")
+    for kind, r in entry["references"].items():
+        print(f"{name:22s} {kind:12s} {len(data):8d} -> "
+              f"{r['archive_bytes']:8d} bytes "
+              f"({r['bits_per_byte_total']:.3f} bpb, "
+              f"{r['compress_seconds_best'] * 1000:.1f} ms compress)")
     return entry
+
+
+def assemble_real_corpus():
+    """Concatenate staging text/code files in sorted path order."""
+    manifest = []
+    parts = []
+    for dirpath, dirnames, filenames in os.walk(ROOT):
+        dirnames[:] = sorted(d for d in dirnames if d != "evidence")
+        for filename in sorted(filenames):
+            path = os.path.join(dirpath, filename)
+            rel = os.path.relpath(path, ROOT)
+            if os.path.splitext(filename)[1] not in TEXT_EXTS:
+                continue
+            if rel in (os.path.join("native", "BENCHMARKS_NATIVE.md"),
+                       os.path.join("native", "README.md")):
+                continue  # benchmark output docs; keep corpus stable
+            with open(path, "rb") as fh:
+                data = fh.read()
+            manifest.append({
+                "path": rel,
+                "bytes": len(data),
+                "sha256": hashlib.sha256(data).hexdigest(),
+            })
+            parts.append(data)
+    corpus = b"\n".join(parts)
+    return corpus, manifest
 
 
 def main() -> int:
@@ -138,38 +256,55 @@ def main() -> int:
               file=sys.stderr)
         return 1
     samples = pybench.make_samples()
+    rng = random.Random(99)
     large = {
         "synthetic_xml_1m": pybench.synthetic_xml(1 << 20),
         "repetitive_text_1m": pybench.repetitive_text(1 << 20),
-        "random_bytes_256k": bytes(
-            random.Random(99).randrange(256) for _ in range(1 << 18)),
+        "random_bytes_256k": bytes(rng.randrange(256)
+                                   for _ in range(1 << 18)),
     }
-    # Fix random generation: one RNG stream, not reseeded per byte.
-    rng = random.Random(99)
-    large["random_bytes_256k"] = bytes(rng.randrange(256)
-                                       for _ in range(1 << 18))
+    corpus, manifest = assemble_real_corpus()
+    window = 65536
+    real = {}
+    for i in range(0, len(corpus), window):
+        real[f"real_text_code_w{i // window + 1}"] = corpus[i:i + window]
 
     evidence = {
-        "engine": "apex90-native-v1",
-        "format_version": 2,
+        "engine": "apex90-native-v2",
+        "format_version": 3,
         "platform": platform.platform(),
         "python": sys.version.split()[0],
         "executable_bytes": os.path.getsize(BIN),
         "header_bytes": 47,
         "block_header_bytes": 9,
-        "note": ("Generated local samples only; no enwik9 download. "
+        "context_caps": {"order2": 12288, "order3": 49152, "word": 12288},
+        "note": ("Generated samples plus real local text/code corpora "
+                 "assembled from the staging tree (disjoint 64 KiB "
+                 "windows, manifest below); no downloads, no enwik9. "
                  "Archive sizes include the 47-byte header (with SHA-256) "
                  "and 9-byte block headers. Times are best-of-repeats "
-                 "wall time including process startup and the compressor's "
-                 "internal round-trip self-check. Peak RSS is the child "
-                 "process ru_maxrss. zlib-9 is a reference control only."),
+                 "wall time including process startup and the "
+                 "compressor's streaming decode-verify pass. Peak RSS is "
+                 "the child process ru_maxrss. zlib-9/xz-9 (lzma preset "
+                 "9) are reference controls only."),
+        "real_corpus": {
+            "assembly": ("staging text/code files sorted by relative path, "
+                         "newline-joined; evidence/ and "
+                         "native/BENCHMARKS_NATIVE.md and native/README.md excluded"),
+            "total_bytes": len(corpus),
+            "sha256": hashlib.sha256(corpus).hexdigest(),
+            "window_bytes": window,
+            "files": manifest,
+        },
         "samples": {},
     }
     with tempfile.TemporaryDirectory() as tmp:
         for name, data in samples.items():
-            evidence["samples"][name] = bench_sample(name, data, 5, tmp)
-        for name, data in large.items():
             evidence["samples"][name] = bench_sample(name, data, 3, tmp)
+        for name, data in large.items():
+            evidence["samples"][name] = bench_sample(name, data, 2, tmp)
+        for name, data in real.items():
+            evidence["samples"][name] = bench_sample(name, data, 2, tmp)
 
     # Python v0 comparison from recorded evidence, hash-checked.
     py_evidence_path = os.path.join(ROOT, "evidence",
@@ -191,35 +326,42 @@ def main() -> int:
                 if cfg in py["configs"]
             }
 
-    evidence_path = os.path.join(ROOT, "evidence", "native-v1-evidence.json")
+    evidence_path = os.path.join(ROOT, "evidence", "native-v2-evidence.json")
     with open(evidence_path, "w", encoding="utf-8") as fh:
         json.dump(evidence, fh, indent=2)
         fh.write("\n")
 
     lines = [
-        "# Apex90 native v1 — benchmark evidence",
+        "# Apex90 native v2 — benchmark evidence",
         "",
         f"C++17 single executable ({evidence['executable_bytes']} bytes) on "
-        f"{evidence['platform']}. Generated local samples only; no enwik9 "
-        "download. Archive sizes include the 47-byte header (magic, "
-        "version, model, flags, original length, SHA-256) and 9-byte "
-        "block headers; bpb is bits per original byte on the total "
-        "archive. Times are best-of-repeats wall time including process "
-        "startup and the compressor's internal exact round-trip "
-        "self-check. Peak RSS is child-process ru_maxrss. zlib-9 is a "
-        "reference control only. Python v0 sizes/times are from "
-        "`evidence/prototype-v0-evidence.json` (hash-matched samples; "
-        "Python times include tracemalloc overhead, not apples-to-apples).",
+        f"{evidence['platform']}. Generated samples plus real local "
+        "text/code corpora assembled from the staging tree (disjoint "
+        "64 KiB windows; file manifest and hashes in "
+        "`evidence/native-v2-evidence.json`); no downloads, no enwik9. "
+        "Archive sizes include the 47-byte header (magic, version, model, "
+        "flags, original length, SHA-256) and 9-byte block headers; bpb "
+        "is bits per original byte on the total archive. Times are "
+        "best-of-repeats wall time including process startup and the "
+        "compressor's streaming decode-verify pass. Peak RSS is "
+        "child-process ru_maxrss. zlib-9/xz-9 (lzma preset 9) are "
+        "reference controls only. Context tables are bounded "
+        "(order2/order3/word caps 12288/49152/12288) with deterministic "
+        "renormalization/pruning; prune counts are per compress run.",
+        "",
+        f"Real corpus: {len(corpus)} bytes, "
+        f"{len(manifest)} files, SHA-256 "
+        f"`{evidence['real_corpus']['sha256']}`.",
         "",
     ]
     for name, entry in evidence["samples"].items():
         lines.append(f"## {name} — {entry['original_bytes']} bytes "
-                     f"(zlib-9 reference: {entry['zlib9_bytes']} bytes)")
+                     f"(SHA-256 `{entry['sha256'][:16]}…`)")
         lines.append("")
         lines.append("| Config | Archive | bpb | Compress ms | "
-                     "Decompress ms | Peak RSS KiB (c/d) | Stored blocks | "
-                     "SHA-256 |")
-        lines.append("|---|---:|---:|---:|---:|---:|---:|:--:|")
+                     "Decompress ms | Peak RSS KiB (c/d) | Stored | "
+                     "Prunes | SHA-256 |")
+        lines.append("|---|---:|---:|---:|---:|---:|---:|---:|:--:|")
         for config_name, r in entry["configs"].items():
             lines.append(
                 f"| {config_name} | {r['archive_bytes']} | "
@@ -229,6 +371,15 @@ def main() -> int:
                 f"{r['compress_peak_rss_kib']} / "
                 f"{r['decompress_peak_rss_kib']} | "
                 f"{r['stored_blocks']}/{r['blocks']} | "
+                f"{r['prune_events']} | "
+                f"{'OK' if r['sha256_verified'] else 'FAIL'} |")
+        for kind, r in entry["references"].items():
+            label = "zlib-9" if kind == "zlib9" else "xz-9"
+            lines.append(
+                f"| {label} (ref) | {r['archive_bytes']} | "
+                f"{r['bits_per_byte_total']:.3f} | "
+                f"{r['compress_seconds_best'] * 1000:.1f} | — | "
+                f"{r['compress_peak_rss_kib']} / — | — | — | "
                 f"{'OK' if r['sha256_verified'] else 'FAIL'} |")
         if "python_v0" in entry:
             py = entry["python_v0"]
@@ -243,7 +394,7 @@ def main() -> int:
     with open(os.path.join(HERE, "BENCHMARKS_NATIVE.md"), "w",
               encoding="utf-8") as fh:
         fh.write("\n".join(lines))
-    print("wrote evidence/native-v1-evidence.json and "
+    print("wrote evidence/native-v2-evidence.json and "
           "native/BENCHMARKS_NATIVE.md")
     return 0
 
