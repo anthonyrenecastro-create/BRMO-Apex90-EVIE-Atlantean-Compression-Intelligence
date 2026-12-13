@@ -1,0 +1,86 @@
+[
+  {
+    "mode": "lru",
+    "seed": 17,
+    "trace_reads": 240,
+    "p50_ms": 0.06514799952128669,
+    "p95_ms": 0.9282450000682729,
+    "controller_ms": 0.0,
+    "disagreements": 0,
+    "fallbacks": 0,
+    "used_payload_bytes": {
+      "ram": 49152,
+      "disk": 74267,
+      "gpu": 0
+    },
+    "peak_payload_bytes": {
+      "ram": 49152,
+      "disk": 99023,
+      "gpu": 0
+    },
+    "logical_bytes": 196608,
+    "reads": 240,
+    "fast_hits": 157,
+    "disk_reads": 83,
+    "rebuilds": 0,
+    "moves": 160,
+    "audit_failures": 0,
+    "integrity_failures": 0
+  },
+  {
+    "mode": "shadow",
+    "seed": 17,
+    "trace_reads": 240,
+    "p50_ms": 0.28348600017125136,
+    "p95_ms": 1.1403250000512344,
+    "controller_ms": 46.62532700331212,
+    "disagreements": 91,
+    "fallbacks": 0,
+    "used_payload_bytes": {
+      "ram": 49152,
+      "disk": 74267,
+      "gpu": 0
+    },
+    "peak_payload_bytes": {
+      "ram": 49152,
+      "disk": 99023,
+      "gpu": 0
+    },
+    "logical_bytes": 196608,
+    "reads": 240,
+    "fast_hits": 157,
+    "disk_reads": 83,
+    "rebuilds": 0,
+    "moves": 160,
+    "audit_failures": 0,
+    "integrity_failures": 0
+  },
+  {
+    "mode": "field",
+    "seed": 17,
+    "trace_reads": 240,
+    "p50_ms": 0.27948049955739407,
+    "p95_ms": 1.2435700000423822,
+    "controller_ms": 44.735440005752025,
+    "disagreements": 89,
+    "fallbacks": 0,
+    "used_payload_bytes": {
+      "ram": 49152,
+      "disk": 82399,
+      "gpu": 0
+    },
+    "peak_payload_bytes": {
+      "ram": 49152,
+      "disk": 99023,
+      "gpu": 0
+    },
+    "logical_bytes": 196608,
+    "reads": 240,
+    "fast_hits": 152,
+    "disk_reads": 88,
+    "rebuilds": 0,
+    "moves": 170,
+    "audit_failures": 0,
+    "integrity_failures": 0
+  }
+]

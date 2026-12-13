@@ -1,0 +1,128 @@
+{
+  "scope": "single synthetic smoke checkpoint, CPU, three repeats, includes local BlackBox recording; not a performance guarantee",
+  "torch": "2.10.0+cpu",
+  "parameters": 426752,
+  "results": [
+    {
+      "mode": "baseline",
+      "greedy_token_parity": true,
+      "runs": 3,
+      "generated_tokens": 12,
+      "median_wall_ms": 18.886,
+      "cache_stats": {},
+      "field_advisory_steps": 0
+    },
+    {
+      "mode": "ram",
+      "greedy_token_parity": true,
+      "runs": 3,
+      "generated_tokens": 12,
+      "median_wall_ms": 232.212,
+      "cache_stats": {
+        "used_payload_bytes": {
+          "ram": 106752,
+          "disk": 0,
+          "gpu": 0
+        },
+        "peak_payload_bytes": {
+          "ram": 106752,
+          "disk": 0,
+          "gpu": 0
+        },
+        "logical_bytes": 106752,
+        "reads": 102,
+        "fast_hits": 102,
+        "disk_reads": 0,
+        "rebuilds": 0,
+        "moves": 0,
+        "audit_failures": 0,
+        "integrity_failures": 0
+      },
+      "field_advisory_steps": 0
+    },
+    {
+      "mode": "disk",
+      "greedy_token_parity": true,
+      "runs": 3,
+      "generated_tokens": 12,
+      "median_wall_ms": 379.888,
+      "cache_stats": {
+        "used_payload_bytes": {
+          "ram": 0,
+          "disk": 82638,
+          "gpu": 0
+        },
+        "peak_payload_bytes": {
+          "ram": 0,
+          "disk": 82638,
+          "gpu": 0
+        },
+        "logical_bytes": 106752,
+        "reads": 102,
+        "fast_hits": 0,
+        "disk_reads": 102,
+        "rebuilds": 0,
+        "moves": 0,
+        "audit_failures": 0,
+        "integrity_failures": 0
+      },
+      "field_advisory_steps": 0
+    },
+    {
+      "mode": "ram_with_T3n_advice",
+      "greedy_token_parity": true,
+      "runs": 3,
+      "generated_tokens": 12,
+      "median_wall_ms": 229.211,
+      "cache_stats": {
+        "used_payload_bytes": {
+          "ram": 106752,
+          "disk": 0,
+          "gpu": 0
+        },
+        "peak_payload_bytes": {
+          "ram": 106752,
+          "disk": 0,
+          "gpu": 0
+        },
+        "logical_bytes": 106752,
+        "reads": 102,
+        "fast_hits": 102,
+        "disk_reads": 0,
+        "rebuilds": 0,
+        "moves": 0,
+        "audit_failures": 0,
+        "integrity_failures": 0
+      },
+      "field_advisory_steps": 12
+    },
+    {
+      "mode": "ram_budget_spill",
+      "greedy_token_parity": true,
+      "runs": 3,
+      "generated_tokens": 12,
+      "median_wall_ms": 353.766,
+      "cache_stats": {
+        "used_payload_bytes": {
+          "ram": 0,
+          "disk": 82638,
+          "gpu": 0
+        },
+        "peak_payload_bytes": {
+          "ram": 0,
+          "disk": 82638,
+          "gpu": 0
+        },
+        "logical_bytes": 106752,
+        "reads": 102,
+        "fast_hits": 0,
+        "disk_reads": 102,
+        "rebuilds": 0,
+        "moves": 0,
+        "audit_failures": 0,
+        "integrity_failures": 0
+      },
+      "field_advisory_steps": 0
+    }
+  ]
+}

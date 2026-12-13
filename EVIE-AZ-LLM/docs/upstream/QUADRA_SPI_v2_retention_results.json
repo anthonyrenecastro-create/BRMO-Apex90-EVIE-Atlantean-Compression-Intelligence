@@ -1,0 +1,1321 @@
+{
+  "protocol": "synthetic balanced binary cue, independent distractors, frozen random features and held-out ridge probe",
+  "chance_accuracy": 0.5,
+  "seeds": 5,
+  "train_per_seed_delay": 48,
+  "test_per_seed_delay": 48,
+  "ridge": 1.0,
+  "delays": [
+    0,
+    4,
+    12,
+    24
+  ],
+  "dtype": "float32 features / float64 ridge",
+  "grid": [
+    8,
+    8
+  ],
+  "torch_version": "2.10.0+cpu",
+  "caveat": "Exploratory toy probe; not evidence of semantic coherence, indefinite memory or superior general intelligence.",
+  "summary": [
+    {
+      "delay": 0,
+      "mode": "coupled",
+      "mean_accuracy": 1.0,
+      "sample_sd": 0.0,
+      "paired_mean_delta_vs_lif": 0.0,
+      "paired_delta_sd": 0.0,
+      "mean_inference_seconds": 0.0024213067999880877
+    },
+    {
+      "delay": 0,
+      "mode": "lif",
+      "mean_accuracy": 1.0,
+      "sample_sd": 0.0,
+      "paired_mean_delta_vs_lif": 0.0,
+      "paired_delta_sd": 0.0,
+      "mean_inference_seconds": 0.0013067942000134281
+    },
+    {
+      "delay": 0,
+      "mode": "static",
+      "mean_accuracy": 1.0,
+      "sample_sd": 0.0,
+      "paired_mean_delta_vs_lif": 0.0,
+      "paired_delta_sd": 0.0,
+      "mean_inference_seconds": 0.0013906022000014673
+    },
+    {
+      "delay": 0,
+      "mode": "excitability",
+      "mean_accuracy": 1.0,
+      "sample_sd": 0.0,
+      "paired_mean_delta_vs_lif": 0.0,
+      "paired_delta_sd": 0.0,
+      "mean_inference_seconds": 0.0014960355999960484
+    },
+    {
+      "delay": 0,
+      "mode": "resource",
+      "mean_accuracy": 1.0,
+      "sample_sd": 0.0,
+      "paired_mean_delta_vs_lif": 0.0,
+      "paired_delta_sd": 0.0,
+      "mean_inference_seconds": 0.0015010037999900305
+    },
+    {
+      "delay": 0,
+      "mode": "feedback_off",
+      "mean_accuracy": 1.0,
+      "sample_sd": 0.0,
+      "paired_mean_delta_vs_lif": 0.0,
+      "paired_delta_sd": 0.0,
+      "mean_inference_seconds": 0.0016260883999962062
+    },
+    {
+      "delay": 4,
+      "mode": "coupled",
+      "mean_accuracy": 0.7958333373069764,
+      "sample_sd": 0.10663737818829463,
+      "paired_mean_delta_vs_lif": -0.0125,
+      "paired_delta_sd": 0.037845637629044845,
+      "mean_inference_seconds": 0.009093151399997623
+    },
+    {
+      "delay": 4,
+      "mode": "lif",
+      "mean_accuracy": 0.8083333373069763,
+      "sample_sd": 0.10142219217317953,
+      "paired_mean_delta_vs_lif": 0.0,
+      "paired_delta_sd": 0.0,
+      "mean_inference_seconds": 0.004693770399978803
+    },
+    {
+      "delay": 4,
+      "mode": "static",
+      "mean_accuracy": 0.8458333373069763,
+      "sample_sd": 0.07597742093823723,
+      "paired_mean_delta_vs_lif": 0.0375,
+      "paired_delta_sd": 0.05392575586781291,
+      "mean_inference_seconds": 0.0032813537999913933
+    },
+    {
+      "delay": 4,
+      "mode": "excitability",
+      "mean_accuracy": 0.7916666626930237,
+      "sample_sd": 0.11410887158804629,
+      "paired_mean_delta_vs_lif": -0.016666674613952638,
+      "paired_delta_sd": 0.02716334487883933,
+      "mean_inference_seconds": 0.004979132399989794
+    },
+    {
+      "delay": 4,
+      "mode": "resource",
+      "mean_accuracy": 0.8166666626930237,
+      "sample_sd": 0.09704845603702394,
+      "paired_mean_delta_vs_lif": 0.008333325386047363,
+      "paired_delta_sd": 0.03486083681363299,
+      "mean_inference_seconds": 0.005429581199996392
+    },
+    {
+      "delay": 4,
+      "mode": "feedback_off",
+      "mean_accuracy": 0.7833333373069763,
+      "sample_sd": 0.11082864369602895,
+      "paired_mean_delta_vs_lif": -0.025,
+      "paired_delta_sd": 0.027163347164570712,
+      "mean_inference_seconds": 0.007087480400014101
+    },
+    {
+      "delay": 12,
+      "mode": "coupled",
+      "mean_accuracy": 0.49999999403953554,
+      "sample_sd": 0.041666664183141265,
+      "paired_mean_delta_vs_lif": -0.008333343267440795,
+      "paired_delta_sd": 0.07453559647332582,
+      "mean_inference_seconds": 0.019070558800012804
+    },
+    {
+      "delay": 12,
+      "mode": "lif",
+      "mean_accuracy": 0.5083333373069763,
+      "sample_sd": 0.0652186518824118,
+      "paired_mean_delta_vs_lif": 0.0,
+      "paired_delta_sd": 0.0,
+      "mean_inference_seconds": 0.008161991399992985
+    },
+    {
+      "delay": 12,
+      "mode": "static",
+      "mean_accuracy": 0.512499988079071,
+      "sample_sd": 0.06686169281613187,
+      "paired_mean_delta_vs_lif": 0.004166650772094727,
+      "paired_delta_sd": 0.034232660750929095,
+      "mean_inference_seconds": 0.008672968400003356
+    },
+    {
+      "delay": 12,
+      "mode": "excitability",
+      "mean_accuracy": 0.4875,
+      "sample_sd": 0.10056265424690715,
+      "paired_mean_delta_vs_lif": -0.02083333730697632,
+      "paired_delta_sd": 0.06909635129669443,
+      "mean_inference_seconds": 0.013846779999994396
+    },
+    {
+      "delay": 12,
+      "mode": "resource",
+      "mean_accuracy": 0.5083333313465118,
+      "sample_sd": 0.05432669947203576,
+      "paired_mean_delta_vs_lif": -5.960464477539063e-09,
+      "paired_delta_sd": 0.0675077271049121,
+      "mean_inference_seconds": 0.01516911919999302
+    },
+    {
+      "delay": 12,
+      "mode": "feedback_off",
+      "mean_accuracy": 0.49583333134651186,
+      "sample_sd": 0.0812232809832513,
+      "paired_mean_delta_vs_lif": -0.012500005960464477,
+      "paired_delta_sd": 0.04320091134199684,
+      "mean_inference_seconds": 0.019366763400000764
+    },
+    {
+      "delay": 24,
+      "mode": "coupled",
+      "mean_accuracy": 0.5208333373069763,
+      "sample_sd": 0.05892555631828679,
+      "paired_mean_delta_vs_lif": 0.04166666269302368,
+      "paired_delta_sd": 0.048858501734081024,
+      "mean_inference_seconds": 0.0358123159999991
+    },
+    {
+      "delay": 24,
+      "mode": "lif",
+      "mean_accuracy": 0.4791666746139526,
+      "sample_sd": 0.04166667163372093,
+      "paired_mean_delta_vs_lif": 0.0,
+      "paired_delta_sd": 0.0,
+      "mean_inference_seconds": 0.015049502600015785
+    },
+    {
+      "delay": 24,
+      "mode": "static",
+      "mean_accuracy": 0.45416666865348815,
+      "sample_sd": 0.08764868745009731,
+      "paired_mean_delta_vs_lif": -0.025000005960464478,
+      "paired_delta_sd": 0.06814761453708194,
+      "mean_inference_seconds": 0.017052828999987925
+    },
+    {
+      "delay": 24,
+      "mode": "excitability",
+      "mean_accuracy": 0.4666666567325592,
+      "sample_sd": 0.12465228961459712,
+      "paired_mean_delta_vs_lif": -0.012500017881393433,
+      "paired_delta_sd": 0.11467799012153224,
+      "mean_inference_seconds": 0.027905140600000777
+    },
+    {
+      "delay": 24,
+      "mode": "resource",
+      "mean_accuracy": 0.4958333373069763,
+      "sample_sd": 0.05965759331427758,
+      "paired_mean_delta_vs_lif": 0.016666662693023682,
+      "paired_delta_sd": 0.057810166923312825,
+      "mean_inference_seconds": 0.027946262400007527
+    },
+    {
+      "delay": 24,
+      "mode": "feedback_off",
+      "mean_accuracy": 0.4916666567325592,
+      "sample_sd": 0.0841109520834026,
+      "paired_mean_delta_vs_lif": 0.012499982118606567,
+      "paired_delta_sd": 0.07597743360471812,
+      "mean_inference_seconds": 0.0367449908000026
+    }
+  ],
+  "raw": [
+    {
+      "seed": 0,
+      "delay": 0,
+      "mode": "coupled",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0045514909999724296,
+      "final_firing_rate": 0.1881510466337204,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 0,
+      "mode": "lif",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0008452459999830353,
+      "final_firing_rate": 0.1876627653837204,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 0,
+      "mode": "static",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0012177029999520528,
+      "final_firing_rate": 0.18701171875,
+      "min_final_rho": 0.6575049757957458
+    },
+    {
+      "seed": 0,
+      "delay": 0,
+      "mode": "excitability",
+      "accuracy": 1.0,
+      "inference_seconds": 0.001384346000008918,
+      "final_firing_rate": 0.1881510466337204,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 0,
+      "mode": "resource",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0020118329999831985,
+      "final_firing_rate": 0.1876627653837204,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 0,
+      "mode": "feedback_off",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0018359409999675336,
+      "final_firing_rate": 0.1881510466337204,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 4,
+      "mode": "coupled",
+      "accuracy": 0.875,
+      "inference_seconds": 0.0076327369999944494,
+      "final_firing_rate": 0.0847981795668602,
+      "min_final_rho": 0.9291057586669922
+    },
+    {
+      "seed": 0,
+      "delay": 4,
+      "mode": "lif",
+      "accuracy": 0.9166666865348816,
+      "inference_seconds": 0.003125598999986323,
+      "final_firing_rate": 0.0849609375,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 4,
+      "mode": "static",
+      "accuracy": 0.9375,
+      "inference_seconds": 0.0028439609999963977,
+      "final_firing_rate": 0.0869140625,
+      "min_final_rho": 0.6575049757957458
+    },
+    {
+      "seed": 0,
+      "delay": 4,
+      "mode": "excitability",
+      "accuracy": 0.8958333134651184,
+      "inference_seconds": 0.004835023999987698,
+      "final_firing_rate": 0.0849609375,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 4,
+      "mode": "resource",
+      "accuracy": 0.9375,
+      "inference_seconds": 0.00516551900000195,
+      "final_firing_rate": 0.0849609375,
+      "min_final_rho": 0.9291057586669922
+    },
+    {
+      "seed": 0,
+      "delay": 4,
+      "mode": "feedback_off",
+      "accuracy": 0.875,
+      "inference_seconds": 0.007054862000018147,
+      "final_firing_rate": 0.0851236954331398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 12,
+      "mode": "coupled",
+      "accuracy": 0.4791666567325592,
+      "inference_seconds": 0.019576317000030485,
+      "final_firing_rate": 0.08935546875,
+      "min_final_rho": 0.7944421172142029
+    },
+    {
+      "seed": 0,
+      "delay": 12,
+      "mode": "lif",
+      "accuracy": 0.5625,
+      "inference_seconds": 0.00812032400000362,
+      "final_firing_rate": 0.0843098983168602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 12,
+      "mode": "static",
+      "accuracy": 0.5208333134651184,
+      "inference_seconds": 0.009166977000006682,
+      "final_firing_rate": 0.0872395858168602,
+      "min_final_rho": 0.6575049757957458
+    },
+    {
+      "seed": 0,
+      "delay": 12,
+      "mode": "excitability",
+      "accuracy": 0.5625,
+      "inference_seconds": 0.014645076999954654,
+      "final_firing_rate": 0.08447265625,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 12,
+      "mode": "resource",
+      "accuracy": 0.4791666567325592,
+      "inference_seconds": 0.014548186000013175,
+      "final_firing_rate": 0.0900065079331398,
+      "min_final_rho": 0.7944421172142029
+    },
+    {
+      "seed": 0,
+      "delay": 12,
+      "mode": "feedback_off",
+      "accuracy": 0.5208333134651184,
+      "inference_seconds": 0.018857494000030783,
+      "final_firing_rate": 0.0836588516831398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 24,
+      "mode": "coupled",
+      "accuracy": 0.5833333134651184,
+      "inference_seconds": 0.03436126100001502,
+      "final_firing_rate": 0.0919596329331398,
+      "min_final_rho": 0.6887449622154236
+    },
+    {
+      "seed": 0,
+      "delay": 24,
+      "mode": "lif",
+      "accuracy": 0.5,
+      "inference_seconds": 0.013824204999991707,
+      "final_firing_rate": 0.08642578125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 24,
+      "mode": "static",
+      "accuracy": 0.5,
+      "inference_seconds": 0.016545081999993272,
+      "final_firing_rate": 0.0891927108168602,
+      "min_final_rho": 0.6575049757957458
+    },
+    {
+      "seed": 0,
+      "delay": 24,
+      "mode": "excitability",
+      "accuracy": 0.5625,
+      "inference_seconds": 0.028933946000051947,
+      "final_firing_rate": 0.08642578125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 0,
+      "delay": 24,
+      "mode": "resource",
+      "accuracy": 0.5625,
+      "inference_seconds": 0.02695654500001865,
+      "final_firing_rate": 0.0934244766831398,
+      "min_final_rho": 0.6729094982147217
+    },
+    {
+      "seed": 0,
+      "delay": 24,
+      "mode": "feedback_off",
+      "accuracy": 0.5833333134651184,
+      "inference_seconds": 0.038342257000010704,
+      "final_firing_rate": 0.0857747420668602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 0,
+      "mode": "coupled",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0024225169999567697,
+      "final_firing_rate": 0.1739908903837204,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 0,
+      "mode": "lif",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0008827030000020386,
+      "final_firing_rate": 0.1741536408662796,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 0,
+      "mode": "static",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0018579710000494742,
+      "final_firing_rate": 0.1730143278837204,
+      "min_final_rho": 0.6832935214042664
+    },
+    {
+      "seed": 1,
+      "delay": 0,
+      "mode": "excitability",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0010988629999815203,
+      "final_firing_rate": 0.1739908903837204,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 0,
+      "mode": "resource",
+      "accuracy": 1.0,
+      "inference_seconds": 0.001242800999989413,
+      "final_firing_rate": 0.1741536408662796,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 0,
+      "mode": "feedback_off",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0015987510000172733,
+      "final_firing_rate": 0.1739908903837204,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 4,
+      "mode": "coupled",
+      "accuracy": 0.9166666865348816,
+      "inference_seconds": 0.014039915000012115,
+      "final_firing_rate": 0.0875651016831398,
+      "min_final_rho": 0.9527526497840881
+    },
+    {
+      "seed": 1,
+      "delay": 4,
+      "mode": "lif",
+      "accuracy": 0.9166666865348816,
+      "inference_seconds": 0.008330104999970445,
+      "final_firing_rate": 0.0872395858168602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 4,
+      "mode": "static",
+      "accuracy": 0.8958333134651184,
+      "inference_seconds": 0.0036546549999911804,
+      "final_firing_rate": 0.08642578125,
+      "min_final_rho": 0.6832935214042664
+    },
+    {
+      "seed": 1,
+      "delay": 4,
+      "mode": "excitability",
+      "accuracy": 0.9166666865348816,
+      "inference_seconds": 0.0051391570000305364,
+      "final_firing_rate": 0.0865885391831398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 4,
+      "mode": "resource",
+      "accuracy": 0.8958333134651184,
+      "inference_seconds": 0.00472362699997575,
+      "final_firing_rate": 0.0872395858168602,
+      "min_final_rho": 0.9527526497840881
+    },
+    {
+      "seed": 1,
+      "delay": 4,
+      "mode": "feedback_off",
+      "accuracy": 0.9166666865348816,
+      "inference_seconds": 0.007009005000043089,
+      "final_firing_rate": 0.0867513045668602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 12,
+      "mode": "coupled",
+      "accuracy": 0.4791666567325592,
+      "inference_seconds": 0.017323611000051642,
+      "final_firing_rate": 0.0867513045668602,
+      "min_final_rho": 0.816495954990387
+    },
+    {
+      "seed": 1,
+      "delay": 12,
+      "mode": "lif",
+      "accuracy": 0.4375,
+      "inference_seconds": 0.007379660999959015,
+      "final_firing_rate": 0.0830078125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 12,
+      "mode": "static",
+      "accuracy": 0.4166666567325592,
+      "inference_seconds": 0.007527086000038707,
+      "final_firing_rate": 0.0867513045668602,
+      "min_final_rho": 0.6832935214042664
+    },
+    {
+      "seed": 1,
+      "delay": 12,
+      "mode": "excitability",
+      "accuracy": 0.3125,
+      "inference_seconds": 0.012845082999945134,
+      "final_firing_rate": 0.0830078125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 12,
+      "mode": "resource",
+      "accuracy": 0.5,
+      "inference_seconds": 0.018983521999984987,
+      "final_firing_rate": 0.0890299454331398,
+      "min_final_rho": 0.8092504739761353
+    },
+    {
+      "seed": 1,
+      "delay": 12,
+      "mode": "feedback_off",
+      "accuracy": 0.375,
+      "inference_seconds": 0.022828083999968385,
+      "final_firing_rate": 0.08349609375,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 24,
+      "mode": "coupled",
+      "accuracy": 0.4583333432674408,
+      "inference_seconds": 0.03770977199997105,
+      "final_firing_rate": 0.0875651016831398,
+      "min_final_rho": 0.7291179895401001
+    },
+    {
+      "seed": 1,
+      "delay": 24,
+      "mode": "lif",
+      "accuracy": 0.4583333432674408,
+      "inference_seconds": 0.013453963000017666,
+      "final_firing_rate": 0.08349609375,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 24,
+      "mode": "static",
+      "accuracy": 0.3125,
+      "inference_seconds": 0.014626468000017212,
+      "final_firing_rate": 0.08349609375,
+      "min_final_rho": 0.6832935214042664
+    },
+    {
+      "seed": 1,
+      "delay": 24,
+      "mode": "excitability",
+      "accuracy": 0.25,
+      "inference_seconds": 0.023756274999982452,
+      "final_firing_rate": 0.0830078125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 1,
+      "delay": 24,
+      "mode": "resource",
+      "accuracy": 0.4166666567325592,
+      "inference_seconds": 0.02808868900001471,
+      "final_firing_rate": 0.08935546875,
+      "min_final_rho": 0.7291179895401001
+    },
+    {
+      "seed": 1,
+      "delay": 24,
+      "mode": "feedback_off",
+      "accuracy": 0.3541666567325592,
+      "inference_seconds": 0.03547692500001176,
+      "final_firing_rate": 0.0838216170668602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 0,
+      "mode": "coupled",
+      "accuracy": 1.0,
+      "inference_seconds": 0.001578020000010838,
+      "final_firing_rate": 0.1953125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 0,
+      "mode": "lif",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0031218029999990904,
+      "final_firing_rate": 0.19580078125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 0,
+      "mode": "static",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0015646260000039547,
+      "final_firing_rate": 0.1936848908662796,
+      "min_final_rho": 0.6880360841751099
+    },
+    {
+      "seed": 2,
+      "delay": 0,
+      "mode": "excitability",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0016263900000126341,
+      "final_firing_rate": 0.1953125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 0,
+      "mode": "resource",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0014130929999964792,
+      "final_firing_rate": 0.19580078125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 0,
+      "mode": "feedback_off",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0015776340000002165,
+      "final_firing_rate": 0.1953125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 4,
+      "mode": "coupled",
+      "accuracy": 0.7916666865348816,
+      "inference_seconds": 0.008252212000002146,
+      "final_firing_rate": 0.11279296875,
+      "min_final_rho": 0.947123646736145
+    },
+    {
+      "seed": 2,
+      "delay": 4,
+      "mode": "lif",
+      "accuracy": 0.7708333134651184,
+      "inference_seconds": 0.0049626999999645705,
+      "final_firing_rate": 0.1131184920668602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 4,
+      "mode": "static",
+      "accuracy": 0.7916666865348816,
+      "inference_seconds": 0.003223165000008521,
+      "final_firing_rate": 0.11083984375,
+      "min_final_rho": 0.6880360841751099
+    },
+    {
+      "seed": 2,
+      "delay": 4,
+      "mode": "excitability",
+      "accuracy": 0.7708333134651184,
+      "inference_seconds": 0.005376502999979493,
+      "final_firing_rate": 0.1131184920668602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 4,
+      "mode": "resource",
+      "accuracy": 0.75,
+      "inference_seconds": 0.005497295999987273,
+      "final_firing_rate": 0.1139322891831398,
+      "min_final_rho": 0.947123646736145
+    },
+    {
+      "seed": 2,
+      "delay": 4,
+      "mode": "feedback_off",
+      "accuracy": 0.75,
+      "inference_seconds": 0.0076228429999787295,
+      "final_firing_rate": 0.1129557266831398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 12,
+      "mode": "coupled",
+      "accuracy": 0.4583333432674408,
+      "inference_seconds": 0.018454384999984086,
+      "final_firing_rate": 0.1031901016831398,
+      "min_final_rho": 0.8133307695388794
+    },
+    {
+      "seed": 2,
+      "delay": 12,
+      "mode": "lif",
+      "accuracy": 0.5416666865348816,
+      "inference_seconds": 0.008506827000019257,
+      "final_firing_rate": 0.0989583358168602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 12,
+      "mode": "static",
+      "accuracy": 0.5625,
+      "inference_seconds": 0.008836031999976512,
+      "final_firing_rate": 0.1033528670668602,
+      "min_final_rho": 0.6880360841751099
+    },
+    {
+      "seed": 2,
+      "delay": 12,
+      "mode": "excitability",
+      "accuracy": 0.5416666865348816,
+      "inference_seconds": 0.013325121000036688,
+      "final_firing_rate": 0.1005859375,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 12,
+      "mode": "resource",
+      "accuracy": 0.4791666567325592,
+      "inference_seconds": 0.012834209999994073,
+      "final_firing_rate": 0.10107421875,
+      "min_final_rho": 0.8059799671173096
+    },
+    {
+      "seed": 2,
+      "delay": 12,
+      "mode": "feedback_off",
+      "accuracy": 0.5833333134651184,
+      "inference_seconds": 0.016054433000022073,
+      "final_firing_rate": 0.1013997420668602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 24,
+      "mode": "coupled",
+      "accuracy": 0.5625,
+      "inference_seconds": 0.037140260000001035,
+      "final_firing_rate": 0.1097005233168602,
+      "min_final_rho": 0.7192920446395874
+    },
+    {
+      "seed": 2,
+      "delay": 24,
+      "mode": "lif",
+      "accuracy": 0.5416666865348816,
+      "inference_seconds": 0.01684090600002719,
+      "final_firing_rate": 0.10595703125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 24,
+      "mode": "static",
+      "accuracy": 0.5416666865348816,
+      "inference_seconds": 0.017278188999966915,
+      "final_firing_rate": 0.1062825545668602,
+      "min_final_rho": 0.6880360841751099
+    },
+    {
+      "seed": 2,
+      "delay": 24,
+      "mode": "excitability",
+      "accuracy": 0.5208333134651184,
+      "inference_seconds": 0.03140930600000047,
+      "final_firing_rate": 0.1083984375,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 2,
+      "delay": 24,
+      "mode": "resource",
+      "accuracy": 0.5,
+      "inference_seconds": 0.029662277999989328,
+      "final_firing_rate": 0.1066080704331398,
+      "min_final_rho": 0.7098639607429504
+    },
+    {
+      "seed": 2,
+      "delay": 24,
+      "mode": "feedback_off",
+      "accuracy": 0.5208333134651184,
+      "inference_seconds": 0.03457659800000101,
+      "final_firing_rate": 0.1064453125,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 0,
+      "mode": "coupled",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0017773829999896407,
+      "final_firing_rate": 0.1931966096162796,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 0,
+      "mode": "lif",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0006969420000473292,
+      "final_firing_rate": 0.19287109375,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 0,
+      "mode": "static",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0012386270000206423,
+      "final_firing_rate": 0.1940104216337204,
+      "min_final_rho": 0.7044547200202942
+    },
+    {
+      "seed": 3,
+      "delay": 0,
+      "mode": "excitability",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0014245489999780148,
+      "final_firing_rate": 0.1931966096162796,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 0,
+      "mode": "resource",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0012032760000124654,
+      "final_firing_rate": 0.19287109375,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 0,
+      "mode": "feedback_off",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0015146640000125444,
+      "final_firing_rate": 0.1931966096162796,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 4,
+      "mode": "coupled",
+      "accuracy": 0.75,
+      "inference_seconds": 0.008637164999981906,
+      "final_firing_rate": 0.1155598983168602,
+      "min_final_rho": 0.9418460726737976
+    },
+    {
+      "seed": 3,
+      "delay": 4,
+      "mode": "lif",
+      "accuracy": 0.7291666865348816,
+      "inference_seconds": 0.003953095999975176,
+      "final_firing_rate": 0.1163736954331398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 4,
+      "mode": "static",
+      "accuracy": 0.8541666865348816,
+      "inference_seconds": 0.0036676489999649675,
+      "final_firing_rate": 0.11328125,
+      "min_final_rho": 0.7044547200202942
+    },
+    {
+      "seed": 3,
+      "delay": 4,
+      "mode": "excitability",
+      "accuracy": 0.7291666865348816,
+      "inference_seconds": 0.005007273999979134,
+      "final_firing_rate": 0.1160481795668602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 4,
+      "mode": "resource",
+      "accuracy": 0.7916666865348816,
+      "inference_seconds": 0.006581191000009312,
+      "final_firing_rate": 0.11572265625,
+      "min_final_rho": 0.9418460726737976
+    },
+    {
+      "seed": 3,
+      "delay": 4,
+      "mode": "feedback_off",
+      "accuracy": 0.7291666865348816,
+      "inference_seconds": 0.0069486849999975675,
+      "final_firing_rate": 0.1155598983168602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 12,
+      "mode": "coupled",
+      "accuracy": 0.5208333134651184,
+      "inference_seconds": 0.0225594190000038,
+      "final_firing_rate": 0.11474609375,
+      "min_final_rho": 0.8264493942260742
+    },
+    {
+      "seed": 3,
+      "delay": 12,
+      "mode": "lif",
+      "accuracy": 0.4375,
+      "inference_seconds": 0.008646248999980344,
+      "final_firing_rate": 0.1111653670668602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 12,
+      "mode": "static",
+      "accuracy": 0.4791666567325592,
+      "inference_seconds": 0.008689287000038348,
+      "final_firing_rate": 0.1116536483168602,
+      "min_final_rho": 0.7044547200202942
+    },
+    {
+      "seed": 3,
+      "delay": 12,
+      "mode": "excitability",
+      "accuracy": 0.5,
+      "inference_seconds": 0.01604707300003838,
+      "final_firing_rate": 0.1106770858168602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 12,
+      "mode": "resource",
+      "accuracy": 0.4791666567325592,
+      "inference_seconds": 0.01348825399998077,
+      "final_firing_rate": 0.1183268204331398,
+      "min_final_rho": 0.8264493942260742
+    },
+    {
+      "seed": 3,
+      "delay": 12,
+      "mode": "feedback_off",
+      "accuracy": 0.4583333432674408,
+      "inference_seconds": 0.015992272000005414,
+      "final_firing_rate": 0.1111653670668602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 24,
+      "mode": "coupled",
+      "accuracy": 0.4583333432674408,
+      "inference_seconds": 0.03670136599998841,
+      "final_firing_rate": 0.1153971329331398,
+      "min_final_rho": 0.7094419598579407
+    },
+    {
+      "seed": 3,
+      "delay": 24,
+      "mode": "lif",
+      "accuracy": 0.4583333432674408,
+      "inference_seconds": 0.015235195000002477,
+      "final_firing_rate": 0.1149088516831398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 24,
+      "mode": "static",
+      "accuracy": 0.4791666567325592,
+      "inference_seconds": 0.018126254999970115,
+      "final_firing_rate": 0.1134440079331398,
+      "min_final_rho": 0.7044547200202942
+    },
+    {
+      "seed": 3,
+      "delay": 24,
+      "mode": "excitability",
+      "accuracy": 0.5208333134651184,
+      "inference_seconds": 0.02701933299999837,
+      "final_firing_rate": 0.1090494766831398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 3,
+      "delay": 24,
+      "mode": "resource",
+      "accuracy": 0.5416666865348816,
+      "inference_seconds": 0.025539711000021725,
+      "final_firing_rate": 0.1194661483168602,
+      "min_final_rho": 0.7094419598579407
+    },
+    {
+      "seed": 3,
+      "delay": 24,
+      "mode": "feedback_off",
+      "accuracy": 0.5,
+      "inference_seconds": 0.03841211299999259,
+      "final_firing_rate": 0.1123046875,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 0,
+      "mode": "coupled",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0017771230000107607,
+      "final_firing_rate": 0.17431640625,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 0,
+      "mode": "lif",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0009872770000356468,
+      "final_firing_rate": 0.17431640625,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 0,
+      "mode": "static",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0010740839999812124,
+      "final_firing_rate": 0.1726887971162796,
+      "min_final_rho": 0.6387831568717957
+    },
+    {
+      "seed": 4,
+      "delay": 0,
+      "mode": "excitability",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0019460299999991548,
+      "final_firing_rate": 0.17431640625,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 0,
+      "mode": "resource",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0016340159999685966,
+      "final_firing_rate": 0.17431640625,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 0,
+      "mode": "feedback_off",
+      "accuracy": 1.0,
+      "inference_seconds": 0.0016034519999834629,
+      "final_firing_rate": 0.17431640625,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 4,
+      "mode": "coupled",
+      "accuracy": 0.6458333134651184,
+      "inference_seconds": 0.0069037279999975,
+      "final_firing_rate": 0.1025390625,
+      "min_final_rho": 0.9428974390029907
+    },
+    {
+      "seed": 4,
+      "delay": 4,
+      "mode": "lif",
+      "accuracy": 0.7083333134651184,
+      "inference_seconds": 0.0030973519999974997,
+      "final_firing_rate": 0.1027018204331398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 4,
+      "mode": "static",
+      "accuracy": 0.75,
+      "inference_seconds": 0.0030173389999959,
+      "final_firing_rate": 0.10302734375,
+      "min_final_rho": 0.6387831568717957
+    },
+    {
+      "seed": 4,
+      "delay": 4,
+      "mode": "excitability",
+      "accuracy": 0.6458333134651184,
+      "inference_seconds": 0.004537703999972109,
+      "final_firing_rate": 0.1017252579331398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 4,
+      "mode": "resource",
+      "accuracy": 0.7083333134651184,
+      "inference_seconds": 0.0051802730000076735,
+      "final_firing_rate": 0.1031901016831398,
+      "min_final_rho": 0.9428974390029907
+    },
+    {
+      "seed": 4,
+      "delay": 4,
+      "mode": "feedback_off",
+      "accuracy": 0.6458333134651184,
+      "inference_seconds": 0.006802007000032972,
+      "final_firing_rate": 0.1013997420668602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 12,
+      "mode": "coupled",
+      "accuracy": 0.5625,
+      "inference_seconds": 0.01743906199999401,
+      "final_firing_rate": 0.1002604141831398,
+      "min_final_rho": 0.7962820529937744
+    },
+    {
+      "seed": 4,
+      "delay": 12,
+      "mode": "lif",
+      "accuracy": 0.5625,
+      "inference_seconds": 0.008156896000002689,
+      "final_firing_rate": 0.0999348983168602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 12,
+      "mode": "static",
+      "accuracy": 0.5833333134651184,
+      "inference_seconds": 0.009145459999956529,
+      "final_firing_rate": 0.1018880233168602,
+      "min_final_rho": 0.6387831568717957
+    },
+    {
+      "seed": 4,
+      "delay": 12,
+      "mode": "excitability",
+      "accuracy": 0.5208333134651184,
+      "inference_seconds": 0.012371545999997124,
+      "final_firing_rate": 0.1007486954331398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 12,
+      "mode": "resource",
+      "accuracy": 0.6041666865348816,
+      "inference_seconds": 0.015991423999992094,
+      "final_firing_rate": 0.1028645858168602,
+      "min_final_rho": 0.7962820529937744
+    },
+    {
+      "seed": 4,
+      "delay": 12,
+      "mode": "feedback_off",
+      "accuracy": 0.5416666865348816,
+      "inference_seconds": 0.023101533999977164,
+      "final_firing_rate": 0.1007486954331398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 24,
+      "mode": "coupled",
+      "accuracy": 0.5416666865348816,
+      "inference_seconds": 0.03314892100001998,
+      "final_firing_rate": 0.1126302108168602,
+      "min_final_rho": 0.6953130960464478
+    },
+    {
+      "seed": 4,
+      "delay": 24,
+      "mode": "lif",
+      "accuracy": 0.4375,
+      "inference_seconds": 0.015893244000039886,
+      "final_firing_rate": 0.1041666641831398,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 24,
+      "mode": "static",
+      "accuracy": 0.4375,
+      "inference_seconds": 0.018688150999992104,
+      "final_firing_rate": 0.1072591170668602,
+      "min_final_rho": 0.6387831568717957
+    },
+    {
+      "seed": 4,
+      "delay": 24,
+      "mode": "excitability",
+      "accuracy": 0.4791666567325592,
+      "inference_seconds": 0.02840684299997065,
+      "final_firing_rate": 0.1038411483168602,
+      "min_final_rho": 1.0
+    },
+    {
+      "seed": 4,
+      "delay": 24,
+      "mode": "resource",
+      "accuracy": 0.4583333432674408,
+      "inference_seconds": 0.02948408899999322,
+      "final_firing_rate": 0.1139322891831398,
+      "min_final_rho": 0.6934300065040588
+    },
+    {
+      "seed": 4,
+      "delay": 24,
+      "mode": "feedback_off",
+      "accuracy": 0.5,
+      "inference_seconds": 0.03691706099999692,
+      "final_firing_rate": 0.1043294295668602,
+      "min_final_rho": 1.0
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+image: python:3.11-slim
+stages: [test]
+variables:
+  OMP_NUM_THREADS: '2'
+  MKL_NUM_THREADS: '2'
+  PIP_CACHE_DIR: '$CI_PROJECT_DIR/.cache/pip'
+cache:
+  paths: [.cache/pip]
+cpu-tests:
+  stage: test
+  script:
+    - python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+    - python -m pip install -r requirements-dev.txt
+    - if [ ! -f checkpoints/demo-smoke.pt ]; then python -m training.train_smoke --steps 60 --seed 1234; cp checkpoints/smoke/smoke-*/model.pt checkpoints/demo-smoke.pt; fi
+    - python -m pytest -q tests services/accountability/blackbox-py/tests
+    - python -m azllm generate --demo --prompt 'Local test' --max-new 4 --cache disk

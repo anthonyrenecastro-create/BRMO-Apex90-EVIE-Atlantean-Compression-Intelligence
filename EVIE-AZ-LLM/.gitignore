@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.runtime/
+checkpoints/*
+*.pt
+*.key
+*.jsonl
+*.pyc
+!checkpoints/demo-smoke.pt
+!results/demo-smoke-public/ledger.jsonl
+!results/demo-smoke-public/vault.jsonl
+!results/demo-smoke-public/checkpoints.jsonl
+.cache/
+!checkpoints/demo-atlantean.pt

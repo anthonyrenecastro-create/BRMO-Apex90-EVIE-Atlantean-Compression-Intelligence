@@ -1,0 +1,63 @@
+{
+  "model": "az-transformer",
+  "model_hash": "ada97acbdfa5aa923a4f2b3cd8b54a4021fca37ee69e530b2e1c50fa6b49c8aa",
+  "response": "nte nthh",
+  "token_ids": [
+    110,
+    116,
+    101,
+    32,
+    110,
+    116,
+    104,
+    104
+  ],
+  "finish_reason": "length",
+  "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 8
+  },
+  "memory": {
+    "requested": "disk",
+    "used": "disk",
+    "fallback": null,
+    "stats": {
+      "used_payload_bytes": {
+        "ram": 0,
+        "disk": 30327,
+        "gpu": 0
+      },
+      "peak_payload_bytes": {
+        "ram": 0,
+        "disk": 30327,
+        "gpu": 0
+      },
+      "logical_bytes": 35072,
+      "reads": 32,
+      "fast_hits": 0,
+      "disk_reads": 32,
+      "rebuilds": 0,
+      "moves": 0,
+      "audit_failures": 0,
+      "integrity_failures": 0
+    },
+    "field_advisory_steps": 8,
+    "field_advisory_failures": 0
+  },
+  "elapsed_seconds": 0.13742588700006308,
+  "receipt": {
+    "id": "inference-fdcf5573085740bbb07bf55535720302",
+    "verified": true,
+    "entries": 68,
+    "trust": "local-unwitnessed",
+    "public_evidence": "results/demo-inference-public"
+  },
+  "capability": "experimental next-byte completion; not a validated chat assistant",
+  "model_training_metadata": {
+    "step": 60,
+    "seed": 1234,
+    "initial_loss": 5.521162986755371,
+    "final_loss": 2.1782798767089844,
+    "kind": "synthetic-smoke-only"
+  }
+}

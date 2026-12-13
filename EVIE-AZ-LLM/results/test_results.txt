@@ -1,0 +1,5 @@
+.........s...............................................s               [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_pvram_overlay.py:70: CUDA not available
+SKIPPED [1] services/accountability/blackbox-py/tests/test_fieldkit_bridge.py:31: fieldkit-py not found
+56 passed, 2 skipped in 5.46s
