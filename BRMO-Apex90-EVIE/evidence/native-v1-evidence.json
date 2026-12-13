@@ -1,0 +1,714 @@
+{
+  "engine": "apex90-native-v1",
+  "format_version": 2,
+  "platform": "Linux-7.0.0-56-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "executable_bytes": 82064,
+  "header_bytes": 47,
+  "block_header_bytes": 9,
+  "note": "Generated local samples only; no enwik9 download. Archive sizes include the 47-byte header (with SHA-256) and 9-byte block headers. Times are best-of-repeats wall time including process startup and the compressor's internal round-trip self-check. Peak RSS is the child process ru_maxrss. zlib-9 is a reference control only.",
+  "samples": {
+    "synthetic_xml": {
+      "original_bytes": 32897,
+      "sha256": "02546edd81722b79c021d05a54b0c4f88e1932c29c2ae6da40ec22c8d49d3208",
+      "zlib9_bytes": 9685,
+      "configs": {
+        "order2": {
+          "archive_bytes": 8163,
+          "bits_per_byte_total": 1.9851,
+          "ratio_total": 4.03,
+          "compress_seconds_best": 0.0096,
+          "decompress_seconds_best": 0.0065,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "order3": {
+          "archive_bytes": 7406,
+          "bits_per_byte_total": 1.801,
+          "ratio_total": 4.4419,
+          "compress_seconds_best": 0.0139,
+          "decompress_seconds_best": 0.0085,
+          "compress_peak_rss_kib": 11724,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed2": {
+          "archive_bytes": 7897,
+          "bits_per_byte_total": 1.9204,
+          "ratio_total": 4.1658,
+          "compress_seconds_best": 0.0453,
+          "decompress_seconds_best": 0.0245,
+          "compress_peak_rss_kib": 11548,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed3": {
+          "archive_bytes": 6676,
+          "bits_per_byte_total": 1.6235,
+          "ratio_total": 4.9277,
+          "compress_seconds_best": 0.0539,
+          "decompress_seconds_best": 0.0294,
+          "compress_peak_rss_kib": 11724,
+          "decompress_peak_rss_kib": 11584,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 6670,
+          "bits_per_byte_total": 1.622,
+          "ratio_total": 4.9321,
+          "compress_seconds_best": 0.0674,
+          "decompress_seconds_best": 0.0368,
+          "compress_peak_rss_kib": 11724,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 6625,
+          "bits_per_byte_total": 1.6111,
+          "ratio_total": 4.9656,
+          "compress_seconds_best": 0.1024,
+          "decompress_seconds_best": 0.0353,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        }
+      },
+      "python_v0": {
+        "order2": {
+          "archive_bytes": 8154,
+          "compress_seconds": 0.7275
+        },
+        "mixed": {
+          "archive_bytes": 7888,
+          "compress_seconds": 18.0802
+        },
+        "mixed+match": {
+          "archive_bytes": 8165,
+          "compress_seconds": 10.2528
+        }
+      }
+    },
+    "repetitive_text": {
+      "original_bytes": 32768,
+      "sha256": "3ad03b0f1ca5d71a0a90589aefe667b163470b067800d42292689d9336fe58b5",
+      "zlib9_bytes": 209,
+      "configs": {
+        "order2": {
+          "archive_bytes": 1781,
+          "bits_per_byte_total": 0.4348,
+          "ratio_total": 18.3987,
+          "compress_seconds_best": 0.0063,
+          "decompress_seconds_best": 0.0051,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "order3": {
+          "archive_bytes": 701,
+          "bits_per_byte_total": 0.1711,
+          "ratio_total": 46.7447,
+          "compress_seconds_best": 0.0079,
+          "decompress_seconds_best": 0.0055,
+          "compress_peak_rss_kib": 11580,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed2": {
+          "archive_bytes": 1822,
+          "bits_per_byte_total": 0.4448,
+          "ratio_total": 17.9846,
+          "compress_seconds_best": 0.031,
+          "decompress_seconds_best": 0.0176,
+          "compress_peak_rss_kib": 11724,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed3": {
+          "archive_bytes": 715,
+          "bits_per_byte_total": 0.1746,
+          "ratio_total": 45.8294,
+          "compress_seconds_best": 0.035,
+          "decompress_seconds_best": 0.0191,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 715,
+          "bits_per_byte_total": 0.1746,
+          "ratio_total": 45.8294,
+          "compress_seconds_best": 0.0406,
+          "decompress_seconds_best": 0.0234,
+          "compress_peak_rss_kib": 11580,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 185,
+          "bits_per_byte_total": 0.0452,
+          "ratio_total": 177.1243,
+          "compress_seconds_best": 0.0097,
+          "decompress_seconds_best": 0.0054,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11672,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        }
+      },
+      "python_v0": {
+        "order2": {
+          "archive_bytes": 1772,
+          "compress_seconds": 0.6735
+        },
+        "mixed": {
+          "archive_bytes": 1813,
+          "compress_seconds": 6.4466
+        },
+        "mixed+match": {
+          "archive_bytes": 173,
+          "compress_seconds": 0.5222
+        }
+      }
+    },
+    "random_bytes": {
+      "original_bytes": 8192,
+      "sha256": "d5ef0daa44bab75aa58cdc84868606f1abb638f8ee3537d3634927858d505b16",
+      "zlib9_bytes": 8203,
+      "configs": {
+        "order2": {
+          "archive_bytes": 8248,
+          "bits_per_byte_total": 8.0547,
+          "ratio_total": 0.9932,
+          "compress_seconds_best": 0.0102,
+          "decompress_seconds_best": 0.0056,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        },
+        "order3": {
+          "archive_bytes": 8248,
+          "bits_per_byte_total": 8.0547,
+          "ratio_total": 0.9932,
+          "compress_seconds_best": 0.0142,
+          "decompress_seconds_best": 0.0081,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        },
+        "mixed2": {
+          "archive_bytes": 8248,
+          "bits_per_byte_total": 8.0547,
+          "ratio_total": 0.9932,
+          "compress_seconds_best": 0.017,
+          "decompress_seconds_best": 0.0059,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        },
+        "mixed3": {
+          "archive_bytes": 8248,
+          "bits_per_byte_total": 8.0547,
+          "ratio_total": 0.9932,
+          "compress_seconds_best": 0.0219,
+          "decompress_seconds_best": 0.0083,
+          "compress_peak_rss_kib": 11724,
+          "decompress_peak_rss_kib": 11500,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 8248,
+          "bits_per_byte_total": 8.0547,
+          "ratio_total": 0.9932,
+          "compress_seconds_best": 0.0294,
+          "decompress_seconds_best": 0.0115,
+          "compress_peak_rss_kib": 11576,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 8248,
+          "bits_per_byte_total": 8.0547,
+          "ratio_total": 0.9932,
+          "compress_seconds_best": 0.0309,
+          "decompress_seconds_best": 0.0116,
+          "compress_peak_rss_kib": 11484,
+          "decompress_peak_rss_kib": 11580,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        }
+      },
+      "python_v0": {
+        "order2": {
+          "archive_bytes": 9301,
+          "compress_seconds": 1.1002
+        },
+        "mixed": {
+          "archive_bytes": 9151,
+          "compress_seconds": 7.4926
+        },
+        "mixed+match": {
+          "archive_bytes": 9152,
+          "compress_seconds": 7.8603
+        }
+      }
+    },
+    "multilingual_text": {
+      "original_bytes": 16451,
+      "sha256": "ec48d3b93a614b353f2e38d63acba3a54355e42a6d6883cf7dc33f64639256da",
+      "zlib9_bytes": 773,
+      "configs": {
+        "order2": {
+          "archive_bytes": 1930,
+          "bits_per_byte_total": 0.9385,
+          "ratio_total": 8.5238,
+          "compress_seconds_best": 0.0063,
+          "decompress_seconds_best": 0.0046,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "order3": {
+          "archive_bytes": 1131,
+          "bits_per_byte_total": 0.55,
+          "ratio_total": 14.5455,
+          "compress_seconds_best": 0.0079,
+          "decompress_seconds_best": 0.0055,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed2": {
+          "archive_bytes": 1864,
+          "bits_per_byte_total": 0.9064,
+          "ratio_total": 8.8256,
+          "compress_seconds_best": 0.0256,
+          "decompress_seconds_best": 0.0151,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed3": {
+          "archive_bytes": 980,
+          "bits_per_byte_total": 0.4766,
+          "ratio_total": 16.7867,
+          "compress_seconds_best": 0.0303,
+          "decompress_seconds_best": 0.0169,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11500,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 975,
+          "bits_per_byte_total": 0.4741,
+          "ratio_total": 16.8728,
+          "compress_seconds_best": 0.0381,
+          "decompress_seconds_best": 0.0212,
+          "compress_peak_rss_kib": 11484,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 916,
+          "bits_per_byte_total": 0.4454,
+          "ratio_total": 17.9596,
+          "compress_seconds_best": 0.1656,
+          "decompress_seconds_best": 0.0177,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        }
+      },
+      "python_v0": {
+        "order2": {
+          "archive_bytes": 1921,
+          "compress_seconds": 0.3464
+        },
+        "mixed": {
+          "archive_bytes": 1855,
+          "compress_seconds": 9.2006
+        },
+        "mixed+match": {
+          "archive_bytes": 829,
+          "compress_seconds": 0.5794
+        }
+      }
+    },
+    "small_text": {
+      "original_bytes": 1000,
+      "sha256": "7d4a1eed8b3ee2a7756b251580bcdde4b343da37f48c2d3c708aab634e48471d",
+      "zlib9_bytes": 115,
+      "configs": {
+        "order2": {
+          "archive_bytes": 250,
+          "bits_per_byte_total": 2.0,
+          "ratio_total": 4.0,
+          "compress_seconds_best": 0.0039,
+          "decompress_seconds_best": 0.0033,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "order3": {
+          "archive_bytes": 205,
+          "bits_per_byte_total": 1.64,
+          "ratio_total": 4.878,
+          "compress_seconds_best": 0.0047,
+          "decompress_seconds_best": 0.0038,
+          "compress_peak_rss_kib": 11724,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed2": {
+          "archive_bytes": 235,
+          "bits_per_byte_total": 1.88,
+          "ratio_total": 4.2553,
+          "compress_seconds_best": 0.0045,
+          "decompress_seconds_best": 0.004,
+          "compress_peak_rss_kib": 11500,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed3": {
+          "archive_bytes": 176,
+          "bits_per_byte_total": 1.408,
+          "ratio_total": 5.6818,
+          "compress_seconds_best": 0.0055,
+          "decompress_seconds_best": 0.0045,
+          "compress_peak_rss_kib": 11724,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 177,
+          "bits_per_byte_total": 1.416,
+          "ratio_total": 5.6497,
+          "compress_seconds_best": 0.0063,
+          "decompress_seconds_best": 0.0047,
+          "compress_peak_rss_kib": 11724,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 164,
+          "bits_per_byte_total": 1.312,
+          "ratio_total": 6.0976,
+          "compress_seconds_best": 0.0068,
+          "decompress_seconds_best": 0.0042,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        }
+      },
+      "python_v0": {
+        "order2": {
+          "archive_bytes": 241,
+          "compress_seconds": 0.0196
+        },
+        "mixed": {
+          "archive_bytes": 226,
+          "compress_seconds": 0.1968
+        },
+        "mixed+match": {
+          "archive_bytes": 152,
+          "compress_seconds": 0.0341
+        }
+      }
+    },
+    "synthetic_xml_1m": {
+      "original_bytes": 1049045,
+      "sha256": "2b2feff899ccc10bd788d3f7c513f35bf0070f4c58ddb6d8d2e6f3beeee32e0d",
+      "zlib9_bytes": 274081,
+      "configs": {
+        "order2": {
+          "archive_bytes": 222653,
+          "bits_per_byte_total": 1.6979,
+          "ratio_total": 4.7116,
+          "compress_seconds_best": 0.1633,
+          "decompress_seconds_best": 0.0823,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 2,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "order3": {
+          "archive_bytes": 177812,
+          "bits_per_byte_total": 1.356,
+          "ratio_total": 5.8997,
+          "compress_seconds_best": 0.2447,
+          "decompress_seconds_best": 0.1221,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11580,
+          "blocks": 2,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed2": {
+          "archive_bytes": 224115,
+          "bits_per_byte_total": 1.7091,
+          "ratio_total": 4.6808,
+          "compress_seconds_best": 1.363,
+          "decompress_seconds_best": 0.7034,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 2,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed3": {
+          "archive_bytes": 176487,
+          "bits_per_byte_total": 1.3459,
+          "ratio_total": 5.944,
+          "compress_seconds_best": 1.5722,
+          "decompress_seconds_best": 0.8071,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11580,
+          "blocks": 2,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 176474,
+          "bits_per_byte_total": 1.3458,
+          "ratio_total": 5.9445,
+          "compress_seconds_best": 1.986,
+          "decompress_seconds_best": 1.0221,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 2,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 176315,
+          "bits_per_byte_total": 1.3446,
+          "ratio_total": 5.9498,
+          "compress_seconds_best": 4.0004,
+          "decompress_seconds_best": 1.0055,
+          "compress_peak_rss_kib": 12172,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 2,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        }
+      }
+    },
+    "repetitive_text_1m": {
+      "original_bytes": 1048576,
+      "sha256": "b6516c0cb687e535d9d3305610c5266bfdb637a2b306721df40db933ad134e6d",
+      "zlib9_bytes": 3653,
+      "configs": {
+        "order2": {
+          "archive_bytes": 50209,
+          "bits_per_byte_total": 0.3831,
+          "ratio_total": 20.8842,
+          "compress_seconds_best": 0.0805,
+          "decompress_seconds_best": 0.0407,
+          "compress_peak_rss_kib": 11500,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "order3": {
+          "archive_bytes": 15529,
+          "bits_per_byte_total": 0.1185,
+          "ratio_total": 67.5237,
+          "compress_seconds_best": 0.0992,
+          "decompress_seconds_best": 0.0519,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed2": {
+          "archive_bytes": 53038,
+          "bits_per_byte_total": 0.4046,
+          "ratio_total": 19.7703,
+          "compress_seconds_best": 0.9146,
+          "decompress_seconds_best": 0.4611,
+          "compress_peak_rss_kib": 11608,
+          "decompress_peak_rss_kib": 11576,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed3": {
+          "archive_bytes": 18330,
+          "bits_per_byte_total": 0.1398,
+          "ratio_total": 57.2055,
+          "compress_seconds_best": 0.99,
+          "decompress_seconds_best": 0.5011,
+          "compress_peak_rss_kib": 11500,
+          "decompress_peak_rss_kib": 11724,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 18330,
+          "bits_per_byte_total": 0.1398,
+          "ratio_total": 57.2055,
+          "compress_seconds_best": 1.1731,
+          "decompress_seconds_best": 0.6053,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11608,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 254,
+          "bits_per_byte_total": 0.0019,
+          "ratio_total": 4128.252,
+          "compress_seconds_best": 0.1268,
+          "decompress_seconds_best": 0.0586,
+          "compress_peak_rss_kib": 11580,
+          "decompress_peak_rss_kib": 11604,
+          "blocks": 1,
+          "stored_blocks": 0,
+          "sha256_verified": true
+        }
+      }
+    },
+    "random_bytes_256k": {
+      "original_bytes": 262144,
+      "sha256": "cd8525a0e4f874c8beb78c3a1e6771d5bc17b940391fe33225cc6e56fa4c6a5f",
+      "zlib9_bytes": 262230,
+      "configs": {
+        "order2": {
+          "archive_bytes": 262200,
+          "bits_per_byte_total": 8.0017,
+          "ratio_total": 0.9998,
+          "compress_seconds_best": 0.236,
+          "decompress_seconds_best": 0.0989,
+          "compress_peak_rss_kib": 11604,
+          "decompress_peak_rss_kib": 11432,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        },
+        "order3": {
+          "archive_bytes": 262200,
+          "bits_per_byte_total": 8.0017,
+          "ratio_total": 0.9998,
+          "compress_seconds_best": 0.816,
+          "decompress_seconds_best": 0.3817,
+          "compress_peak_rss_kib": 41428,
+          "decompress_peak_rss_kib": 40972,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        },
+        "mixed2": {
+          "archive_bytes": 262200,
+          "bits_per_byte_total": 8.0017,
+          "ratio_total": 0.9998,
+          "compress_seconds_best": 0.5963,
+          "decompress_seconds_best": 0.0997,
+          "compress_peak_rss_kib": 11724,
+          "decompress_peak_rss_kib": 11576,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        },
+        "mixed3": {
+          "archive_bytes": 262200,
+          "bits_per_byte_total": 8.0017,
+          "ratio_total": 0.9998,
+          "compress_seconds_best": 1.2347,
+          "decompress_seconds_best": 0.3717,
+          "compress_peak_rss_kib": 41504,
+          "decompress_peak_rss_kib": 40880,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        },
+        "mixed": {
+          "archive_bytes": 262200,
+          "bits_per_byte_total": 8.0017,
+          "ratio_total": 0.9998,
+          "compress_seconds_best": 1.8712,
+          "decompress_seconds_best": 0.6814,
+          "compress_peak_rss_kib": 56084,
+          "decompress_peak_rss_kib": 55544,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        },
+        "mixed+match": {
+          "archive_bytes": 262200,
+          "bits_per_byte_total": 8.0017,
+          "ratio_total": 0.9998,
+          "compress_seconds_best": 1.9312,
+          "decompress_seconds_best": 0.6154,
+          "compress_peak_rss_kib": 58272,
+          "decompress_peak_rss_kib": 55396,
+          "blocks": 1,
+          "stored_blocks": 1,
+          "sha256_verified": true
+        }
+      }
+    }
+  }
+}

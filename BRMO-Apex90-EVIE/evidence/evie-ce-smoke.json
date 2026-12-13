@@ -1,0 +1,415 @@
+{
+  "schema": "evie-ce-smoke/v1",
+  "date": "2026-12-12",
+  "environment": {
+    "torch_installed": false,
+    "note": "PyTorch absent in VM; NumPy smoke model only. Transformer defined in src/evie/torch_model.py, not executed."
+  },
+  "corpus": {
+    "kind": "generated structured wiki-like XML (training/corpus.py)",
+    "train_bytes": 65536,
+    "holdout_bytes": 16384,
+    "train_seed": 1,
+    "holdout_seed": 2,
+    "holdout_disjoint_entities": true
+  },
+  "statistical_controls_prequential_on_holdout": {
+    "order0": {
+      "bytes_evaluated": 16384,
+      "cross_entropy_bits": 81221.69540371101,
+      "bits_per_byte": 4.957378869855408
+    },
+    "order1": {
+      "bytes_evaluated": 16384,
+      "cross_entropy_bits": 53024.266240380086,
+      "bits_per_byte": 3.2363443750231986
+    },
+    "order2": {
+      "bytes_evaluated": 16384,
+      "cross_entropy_bits": 34686.813343451446,
+      "bits_per_byte": 2.117115072232144
+    }
+  },
+  "control_runtime_seconds": 0.6078752789999271,
+  "neural_smoke": {
+    "model": "TinyByteMLP (NumPy smoke; not the EVIE-CE transformer)",
+    "parameters": 64025,
+    "seed": 20261212,
+    "steps_run": 300,
+    "start_step": 0,
+    "end_step": 300,
+    "resumed_from": null,
+    "batch_size": 256,
+    "gradient_accumulation": 2,
+    "base_lr": 0.003,
+    "runtime_seconds": 25.50673318300005,
+    "train_loss_nats_first10_mean": 5.4853248378506265,
+    "train_loss_nats_last10_mean": 0.8215926094180762,
+    "holdout_initial": {
+      "bytes_evaluated": 16376,
+      "cross_entropy_bits": 131488.1704938602,
+      "bits_per_byte": 8.02932159830607,
+      "cross_entropy_nats_per_byte": 5.5655016276749265
+    },
+    "holdout_final": {
+      "bytes_evaluated": 16376,
+      "cross_entropy_bits": 20601.9812324713,
+      "bits_per_byte": 1.2580594304147104,
+      "cross_entropy_nats_per_byte": 0.8720203471688072
+    },
+    "checkpoint": "/home/hatch/workspace/apex90-staging/BRMO-Apex90-EVIE/evidence/evie-ce-work/checkpoint.npz",
+    "manifest": "/home/hatch/workspace/apex90-staging/BRMO-Apex90-EVIE/evidence/evie-ce-work/manifest.json"
+  },
+  "checkpoint_resume_proof": {
+    "resumed_from_step": 300,
+    "end_step": 310,
+    "holdout_final_bpb": 1.2452577866593106
+  },
+  "transformer_presets": [
+    {
+      "name": "evie-ce-0.5m",
+      "d_model": 144,
+      "n_layer": 2,
+      "n_head": 4,
+      "context": 256,
+      "parameters": 535392,
+      "weight_bytes": {
+        "fp32": {
+          "precision": "fp32",
+          "parameters": 535392,
+          "stored_bytes": 2141568,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 4283136
+        },
+        "fp16": {
+          "precision": "fp16",
+          "parameters": 535392,
+          "stored_bytes": 1070784,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 2141568
+        },
+        "int8": {
+          "precision": "int8",
+          "parameters": 535392,
+          "stored_bytes": 535504,
+          "quantization_overhead_bytes": 112,
+          "hutter_counted_twice_bytes": 1071008
+        },
+        "int4": {
+          "precision": "int4",
+          "parameters": 535392,
+          "stored_bytes": 267808,
+          "quantization_overhead_bytes": 112,
+          "hutter_counted_twice_bytes": 535616
+        }
+      },
+      "breakeven_bpb_gain_vs_no_model_at_enwik9": {
+        "int8_counted_twice": 0.008568064,
+        "int4_counted_twice": 0.004284928
+      }
+    },
+    {
+      "name": "evie-ce-1m",
+      "d_model": 200,
+      "n_layer": 2,
+      "n_head": 5,
+      "context": 256,
+      "parameters": 1012400,
+      "weight_bytes": {
+        "fp32": {
+          "precision": "fp32",
+          "parameters": 1012400,
+          "stored_bytes": 4049600,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 8099200
+        },
+        "fp16": {
+          "precision": "fp16",
+          "parameters": 1012400,
+          "stored_bytes": 2024800,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 4049600
+        },
+        "int8": {
+          "precision": "int8",
+          "parameters": 1012400,
+          "stored_bytes": 1012512,
+          "quantization_overhead_bytes": 112,
+          "hutter_counted_twice_bytes": 2025024
+        },
+        "int4": {
+          "precision": "int4",
+          "parameters": 1012400,
+          "stored_bytes": 506312,
+          "quantization_overhead_bytes": 112,
+          "hutter_counted_twice_bytes": 1012624
+        }
+      },
+      "breakeven_bpb_gain_vs_no_model_at_enwik9": {
+        "int8_counted_twice": 0.016200192,
+        "int4_counted_twice": 0.008100992
+      }
+    },
+    {
+      "name": "evie-ce-2m",
+      "d_model": 288,
+      "n_layer": 2,
+      "n_head": 4,
+      "context": 256,
+      "parameters": 2066112,
+      "weight_bytes": {
+        "fp32": {
+          "precision": "fp32",
+          "parameters": 2066112,
+          "stored_bytes": 8264448,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 16528896
+        },
+        "fp16": {
+          "precision": "fp16",
+          "parameters": 2066112,
+          "stored_bytes": 4132224,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 8264448
+        },
+        "int8": {
+          "precision": "int8",
+          "parameters": 2066112,
+          "stored_bytes": 2066224,
+          "quantization_overhead_bytes": 112,
+          "hutter_counted_twice_bytes": 4132448
+        },
+        "int4": {
+          "precision": "int4",
+          "parameters": 2066112,
+          "stored_bytes": 1033168,
+          "quantization_overhead_bytes": 112,
+          "hutter_counted_twice_bytes": 2066336
+        }
+      },
+      "breakeven_bpb_gain_vs_no_model_at_enwik9": {
+        "int8_counted_twice": 0.033059584,
+        "int4_counted_twice": 0.016530688
+      }
+    },
+    {
+      "name": "evie-ce-4m",
+      "d_model": 256,
+      "n_layer": 5,
+      "n_head": 4,
+      "context": 256,
+      "parameters": 4000768,
+      "weight_bytes": {
+        "fp32": {
+          "precision": "fp32",
+          "parameters": 4000768,
+          "stored_bytes": 16003072,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 32006144
+        },
+        "fp16": {
+          "precision": "fp16",
+          "parameters": 4000768,
+          "stored_bytes": 8001536,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 16003072
+        },
+        "int8": {
+          "precision": "int8",
+          "parameters": 4000768,
+          "stored_bytes": 4001024,
+          "quantization_overhead_bytes": 256,
+          "hutter_counted_twice_bytes": 8002048
+        },
+        "int4": {
+          "precision": "int4",
+          "parameters": 4000768,
+          "stored_bytes": 2000640,
+          "quantization_overhead_bytes": 256,
+          "hutter_counted_twice_bytes": 4001280
+        }
+      },
+      "breakeven_bpb_gain_vs_no_model_at_enwik9": {
+        "int8_counted_twice": 0.064016384,
+        "int4_counted_twice": 0.03201024
+      }
+    },
+    {
+      "name": "evie-ce-6l256",
+      "d_model": 256,
+      "n_layer": 6,
+      "n_head": 4,
+      "context": 256,
+      "parameters": 4787712,
+      "weight_bytes": {
+        "fp32": {
+          "precision": "fp32",
+          "parameters": 4787712,
+          "stored_bytes": 19150848,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 38301696
+        },
+        "fp16": {
+          "precision": "fp16",
+          "parameters": 4787712,
+          "stored_bytes": 9575424,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 19150848
+        },
+        "int8": {
+          "precision": "int8",
+          "parameters": 4787712,
+          "stored_bytes": 4788016,
+          "quantization_overhead_bytes": 304,
+          "hutter_counted_twice_bytes": 9576032
+        },
+        "int4": {
+          "precision": "int4",
+          "parameters": 4787712,
+          "stored_bytes": 2394160,
+          "quantization_overhead_bytes": 304,
+          "hutter_counted_twice_bytes": 4788320
+        }
+      },
+      "breakeven_bpb_gain_vs_no_model_at_enwik9": {
+        "int8_counted_twice": 0.076608256,
+        "int4_counted_twice": 0.03830656
+      }
+    },
+    {
+      "name": "evie-ce-6m",
+      "d_model": 320,
+      "n_layer": 5,
+      "n_head": 5,
+      "context": 256,
+      "parameters": 6229760,
+      "weight_bytes": {
+        "fp32": {
+          "precision": "fp32",
+          "parameters": 6229760,
+          "stored_bytes": 24919040,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 49838080
+        },
+        "fp16": {
+          "precision": "fp16",
+          "parameters": 6229760,
+          "stored_bytes": 12459520,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 24919040
+        },
+        "int8": {
+          "precision": "int8",
+          "parameters": 6229760,
+          "stored_bytes": 6230016,
+          "quantization_overhead_bytes": 256,
+          "hutter_counted_twice_bytes": 12460032
+        },
+        "int4": {
+          "precision": "int4",
+          "parameters": 6229760,
+          "stored_bytes": 3115136,
+          "quantization_overhead_bytes": 256,
+          "hutter_counted_twice_bytes": 6230272
+        }
+      },
+      "breakeven_bpb_gain_vs_no_model_at_enwik9": {
+        "int8_counted_twice": 0.099680256,
+        "int4_counted_twice": 0.049842176
+      }
+    },
+    {
+      "name": "evie-ce-8m",
+      "d_model": 368,
+      "n_layer": 5,
+      "n_head": 4,
+      "context": 256,
+      "parameters": 8224064,
+      "weight_bytes": {
+        "fp32": {
+          "precision": "fp32",
+          "parameters": 8224064,
+          "stored_bytes": 32896256,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 65792512
+        },
+        "fp16": {
+          "precision": "fp16",
+          "parameters": 8224064,
+          "stored_bytes": 16448128,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 32896256
+        },
+        "int8": {
+          "precision": "int8",
+          "parameters": 8224064,
+          "stored_bytes": 8224320,
+          "quantization_overhead_bytes": 256,
+          "hutter_counted_twice_bytes": 16448640
+        },
+        "int4": {
+          "precision": "int4",
+          "parameters": 8224064,
+          "stored_bytes": 4112288,
+          "quantization_overhead_bytes": 256,
+          "hutter_counted_twice_bytes": 8224576
+        }
+      },
+      "breakeven_bpb_gain_vs_no_model_at_enwik9": {
+        "int8_counted_twice": 0.13158912,
+        "int4_counted_twice": 0.065796608
+      }
+    },
+    {
+      "name": "evie-ce-10.72m",
+      "d_model": 384,
+      "n_layer": 6,
+      "n_head": 6,
+      "context": 256,
+      "parameters": 10720512,
+      "weight_bytes": {
+        "fp32": {
+          "precision": "fp32",
+          "parameters": 10720512,
+          "stored_bytes": 42882048,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 85764096
+        },
+        "fp16": {
+          "precision": "fp16",
+          "parameters": 10720512,
+          "stored_bytes": 21441024,
+          "quantization_overhead_bytes": 0,
+          "hutter_counted_twice_bytes": 42882048
+        },
+        "int8": {
+          "precision": "int8",
+          "parameters": 10720512,
+          "stored_bytes": 10720816,
+          "quantization_overhead_bytes": 304,
+          "hutter_counted_twice_bytes": 21441632
+        },
+        "int4": {
+          "precision": "int4",
+          "parameters": 10720512,
+          "stored_bytes": 5360560,
+          "quantization_overhead_bytes": 304,
+          "hutter_counted_twice_bytes": 10721120
+        }
+      },
+      "breakeven_bpb_gain_vs_no_model_at_enwik9": {
+        "int8_counted_twice": 0.171533056,
+        "int4_counted_twice": 0.08576896
+      }
+    }
+  ],
+  "accounting_note": "Weight bytes counted twice (compressor + decompressor copies). Breakeven bpb gain = counted-twice bytes * 8 / 1e9 over full enwik9; 0.01 bpb = 1.25 MB at that scale.",
+  "asymmetry_note": "Controls adapt online on holdout (favors controls); neural model is frozen after training-corpus training. Smoke corpus is generated, not enwik9; no enwik9 claim is made.",
+  "limitations": [
+    "TinyByteMLP is a pipeline smoke model, not the EVIE-CE transformer.",
+    "No PyTorch in VM: transformer training, CUDA path, KV-cache inference, quantization-aware training and native export are scaffolded (torch_model.py) but unexecuted.",
+    "Float inference is not bit-exact across machines; fixed-point inference is required before competition use.",
+    "INT8/INT4 figures are storage accounting only; accuracy after quantization is unmeasured.",
+    "Generated smoke corpus; bpb values do not transfer to enwik9."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "model": "TinyByteMLP",
+  "context": 8,
+  "emb_dim": 24,
+  "hidden": 128,
+  "step_count": 310,
+  "parameter_count": 64025,
+  "meta": {
+    "seed": 20261212,
+    "corpus_sha256": "35c32d4eafa91a35b42161cfecb6b24bb783a17a984b4c9d8cdae7b495a46714"
+  }
+}
