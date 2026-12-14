@@ -53,6 +53,7 @@ def main() -> int:
     ap.add_argument("--batch-size", type=int, default=16)
     ap.add_argument("--lr", type=float, default=3e-4)
     ap.add_argument("--seed", type=int, default=20261212)
+    ap.add_argument("--checkpoint-every", type=int, default=100)
     ap.add_argument("--eval-bytes", type=int, default=1024 * 1024)
     ap.add_argument("--out-dir", default=str(Path.home() / "workspace/apex90-data/evie-ce-enwik8"))
     ap.add_argument("--resume", default=None)
@@ -104,7 +105,7 @@ def main() -> int:
         opt.zero_grad(set_to_none=True); loss.backward()
         torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step()
         losses.append(float(loss))
-        if (step + 1) % 100 == 0:
+        if args.checkpoint_every and (step + 1) % args.checkpoint_every == 0:
             periodic = out / f"checkpoint-{args.preset}-step{global_step + 1}.pt"
             torch.save({"model": model.state_dict(), "optimizer": opt.state_dict(),
                         "step": global_step + 1, "preset": args.preset,
