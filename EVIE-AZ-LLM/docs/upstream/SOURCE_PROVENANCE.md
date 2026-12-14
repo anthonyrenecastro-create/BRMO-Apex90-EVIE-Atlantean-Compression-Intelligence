@@ -16,12 +16,11 @@ new work are separate commits, never edits to upstream snapshots in place.
 
 | Bundle source | Imported to | Notes |
 | --- | --- | --- |
-| `sources/blackbox/blackbox-py/` | `services/accountability/blackbox-py/` | Upstream Python recorder/verifier, exact copy incl. tests |
 | `sources/triunity_mcal/` | `services/orchestrator/triunity_mcal/` | Upstream TypeScript MCAL extraction incl. original tests and its own SOURCE_MANIFEST.json |
 | `sources/hrmit/encoder_text.py` | `research/hrmit/legacy/encoder_text.py` | Original JAX experiment |
 | `sources/hrmit/gru_text.py` | `research/hrmit/legacy/gru_text.py` | Original JAX experiment |
 | `sources/hrmit/original_gated_step.py` | `research/hrmit/legacy/original_gated_step.py` | User-supplied cell fragment; NOT the full original generator |
-| `sources/hrmit/training_record.pdf` | `research/hrmit/legacy/training_record.pdf` | Historical training ledger dated 2026-12-02; values are reported history, not re-verified |
+| `sources/hrmit/training_record.pdf` | `research/hrmit/legacy/training_record.pdf` | Historical training record dated 2026-12-02; values are reported history, not re-verified |
 | `sources/hrm_telemetry/` | `research/hrm/telemetry/` | HRM telemetry application snapshot; a telemetry app, not a validated LM backbone |
 | `sources/sovereign_vault/sovereign-vault-main/` | `services/vault/sovereign-vault/` | Existing Next.js/Payload implementation, AGPL-3.0 (LICENSE preserved in place) |
 | `sources/fieldkit_reference/*.pdf` | `docs/reference/fieldkit/` | Reviewer packet + draft test protocol only; no Guard source supplied |
@@ -35,7 +34,6 @@ new work are separate commits, never edits to upstream snapshots in place.
 | `Atlantean_Algorithm_Revised.docx` (2026-12-03) | `docs/reference/Atlantean_Algorithm_Revised.docx` (copy) | Revised HRMIT-FD technical specification: corrected field equations, discretization, falsifiable criteria |
 | `Unconfirmed_354448.crdownload` | not imported | Byte-identical to `research/hrmit/legacy/encoder_text.py` (SHA-256 71134cf9...502b) |
 | `Unconfirmed_929197.crdownload` | not imported | Byte-identical to `research/hrmit/legacy/gru_text.py` (SHA-256 6c294eb4...6b0e0) |
-| `blackbox-py.zip` (standalone) | not imported | Same upstream package as the bundle copy already imported |
 | `triunity_mcal_cognitive_orchestration.zip` (standalone) | not imported | Same extraction as the bundle copy already imported |
 
 ## HRMIT v1 import (2026-12-03, decision D15)
@@ -82,7 +80,7 @@ new work are separate commits, never edits to upstream snapshots in place.
 ## Missing inputs (per directive section 0; do not fabricate)
 
 - Full original HRMIT gated-generator implementation — **supplied 2026-12-03** as the v1 snapshot and imported code-only (see HRMIT v1 import above); its trained weights exist only in the operator's local snapshot (excluded from Git, hash-recorded).
-- Exact historical training JSONL and historical evaluators/ledger files beyond
+- Exact historical training JSONL and historical evaluator files beyond
   the two scripts and the training record.
 - Complete HRM mesh/neural implementation if distinct from the telemetry app.
 - Original FieldKit Guard/pack/index source and authorized content packs.

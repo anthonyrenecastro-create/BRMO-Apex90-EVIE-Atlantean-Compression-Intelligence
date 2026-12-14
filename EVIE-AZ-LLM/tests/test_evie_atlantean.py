@@ -113,7 +113,7 @@ def test_checkpoint_mode_and_weight_integrity(tmp_path):
     with pytest.raises(ValueError,match='hash mismatch'): load_checkpoint(p)
 
 
-def test_engine_audit_api_and_capacity_fallback(tmp_path):
+def test_engine_api_and_capacity_fallback(tmp_path):
     p=save_checkpoint(make(),tmp_path/'m.pt'); e=LocalModel(p,runtime=tmp_path/'run')
     a=e.complete('abc',max_new=4)
     b=e.complete('abc',max_new=4,memory=MemoryConfig('disk',ram_bytes=0))
@@ -121,7 +121,6 @@ def test_engine_audit_api_and_capacity_fallback(tmp_path):
     assert a['token_ids']==b['token_ids']==c['token_ids']
     assert b['memory']['spi_cache_reads']>0 and b['memory']['spi_cache_writes']>0
     assert c['memory']['fallback']=='cache_capacity'
-    assert all(r['receipt']['verified'] for r in (a,b,c))
     assert not list((e.runtime/'scratch').iterdir())
     token='test-token-1234567890'; client=TestClient(create_app(e,token=token))
     h={'Authorization':'Bearer '+token}; path='/api/v1/inference/completions'
@@ -132,12 +131,12 @@ def test_engine_audit_api_and_capacity_fallback(tmp_path):
     assert res.status_code==200 and res.json()['memory']['spi_cache_reads']>0
 
 
-def test_warmstart_training_preserves_audit_and_saves_hybrid(tmp_path):
+def test_warmstart_training_saves_hybrid(tmp_path):
     p=tmp_path/'trained.pt'
     r=train_text(ROOT/'data/example_train.txt',ROOT/'data/example_validation.txt',p,
                  steps=1,batch=1,spi_mode='coupled',spi_grid=4,init_checkpoint=DEMO,
                  rights_confirmed=True,runtime=tmp_path/'runtime')
-    assert r['receipt']['verified'] and r['initial_model_hash']==load_checkpoint(DEMO)[1]['model_hash']
+    assert r['initial_model_hash']==load_checkpoint(DEMO)[1]['model_hash']
     m,payload=load_checkpoint(p); assert m.cfg.spi_active and payload['meta']['architecture']['spi_grid']==4
     assert r['parameters']==m.cfg.parameter_count()
 

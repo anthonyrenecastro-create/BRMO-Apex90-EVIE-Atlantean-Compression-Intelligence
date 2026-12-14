@@ -5,7 +5,6 @@ from fastapi.testclient import TestClient
 from azllm.engine import LocalModel,MemoryConfig
 from azllm.api import create_app
 from azllm.train import train_text
-from azllm.audit import PublicKey,verify,load_records
 from models.transformer.checkpoint import save_checkpoint,load_checkpoint
 from models.transformer.model import AZTransformer
 from models.transformer.config import TransformerConfig
@@ -26,7 +25,6 @@ def test_actual_demo_cache_parity_and_advisory(engine):
     assert disk['memory']['stats']['disk_reads']>0
     assert ram['memory']['stats']['fast_hits']>0
     assert disk['memory']['field_advisory_steps']>0
-    assert all(r['receipt']['verified'] for r in (baseline,ram,disk))
     assert list((engine.runtime/'scratch').iterdir())==[]
 
 def test_actual_tiny_ram_falls_to_disk(engine):
@@ -47,7 +45,7 @@ def test_rollover_and_session_isolation(tmp_path):
     for prompt in ('a long prompt that rolls over','different input'):
         a=e.complete(prompt,max_new=12,memory=MemoryConfig('baseline'))
         b=e.complete(prompt,max_new=12,memory=MemoryConfig('ram',field_advisory=True))
-        assert a['token_ids']==b['token_ids'] and a['receipt']['id']!=b['receipt']['id']
+        assert a['token_ids']==b['token_ids']
     assert not list((e.runtime/'scratch').iterdir())
 
 def test_checkpoint_tamper_rejected(tmp_path):
@@ -67,9 +65,9 @@ def test_local_api_auth_and_inference(engine):
     assert c.post(path,headers=h,json={'input':'abc','max_tokens':0}).status_code==422
     assert c.post(path,headers=h,json={'input':'abc','cache':'gpu'}).status_code==400
     r=c.post(path,headers=h,json={'input':'abc','max_tokens':4,'cache':'disk'})
-    assert r.status_code==200 and r.json()['memory']['stats']['disk_reads']>0 and r.json()['receipt']['verified']
+    assert r.status_code==200 and r.json()['memory']['stats']['disk_reads']>0
 
-def test_local_corpus_training_and_verified_receipt(tmp_path):
+def test_local_corpus_training(tmp_path):
     train=tmp_path/'train.txt'; val=tmp_path/'val.txt'
     train.write_text('The small bird sat on a branch. A river flowed below. '*8)
     val.write_text('A little boat sailed on the lake. The trees waved in the wind. '*4)
@@ -77,11 +75,7 @@ def test_local_corpus_training_and_verified_receipt(tmp_path):
     with pytest.raises(ValueError,match='rights'):
         train_text(train,val,out,steps=1,runtime=tmp_path/'run')
     r=train_text(train,val,out,steps=2,batch=2,runtime=tmp_path/'run',rights_confirmed=True)
-    assert r['receipt']['verified'] and r['training_label_positions']==252
+    assert r['training_label_positions']==252
     m=LocalModel(out,runtime=tmp_path/'run'); assert m.meta['kind']=='operator-corpus-next-byte-training'
-    assert m.complete('A ',max_new=2)['receipt']['verified']
+    assert m.complete('A ',max_new=2)['token_ids'] is not None
 
-def test_public_demo_training_ledger():
-    p=ROOT/'results/demo-smoke-public'
-    report=verify(p/'ledger.jsonl',PublicKey.load(p/'device.pub'),checkpoints=load_records(p/'checkpoints.jsonl'),vault_path=p/'vault.jsonl')
-    assert report.ok and report.entries==4

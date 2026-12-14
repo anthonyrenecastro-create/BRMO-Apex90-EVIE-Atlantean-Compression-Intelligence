@@ -13,13 +13,6 @@
   "training_label_positions": 510,
   "parameters": 10720512,
   "checkpoint": "not bundled (two-step research-size training experiment only)",
-  "receipt": {
-    "id": "training-b8ca9aa7e19c4c6b8b5f734df28dd970",
-    "verified": true,
-    "entries": 2,
-    "trust": "local-unwitnessed",
-    "public_evidence": "results/research-trial-public"
-  },
   "elapsed_seconds": 0.9882540919998064,
   "checkpoint_sha256": "8b5b7e3b4ab035a92d7349b14367315728f7dc8447ebc8fbfe762a9178ef803c"
 }

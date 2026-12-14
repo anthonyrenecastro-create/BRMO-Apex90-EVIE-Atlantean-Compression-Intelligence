@@ -22,8 +22,8 @@ def run(*, seeds, steps, grid, batch, output, demo_output=None):
                 result=train_text(ROOT/'data/example_train.txt',ROOT/'data/example_validation.txt',path,
                       steps=steps,batch=batch,seed=seed,spi_mode=mode,spi_grid=grid,
                       init_checkpoint=ROOT/'checkpoints/demo-smoke.pt',runtime=tmp/'run',rights_confirmed=True)
-                runs.append({k:v for k,v in result.items() if k not in ('checkpoint','receipt')})
-                runs[-1].update(mode=mode,receipt_verified=result['receipt']['verified'])
+                runs.append({k:v for k,v in result.items() if k != 'checkpoint'})
+                runs[-1].update(mode=mode)
                 if mode=='coupled' and seed==seeds[0] and demo_output is not None:
                     dest=Path(demo_output); dest.parent.mkdir(parents=True,exist_ok=True)
                     with dest.open('xb') as f: f.write(path.read_bytes())
@@ -36,7 +36,7 @@ def run(*, seeds, steps, grid, batch, output, demo_output=None):
                     memory=MemoryConfig(mode,ram_bytes=0 if mode=='disk' else 32*1024**2))
             parity={'equal_tokens':len({tuple(r['token_ids']) for r in examples.values()})==1,
                     'modes':{k:{'elapsed_seconds':v['elapsed_seconds'],'memory':v['memory'],
-                                'receipt_verified':v['receipt']['verified'],'token_ids':v['token_ids']}
+                                'token_ids':v['token_ids']}
                              for k,v in examples.items()}}
     def stats(values):
         return {'mean':statistics.mean(values),'sample_sd':statistics.stdev(values) if len(values)>1 else None}

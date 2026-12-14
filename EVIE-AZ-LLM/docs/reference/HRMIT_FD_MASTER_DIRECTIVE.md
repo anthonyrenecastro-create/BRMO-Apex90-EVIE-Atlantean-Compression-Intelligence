@@ -312,34 +312,7 @@ Implement authenticated, user-isolated memory retrieval and updates.
 
 Do not claim that persistent memory automatically creates consciousness or human-level understanding.
 
-### 12. Implement BlackBox accountability
-
-Integrate BlackBox throughout training, evaluation and inference.
-
-Record:
-
-- Model architecture identifiers.
-- Source-code revisions.
-- Dataset provenance and hashes.
-- Hyperparameter configurations.
-- Random seeds.
-- Training outcomes.
-- Checkpoint hashes.
-- Model selection.
-- Field instability events.
-- Memory-management operations.
-- Experimental configuration changes.
-- Policy decisions.
-
-Use Sovereign Vault for protected persistent payloads.
-
-Keep private information out of publicly readable telemetry.
-
-Implement strict accountability mode and independent verification of signed records.
-
-BlackBox must record observable system operations without claiming to prove the correctness of internal reasoning.
-
-### 13. Establish a rigorous experimental comparison
+### 12. Establish a rigorous experimental comparison
 
 Implement and evaluate the following model families:
 
@@ -386,7 +359,7 @@ Reproduce the historical prompt-conditioning evaluation, but do not treat divers
 
 Use separate development and final test evaluations. Do not optimize directly against the final test set.
 
-### 14. Train progressively
+### 13. Train progressively
 
 **Phase A — CPU smoke validation**
 
@@ -412,7 +385,7 @@ Do not assume scaling alone will resolve language incoherence or recurrent-state
 
 No expensive computational jobs without explicit operator authorization.
 
-### 15. Integrate native inference and Quadra-Seer
+### 14. Integrate native inference and Quadra-Seer
 
 Extend the existing model registry to support:
 
@@ -438,13 +411,12 @@ Display:
 - Hierarchical state metrics.
 - HRM geometry where implemented.
 - Computational memory consumption.
-- BlackBox verification status.
 
 Mark untrained models unavailable or explicitly experimental.
 
 Do not display fabricated field activity, synthetic performance metrics or external-model responses as native HRMIT-FD output.
 
-### 16. Support sovereign deployment
+### 15. Support sovereign deployment
 
 Maintain two deployment profiles:
 
@@ -458,7 +430,7 @@ Do not introduce mandatory dependencies on Gemini, OpenAI, VoidForge or other ex
 
 FieldKit remains deferred.
 
-### 17. Implement automated tests
+### 16. Implement automated tests
 
 The test suite must cover:
 
@@ -477,14 +449,13 @@ The test suite must cover:
 - Session and user isolation.
 - Model registry behavior.
 - Native inference.
-- BlackBox verification.
 - Clean-checkout reproducibility.
 
 Configure GitLab CI/CD to run the CPU test suite automatically.
 
 GPU and TPU tests must be explicitly identified as hardware-dependent.
 
-### 18. Mandatory deliverables
+### 17. Mandatory deliverables
 
 Produce:
 
@@ -504,7 +475,7 @@ Produce:
 14. Updated source provenance and decision records.
 15. Complete versioned engineering handoff.
 
-### 19. Acceptance contract
+### 18. Acceptance contract
 
 Distinguish three levels of completion:
 

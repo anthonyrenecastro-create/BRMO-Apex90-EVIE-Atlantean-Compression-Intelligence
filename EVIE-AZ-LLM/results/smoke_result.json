@@ -5,10 +5,6 @@
   "steps": 60,
   "param_count": 426752,
   "checkpoint": "checkpoints/demo-smoke.pt",
-  "ledger": "results/demo-smoke-public/ledger.jsonl",
-  "ledger_ok": true,
-  "ledger_entries": 4,
-  "ledger_errors": [],
   "checkpoint_sha256": "af69e8200a290b2c948313c5d8be185e05b809e506f9aacf5dbd065ce3e43a4e",
   "capability": "synthetic smoke only; not language quality evidence"
 }

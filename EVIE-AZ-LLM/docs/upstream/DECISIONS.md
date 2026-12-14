@@ -11,7 +11,7 @@
   names, and licenses. Repairs happen in separate commits and are documented
   here, per directive section 0.
 - **D3. Standalone duplicate uploads not imported.** The separately uploaded
-  MCAL zip, BlackBox zip, and the two `.crdownload` files are byte-identical to
+  MCAL zip and the two `.crdownload` files are byte-identical to
   bundle copies (hash-verified) and are recorded in SOURCE_PROVENANCE.md
   instead of being imported twice.
 - **D4. Quadra-Seer stays a separate codebase.** Its repo snapshot is held as a
@@ -25,12 +25,10 @@
   control; HRMIT/HRMIT-FD must earn promotion through the directive's gates.
 - **D7. FieldKit deferred (operator directive, 2026-12-03).** FieldKit is not
   essential to the initial build; its Android implementation adds an
-  unnecessary platform dependency at this stage. Accountability rests on
-  BlackBox. In place of FieldKit integration, a lightweight server-side policy
-  and verification gateway will be implemented under `services/policy/`
-  (default-deny, allowlisted, decisions recorded to BlackBox). The FieldKit
-  reference PDFs remain documentation only; the upstream `fieldkit_bridge`
-  module stays unmodified in the BlackBox snapshot, unused.
+  unnecessary platform dependency at this stage. In place of FieldKit
+  integration, a lightweight server-side policy and verification gateway
+  will be implemented under `services/policy/` (default-deny, allowlisted).
+  The FieldKit reference PDFs remain documentation only.
 - **D8. HRMIT v1 full source received (2026-12-03).** The operator supplied the
   complete `hrmit-intelligence-version-1.0` repository snapshot (343 files,
   incl. `hrm/generation/`, `hrm/learning/train_prompt_conditioned.py`,
@@ -53,13 +51,7 @@
   label-mask form; padding is right-padding with id 0 plus explicit
   attention/label masks — there is no PAD id in the byte vocabulary and
   EOS (256) is never padding.
-- **D11. BlackBox from the first run, dev-grade only for now.** The
-  original BlackBox suite passes (24 passed, 1 skipped — the FieldKit
-  bridge test self-skips; D7). The Gate 1 smoke run's ledger (4 entries)
-  verifies PASS via the package's independent verifier, in-process and
-  via its CLI. Gate 1 used a dev `FileSigner` and a local `FileSink`;
-  no independent witness or HSM yet (directive section 6 production
-  requirements remain open).
+- **D11. [Removed 2026-12-13 per owner directive.]**
 - **D12. RESOLVED (operator, 2026-12-03): HRMIT v1 carries NO license.** The v1 code is unlicensed / all rights reserved; no license file is added to it and it is not covered by any AGPL framing in this project. As the operator's own code it may be imported into this private repository with that status recorded in provenance. (Earlier heading: HRMIT v1 inventoried; import blocked on licensing.) The
   full gated generator exists in the v1 snapshot
   (`hrm/generation/hrm_text.py`, `HRMCognitionText`), along with the
@@ -81,7 +73,7 @@
   frontend, with no silent fallbacks — unimplemented endpoints fail closed
   with typed unavailable states. Experimental surfaces are feature-flagged:
   the HRMIT/Atlantean research dashboard defaults OFF until Gate 4; Gate 3
-  panels (MCAL memory, Triunity orchestration, BlackBox verification, Vault)
+  panels (MCAL memory, Triunity orchestration, Vault)
   render explicit not-yet-implemented states. Frontend and backend evolve
   independently; the API contract is the only seam. Build verified in the
   staging area (vite build passes; 12/12 unit tests pass; 6 TypeScript errors
@@ -95,15 +87,11 @@
   per-token SSE streaming, all from the native AZ-Transformer. The
   policy gateway (D7) is implemented in `services/policy/` —
   default-deny, allowlist = inference + selection of `available`
-  models, every decision recorded to BlackBox. The registry is honest:
+  models. The registry is honest:
   `az-transformer-cpu-smoke` is `available` (the Gate 1 smoke
   checkpoint); `az-transformer-research` is listed `disabled` — no
   checkpoint exists, and there is deliberately no code path that
-  serves an untrained model. Every inference request leaves a BlackBox
-  receipt (model id, prompt SHA-256 — never raw prompt text, token
-  counts, latency); the service ledger verifies PASS with the
-  package's independent verifier. Dev `FileSigner`, local sink, no
-  independent witness (D11 still applies). All Gate 3/4 contract
+  serves an untrained model. All Gate 3/4 contract
   surfaces are routed as fail-closed 501 `not_implemented` stubs — no
   fake data. Full record: `docs/gate1-5-service-results.md`.
 - **D15. HRMIT v1 imported, code only (operator directive, 2026-12-03).**

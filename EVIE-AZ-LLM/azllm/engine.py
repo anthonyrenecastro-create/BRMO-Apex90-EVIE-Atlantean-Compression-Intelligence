@@ -12,7 +12,6 @@ from tokenizer import ByteTokenizer
 from research.pvram.manager import TieredMemory, CapacityError, IntegrityError
 from research.pvram.kv_adapter import CachedInference
 from research.pvram.fields import FieldAdvisor
-from .audit import Audit
 
 @dataclass(frozen=True)
 class MemoryConfig:
@@ -60,7 +59,6 @@ class LocalModel:
             raise ValueError('top_p must be in (0,1]')
         memory=memory or MemoryConfig()
         if memory.gpu_bytes and self.device.type!='cuda': raise ValueError('GPU cache requires CUDA model device')
-        audit=Audit(self.runtime/'audit','inference')
         mem=None
         used_mode=memory.mode; fallback=None; advisory_steps=0; advisory_failures=0
         peak={}; counts={}; generated=[]; stopped=False; spi_reads=spi_writes=0; cache_instance=None
@@ -68,14 +66,10 @@ class LocalModel:
         kept=len(ids); gen=torch.Generator(device=self.device).manual_seed(seed)
         start=time.perf_counter()
         try:
-            audit.note({'event':'inference_start','model_hash':self.hash,'prompt_tokens':kept,
-                        'requested_cache':memory.mode,'max_new':max_new,'seed':seed,'model':self.model_id,
-                        'spi_mode':self.model.cfg.spi_mode,'spi_scale':self.model.cfg.spi_scale})
             cache=None; advisor=None
             if memory.mode!='baseline':
                 mem=TieredMemory(self.runtime/'scratch',ram_bytes=memory.ram_bytes,
-                    disk_bytes=memory.disk_bytes,gpu_bytes=memory.gpu_bytes,device=str(self.device),
-                    event_sink=audit.note)
+                    disk_bytes=memory.disk_bytes,gpu_bytes=memory.gpu_bytes,device=str(self.device))
                 cache=cache_instance=CachedInference(self.model,mem,tier=memory.mode)
                 if memory.field_advisory: advisor=FieldAdvisor()
             with torch.inference_mode():
@@ -86,7 +80,6 @@ class LocalModel:
                         except CapacityError:
                             # Only a capacity failure allows baseline fallback. Corruption fails closed.
                             fallback='cache_capacity'; used_mode='baseline-fallback'; cache=None
-                            audit.note({'event':'cache_fallback','reason':fallback})
                         if cache is not None and advisor is not None:
                             target='gpu' if memory.mode=='gpu' else 'ram'
                             stats=mem.stats(); budget=mem.budgets[target]
@@ -108,14 +101,8 @@ class LocalModel:
                 spi_reads,spi_writes=cache_instance.spi_reads,cache_instance.spi_writes
             if mem is not None:
                 stats=mem.stats(); peak=stats['peak_payload_bytes']; counts=stats
-                if stats['audit_failures']: raise RuntimeError('memory event audit failed; no completion released')
                 mem.close(); mem=None
             elapsed=time.perf_counter()-start
-            audit.note({'event':'inference_end','model_hash':self.hash,'completion_tokens':len(generated),
-                        'finish_reason':'eos' if stopped else 'length','cache':used_mode,
-                        'peak_payload_bytes':peak,'field_advisory_steps':advisory_steps,
-                        'spi_cache_reads':spi_reads,'spi_cache_writes':spi_writes})
-            receipt=audit.finish()
             return {'model':self.model_id,'model_hash':self.hash,'spi':self.info()['spi'],'response':self.tokenizer.decode(generated),
                     'token_ids':generated,'finish_reason':'eos' if stopped else 'length',
                     'usage':{'prompt_tokens':kept,'completion_tokens':len(generated)},
@@ -123,10 +110,7 @@ class LocalModel:
                               'stats':counts,'spi_cache_reads':spi_reads,'spi_cache_writes':spi_writes,
                               'field_advisory_steps':advisory_steps,
                               'field_advisory_failures':advisory_failures},
-                    'elapsed_seconds':elapsed,'receipt':receipt,'capability':self.info()['capability']}
+                    'elapsed_seconds':elapsed,'capability':self.info()['capability']}
         except BaseException:
             if mem is not None: mem.close()
-            # Best-effort failure record; original exception is never hidden by an audit failure.
-            try: audit.note({'event':'inference_failed'}); audit.finish()
-            except Exception: pass
             raise

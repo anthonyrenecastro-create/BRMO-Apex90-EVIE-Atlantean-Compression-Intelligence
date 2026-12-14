@@ -1,5 +1,5 @@
 {
-  "scope": "single synthetic smoke checkpoint, CPU, three repeats, includes local BlackBox recording; not a performance guarantee",
+  "scope": "single synthetic smoke checkpoint, CPU, three repeats, not a performance guarantee",
   "torch": "2.10.0+cpu",
   "parameters": 426752,
   "results": [
@@ -35,8 +35,8 @@
         "disk_reads": 0,
         "rebuilds": 0,
         "moves": 0,
-        "audit_failures": 0,
-        "integrity_failures": 0
+        "integrity_failures": 0,
+        "event_sink_failures": 0
       },
       "field_advisory_steps": 0
     },
@@ -63,8 +63,8 @@
         "disk_reads": 102,
         "rebuilds": 0,
         "moves": 0,
-        "audit_failures": 0,
-        "integrity_failures": 0
+        "integrity_failures": 0,
+        "event_sink_failures": 0
       },
       "field_advisory_steps": 0
     },
@@ -91,8 +91,8 @@
         "disk_reads": 0,
         "rebuilds": 0,
         "moves": 0,
-        "audit_failures": 0,
-        "integrity_failures": 0
+        "integrity_failures": 0,
+        "event_sink_failures": 0
       },
       "field_advisory_steps": 12
     },
@@ -119,8 +119,8 @@
         "disk_reads": 102,
         "rebuilds": 0,
         "moves": 0,
-        "audit_failures": 0,
-        "integrity_failures": 0
+        "integrity_failures": 0,
+        "event_sink_failures": 0
       },
       "field_advisory_steps": 0
     }

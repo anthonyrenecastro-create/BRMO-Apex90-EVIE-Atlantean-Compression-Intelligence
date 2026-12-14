@@ -4,7 +4,7 @@ A checkpoint is a single torch.save file containing the config, the
 model state_dict, and a metadata dict (step, seed, notes). The model
 hash is the SHA-256 over the canonical concatenation of parameter
 bytes — used to identify exactly which weights produced a result
-(e.g. in BlackBox training records).
+(e.g. in training records).
 """
 
 from __future__ import annotations

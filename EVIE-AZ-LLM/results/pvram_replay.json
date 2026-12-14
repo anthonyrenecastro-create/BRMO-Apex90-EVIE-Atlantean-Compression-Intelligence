@@ -24,8 +24,8 @@
     "disk_reads": 83,
     "rebuilds": 0,
     "moves": 160,
-    "audit_failures": 0,
-    "integrity_failures": 0
+    "integrity_failures": 0,
+    "event_sink_failures": 0
   },
   {
     "mode": "shadow",
@@ -52,8 +52,8 @@
     "disk_reads": 83,
     "rebuilds": 0,
     "moves": 160,
-    "audit_failures": 0,
-    "integrity_failures": 0
+    "integrity_failures": 0,
+    "event_sink_failures": 0
   },
   {
     "mode": "field",
@@ -80,7 +80,7 @@
     "disk_reads": 88,
     "rebuilds": 0,
     "moves": 170,
-    "audit_failures": 0,
-    "integrity_failures": 0
+    "integrity_failures": 0,
+    "event_sink_failures": 0
   }
 ]

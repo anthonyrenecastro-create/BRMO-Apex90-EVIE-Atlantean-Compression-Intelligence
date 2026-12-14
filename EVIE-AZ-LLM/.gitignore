@@ -8,8 +8,5 @@ checkpoints/*
 *.jsonl
 *.pyc
 !checkpoints/demo-smoke.pt
-!results/demo-smoke-public/ledger.jsonl
-!results/demo-smoke-public/vault.jsonl
-!results/demo-smoke-public/checkpoints.jsonl
 .cache/
 !checkpoints/demo-atlantean.pt

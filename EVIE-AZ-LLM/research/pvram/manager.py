@@ -57,7 +57,7 @@ class TieredMemory:
         self._lock = threading.RLock()
         self._sink = event_sink
         self.counts = dict(reads=0, fast_hits=0, disk_reads=0, rebuilds=0,
-                           moves=0, audit_failures=0, integrity_failures=0)
+                           moves=0, event_sink_failures=0, integrity_failures=0)
 
     def _check(self):
         if self._closed: raise RuntimeError('memory manager closed')
@@ -70,7 +70,7 @@ class TieredMemory:
                 msg.update(object_id=entry.opaque_id, tier=entry.tier,
                            logical_bytes=entry.size, stored_bytes=entry.stored)
             try: self._sink(msg)
-            except Exception: self.counts['audit_failures'] += 1
+            except Exception: self.counts['event_sink_failures'] += 1
 
     def _tick(self):
         self._clock += 1
@@ -234,10 +234,3 @@ class TieredMemory:
     def __enter__(self): return self
     def __exit__(self, *_): self.close()
 
-
-def blackbox_sink(recorder, session='pvram-research'):
-    """Use the existing BlackBox Recorder.record contract. Local receipts only.
-    The reference manager counts sink failures; strict transactional audit is pending.
-    """
-    def emit(event): recorder.record('note', event, session=session)
-    return emit

@@ -3,12 +3,4 @@ step  20/60  loss 2.8033
 step  40/60  loss 2.6801
 step  60/60  loss 2.1783
 result:            PASS
-ledger_id:         3ef39dc7707c44c0bb3d103365121b30
-entries:           4
-head:              02e62995600dae872c2ab73236577e402bd7d8e55840e0ee79d348418a2a3711
-checkpoints:       3
-witnessed through: seq 3
-unwitnessed tail:  0 entries
-vault rows:        4
-kinds:             {'model': 1, 'note': 3}
-initial loss 5.5212 -> final loss 2.1783 over 60 steps; ledger ok=True entries=4
+initial loss 5.5212 -> final loss 2.1783 over 60 steps

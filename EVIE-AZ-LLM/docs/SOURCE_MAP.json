@@ -14,21 +14,21 @@
       "file": ".gitignore",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/.gitignore",
       "source_sha256": "82fdb073b839cb5fdc8990de267cc9852c94c0d72d84dd513442ef1d1ba00e5d",
-      "delivered_sha256": "76c80537359e3a6b311e539eab1127a57b735b7eb2e62bcce0f1e51327cc4120",
+      "delivered_sha256": "a88421707f7710f6219cb0c92b1a250005242aa9a1e333ec30bbc395e422ba58",
       "status": "adapted"
     },
     {
       "file": ".gitlab-ci.yml",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/.gitlab-ci.yml",
       "source_sha256": "4fb2fde1f877d071010ac05766b54bdd939e012e06328b23c37115509c1d8cbd",
-      "delivered_sha256": "4fb2fde1f877d071010ac05766b54bdd939e012e06328b23c37115509c1d8cbd",
-      "status": "unchanged"
+      "delivered_sha256": "2f6059983ba59249f5c0ec3dd4fe83c4ad6d2f2210699f1c2fb31145b55f5618",
+      "status": "adapted"
     },
     {
       "file": "README.md",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/README.md",
       "source_sha256": "8c0df557dfc3ebd3decc9781389e1bccc194e33c0871932cb28d5a21fc6e2b74",
-      "delivered_sha256": "5e8059b56aca920c148a799e8d2a8e7a0a159ecc32d01979f8e638c9d6465628",
+      "delivered_sha256": "5686c7bfd98464f33d9230b1a6be1eab99716074d6dd8485a3e4783e815dfc9c",
       "status": "adapted"
     },
     {
@@ -53,24 +53,17 @@
       "status": "adapted"
     },
     {
-      "file": "azllm/audit.py",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/azllm/audit.py",
-      "source_sha256": "c0ccdd398dd26e7c7a151d19f3371bc341059d2c32500e841a3f11a8387a38c4",
-      "delivered_sha256": "c0ccdd398dd26e7c7a151d19f3371bc341059d2c32500e841a3f11a8387a38c4",
-      "status": "unchanged"
-    },
-    {
       "file": "azllm/engine.py",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/azllm/engine.py",
       "source_sha256": "885f9fd6ee1ac936368dbad3f434ae933dd8657d9254b5517683b6b1fd4b00e1",
-      "delivered_sha256": "48d193368d10cc8e7436f66c9811abf98d7beff19cafc048ac6bdf95ccebd576",
+      "delivered_sha256": "54549e8c44825bf387649228eb029deeb70edcf55b64e07cf91c3c1fc1bba509",
       "status": "adapted"
     },
     {
       "file": "azllm/train.py",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/azllm/train.py",
       "source_sha256": "d4c3071073e5070068f799988f11a3fd420dfec110cbc4e893cdce076ea1683d",
-      "delivered_sha256": "5f86c382fcf024880f6a34196511b70996a98ab5683f8ffd219301328c7d4770",
+      "delivered_sha256": "96024154abd1a1886cac03a642da170da1cda919245a09d62306b7ee7afaf80e",
       "status": "adapted"
     },
     {
@@ -112,14 +105,14 @@
       "file": "docs/ATLANTEAN_INTEGRATION.md",
       "source": null,
       "source_sha256": null,
-      "delivered_sha256": "0a286bba0335244e5fe74f01bd80ccd062aaca3193031a77bef1df7e500493c8",
+      "delivered_sha256": "8d8fcfe77398d36bb9af260a567c55c0495708a04d6202761c1a2d3fdc54305f",
       "status": "generated"
     },
     {
       "file": "docs/INTEGRATION_AND_LIMITS.md",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/docs/INTEGRATION_AND_LIMITS.md",
       "source_sha256": "2a3747695ff46731409fbbf4a007bd5b6bbf8acad69c04c020c4a9a30f7636d0",
-      "delivered_sha256": "2edeaa89882f36230d50f2f9de29e881b0f0070dcb4257932320751644d27ce7",
+      "delivered_sha256": "9b2dd58f96a23cf36ddecb7052b5a58597e000918c0823f74c4d19afe9addd0e",
       "status": "adapted"
     },
     {
@@ -133,36 +126,36 @@
       "file": "docs/reference/HRMIT_FD_MASTER_DIRECTIVE.md",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/docs/reference/HRMIT_FD_MASTER_DIRECTIVE.md",
       "source_sha256": "cdb9f2840c2a1a12adc131f222eea03cc76baf21a1b677492764baa09b84a403",
-      "delivered_sha256": "cdb9f2840c2a1a12adc131f222eea03cc76baf21a1b677492764baa09b84a403",
-      "status": "unchanged"
+      "delivered_sha256": "dd4e5ef52f37e4f44abd18b34cfb62285e7fbb47fe42539b82b094c605cbc35e",
+      "status": "adapted"
     },
     {
       "file": "docs/upstream/AZ_LLM_v0.1.0_MANIFEST.sha256",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/MANIFEST.sha256",
       "source_sha256": "b7618b590c2d41336bac44fae5bdbc7cc348c1a3ede6ddf6397f0662d2a043e1",
-      "delivered_sha256": "b7618b590c2d41336bac44fae5bdbc7cc348c1a3ede6ddf6397f0662d2a043e1",
-      "status": "unchanged"
+      "delivered_sha256": "a6eea10ee9971f005fb10e18e8d436be414bba75f55d65f602d57ee9da9aeae9",
+      "status": "adapted"
     },
     {
       "file": "docs/upstream/AZ_LLM_v0.1.0_SOURCE_MAP.json",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/docs/SOURCE_MAP.json",
       "source_sha256": "9d0b9c74fa7f532937921b0631b2b45d88dfe2c72f0cbf4fd33f3b820df1ff64",
-      "delivered_sha256": "9d0b9c74fa7f532937921b0631b2b45d88dfe2c72f0cbf4fd33f3b820df1ff64",
-      "status": "unchanged"
+      "delivered_sha256": "279ce8dc2678ab8f268a6987876e106530ca89a7f091f05f9899e484843937f3",
+      "status": "adapted"
     },
     {
       "file": "docs/upstream/DECISIONS.md",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/docs/upstream/DECISIONS.md",
       "source_sha256": "a7baa5bbd1265f2248bf3e37f76da239f0a904a2cdef9fcdbf2020463bad1c5c",
-      "delivered_sha256": "a7baa5bbd1265f2248bf3e37f76da239f0a904a2cdef9fcdbf2020463bad1c5c",
-      "status": "unchanged"
+      "delivered_sha256": "51fdca1834d05842964ea641126a5558cf0f7fb8389e58b1e770bc6513a60653",
+      "status": "adapted"
     },
     {
       "file": "docs/upstream/EVIE_NEXT_DIRECTIVE.md",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/docs/upstream/EVIE_NEXT_DIRECTIVE.md",
       "source_sha256": "7c0de62c689f3519199f4cddc723f06d4c17516c48d4975a63f79a74c84dc023",
-      "delivered_sha256": "7c0de62c689f3519199f4cddc723f06d4c17516c48d4975a63f79a74c84dc023",
-      "status": "unchanged"
+      "delivered_sha256": "85379897f728f9e6210696473a719ec9044a9fe7d45010b0c5d2ccf274cd32db",
+      "status": "adapted"
     },
     {
       "file": "docs/upstream/PVRAM_MANIFEST.sha256",
@@ -175,8 +168,8 @@
       "file": "docs/upstream/PVRAM_REPLAY_RESULTS.json",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/docs/upstream/PVRAM_REPLAY_RESULTS.json",
       "source_sha256": "cddfa2973de12c8b43469354de912f5fb9119ac881984d773661b10490f98157",
-      "delivered_sha256": "cddfa2973de12c8b43469354de912f5fb9119ac881984d773661b10490f98157",
-      "status": "unchanged"
+      "delivered_sha256": "a1a96fdc7fd2985e757d0d4d5ea8f3d76a89cf69c616b827a3466aeb20a617f7",
+      "status": "adapted"
     },
     {
       "file": "docs/upstream/PVRAM_TEST_RESULTS.txt",
@@ -203,29 +196,29 @@
       "file": "docs/upstream/README_PVRAM.md",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/docs/upstream/README_PVRAM.md",
       "source_sha256": "bcee802bb0d4aa59e29aae5b0261501fd2ba91e55573d71a0fe2c5f4841b38f1",
-      "delivered_sha256": "bcee802bb0d4aa59e29aae5b0261501fd2ba91e55573d71a0fe2c5f4841b38f1",
-      "status": "unchanged"
+      "delivered_sha256": "73dd393fd1b47ac9cb6aca08f4d1ad5ce50f9ca917cb9db1e827e95be32d1b47",
+      "status": "adapted"
     },
     {
       "file": "docs/upstream/SOURCE_PROVENANCE.md",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/docs/upstream/SOURCE_PROVENANCE.md",
       "source_sha256": "0d492acc109bad4c36999593f2d56a4d2da143e6687379927321fb1b73a86d25",
-      "delivered_sha256": "0d492acc109bad4c36999593f2d56a4d2da143e6687379927321fb1b73a86d25",
-      "status": "unchanged"
+      "delivered_sha256": "d09d859262c03be52633da725d4e9ba2bdb6bf1a622fd89d517e89519bccec04",
+      "status": "adapted"
     },
     {
       "file": "docs/upstream/gate1-5-service-results.md",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/docs/upstream/gate1-5-service-results.md",
       "source_sha256": "85d78e92ea721a58f13012f764404a6bff961cae572c3ca818a557efcb7dce18",
-      "delivered_sha256": "85d78e92ea721a58f13012f764404a6bff961cae572c3ca818a557efcb7dce18",
-      "status": "unchanged"
+      "delivered_sha256": "5bdd8911eefef6fad49b3cb8de3ed52ca97ede55addffa5a4380d0cde3cfc436",
+      "status": "adapted"
     },
     {
       "file": "docs/upstream/gate1-results.md",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/docs/upstream/gate1-results.md",
       "source_sha256": "b493c407ff89290beb7f032435309d5b0dd553a5fda7f6a3040c75d1001ee81b",
-      "delivered_sha256": "b493c407ff89290beb7f032435309d5b0dd553a5fda7f6a3040c75d1001ee81b",
-      "status": "unchanged"
+      "delivered_sha256": "782810046d080cf730424b175e184529bdedce9863753ba449d6521e590261ea",
+      "status": "adapted"
     },
     {
       "file": "evaluation/__init__.py",
@@ -238,7 +231,7 @@
       "file": "evaluation/atlantean_trial.py",
       "source": null,
       "source_sha256": null,
-      "delivered_sha256": "188ab9a7218e34b29012e6469a5e93b6288c92529a1097e25f8ab8134f92611a",
+      "delivered_sha256": "0a60d57d4bc150eb638e663741eaee42c8d37fec2ea9bb1fd82602caac6cb003",
       "status": "generated"
     },
     {
@@ -252,8 +245,8 @@
       "file": "evaluation/standalone_benchmark.py",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/evaluation/standalone_benchmark.py",
       "source_sha256": "c600d87055bcd5142b1006e4a696069f8bccc5064f7666d842543ade2e0cda37",
-      "delivered_sha256": "c600d87055bcd5142b1006e4a696069f8bccc5064f7666d842543ade2e0cda37",
-      "status": "unchanged"
+      "delivered_sha256": "5a945f8066ae21dd99ad307ec1f78b4db74555bfd9e4d2998473432b346189c0",
+      "status": "adapted"
     },
     {
       "file": "models/__init__.py",
@@ -280,7 +273,7 @@
       "file": "models/transformer/checkpoint.py",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/models/transformer/checkpoint.py",
       "source_sha256": "b5f9d3d8b7f072209b4d63d21f370f065612d318108f4f6655b0989741678b51",
-      "delivered_sha256": "f576b24c923afa73d78422b60279a0a003ea000230401bcc8638c79a3ee81448",
+      "delivered_sha256": "a5d4a7d1a45195ecf981f786469442a2ad2dad30fa695b8e056e3f2818d4133f",
       "status": "adapted"
     },
     {
@@ -322,8 +315,8 @@
       "file": "requirements.txt",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/requirements.txt",
       "source_sha256": "b09d23e9e58c2db4e86f12abc71979566a9a0c230c998f61eda2668619d8354f",
-      "delivered_sha256": "b09d23e9e58c2db4e86f12abc71979566a9a0c230c998f61eda2668619d8354f",
-      "status": "unchanged"
+      "delivered_sha256": "8eb39004e13dac6b731875a6d7d751d49b7bc6b3ebc45c70b0f7b80b11e0870b",
+      "status": "adapted"
     },
     {
       "file": "research/__init__.py",
@@ -378,8 +371,8 @@
       "file": "research/pvram/manager.py",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/research/pvram/manager.py",
       "source_sha256": "62195f1c397ee64e4143252b5bfe838a9d171fccae948255f61f1dbd2fe10a80",
-      "delivered_sha256": "62195f1c397ee64e4143252b5bfe838a9d171fccae948255f61f1dbd2fe10a80",
-      "status": "unchanged"
+      "delivered_sha256": "1ca31e0228327665797db5cd150337464eb4e0539fb90cc1c3927bec31a2807d",
+      "status": "adapted"
     },
     {
       "file": "results/ATLANTEAN_ENVIRONMENT.json",
@@ -399,232 +392,64 @@
       "file": "results/atlantean_paired_smoke.json",
       "source": null,
       "source_sha256": null,
-      "delivered_sha256": "c3bfe11aa7144a3673c1e42f5d18eb706211bb286223a3550765241ef57f6324",
+      "delivered_sha256": "8afd4aa74e539ee5c5843da778fcde3bb04918b55f1bdf16e663d2c59618c9b8",
       "status": "generated"
     },
     {
       "file": "results/atlantean_test_results.txt",
       "source": null,
       "source_sha256": null,
-      "delivered_sha256": "e64646c7dd89af9dafe1669e25493290601293bf4d58636f6346c59160a5ac8e",
+      "delivered_sha256": "03f6bdd270dec808c90294792fac705e2bb99b3e08c8fa115dcfd3e201dcbbe0",
       "status": "generated"
-    },
-    {
-      "file": "results/demo-inference-public/checkpoints.jsonl",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/demo-inference-public/checkpoints.jsonl",
-      "source_sha256": "e1e8c3d236d0d3984f27bc43d0bea7ad8ebd384b55b518086621846e3f5dac0b",
-      "delivered_sha256": "e1e8c3d236d0d3984f27bc43d0bea7ad8ebd384b55b518086621846e3f5dac0b",
-      "status": "unchanged"
-    },
-    {
-      "file": "results/demo-inference-public/device.pub",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/demo-inference-public/device.pub",
-      "source_sha256": "f7cc5eb79be20e808a026ac21ae1b9e98e37c1fffc831fbb14593ac5073cbfe1",
-      "delivered_sha256": "f7cc5eb79be20e808a026ac21ae1b9e98e37c1fffc831fbb14593ac5073cbfe1",
-      "status": "unchanged"
-    },
-    {
-      "file": "results/demo-inference-public/ledger.jsonl",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/demo-inference-public/ledger.jsonl",
-      "source_sha256": "ffdcdf24c09e0d46f1d92e7afc63f13936c361a670a217ecc625b466c42a436a",
-      "delivered_sha256": "ffdcdf24c09e0d46f1d92e7afc63f13936c361a670a217ecc625b466c42a436a",
-      "status": "unchanged"
-    },
-    {
-      "file": "results/demo-inference-public/metadata.jsonl",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/demo-inference-public/metadata.jsonl",
-      "source_sha256": "74d24edf9e8d955e448d0b19c8a6c66769728200310754053763756b94bf219e",
-      "delivered_sha256": "74d24edf9e8d955e448d0b19c8a6c66769728200310754053763756b94bf219e",
-      "status": "unchanged"
-    },
-    {
-      "file": "results/demo-smoke-public/checkpoints.jsonl",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/demo-smoke-public/checkpoints.jsonl",
-      "source_sha256": "a74cbdc0a4a844edf1f58a59cb520e467202c4233de5565ced368df0d8d66132",
-      "delivered_sha256": "a74cbdc0a4a844edf1f58a59cb520e467202c4233de5565ced368df0d8d66132",
-      "status": "unchanged"
-    },
-    {
-      "file": "results/demo-smoke-public/device.pub",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/demo-smoke-public/device.pub",
-      "source_sha256": "ca2231a87da515f85a3957f3cc15bb6b0dded74dcb0d7de690b0efb8933af2ff",
-      "delivered_sha256": "ca2231a87da515f85a3957f3cc15bb6b0dded74dcb0d7de690b0efb8933af2ff",
-      "status": "unchanged"
-    },
-    {
-      "file": "results/demo-smoke-public/ledger.jsonl",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/demo-smoke-public/ledger.jsonl",
-      "source_sha256": "ee513a03e9499cc23ca502ffde090b6af795f3ca47ed1e757fea973ad4ac69eb",
-      "delivered_sha256": "ee513a03e9499cc23ca502ffde090b6af795f3ca47ed1e757fea973ad4ac69eb",
-      "status": "unchanged"
-    },
-    {
-      "file": "results/demo-smoke-public/vault.jsonl",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/demo-smoke-public/vault.jsonl",
-      "source_sha256": "e8e608e6c3bce8d6319a5710507d950aba75dfc71a110ee5fea565aeb52dddff",
-      "delivered_sha256": "e8e608e6c3bce8d6319a5710507d950aba75dfc71a110ee5fea565aeb52dddff",
-      "status": "unchanged"
     },
     {
       "file": "results/demo_disk_inference.json",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/demo_disk_inference.json",
       "source_sha256": "8d3facfa4d3fc7942e804f80c56ad2d00550fbbd54f3fcd0d5521352103963d0",
-      "delivered_sha256": "8d3facfa4d3fc7942e804f80c56ad2d00550fbbd54f3fcd0d5521352103963d0",
-      "status": "unchanged"
+      "delivered_sha256": "55689ce2aa6b45e94460d3052f23d2299f004b22f54744ac73b79ee8e2e3f870",
+      "status": "adapted"
     },
     {
       "file": "results/pvram_replay.json",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/pvram_replay.json",
       "source_sha256": "fb13f6436e466e96d076aa04c1ffdbb6777530faefc4c0edb00776c99cc3e33f",
-      "delivered_sha256": "fb13f6436e466e96d076aa04c1ffdbb6777530faefc4c0edb00776c99cc3e33f",
-      "status": "unchanged"
-    },
-    {
-      "file": "results/research-trial-public/checkpoints.jsonl",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/research-trial-public/checkpoints.jsonl",
-      "source_sha256": "084649d935e730fb3a999e46235d2cf9dac9cd269c8edca4224cb8bbe7a39484",
-      "delivered_sha256": "084649d935e730fb3a999e46235d2cf9dac9cd269c8edca4224cb8bbe7a39484",
-      "status": "unchanged"
-    },
-    {
-      "file": "results/research-trial-public/device.pub",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/research-trial-public/device.pub",
-      "source_sha256": "4b995ef886752d9b99f0c60c5be23b91954d28d12f5f2e2ac3a92ba025347de1",
-      "delivered_sha256": "4b995ef886752d9b99f0c60c5be23b91954d28d12f5f2e2ac3a92ba025347de1",
-      "status": "unchanged"
-    },
-    {
-      "file": "results/research-trial-public/ledger.jsonl",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/research-trial-public/ledger.jsonl",
-      "source_sha256": "deb5375ecf870cf2419b91a79180a8c4ad9a4025a6380cb5482da021aaa1f8ea",
-      "delivered_sha256": "deb5375ecf870cf2419b91a79180a8c4ad9a4025a6380cb5482da021aaa1f8ea",
-      "status": "unchanged"
-    },
-    {
-      "file": "results/research-trial-public/metadata.jsonl",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/research-trial-public/metadata.jsonl",
-      "source_sha256": "6c2f7f4459a1902de26e022ef4dca510780ac3543429cdfa76db1c3d1d725c3d",
-      "delivered_sha256": "6c2f7f4459a1902de26e022ef4dca510780ac3543429cdfa76db1c3d1d725c3d",
-      "status": "unchanged"
+      "delivered_sha256": "60a5ebd6701e07c49af5cbda09274e998d907d4ec7abb895e758d2f9c1957bc6",
+      "status": "adapted"
     },
     {
       "file": "results/research_two_step_trial.json",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/research_two_step_trial.json",
       "source_sha256": "b421f09eb8ed9f77c3d7c75f300ae1670ce444383366c9da73f7ea1b35deffe8",
-      "delivered_sha256": "b421f09eb8ed9f77c3d7c75f300ae1670ce444383366c9da73f7ea1b35deffe8",
-      "status": "unchanged"
+      "delivered_sha256": "740dfcaf59e972672c816c1f8354d5aa1657fe1a098240b86fd2185ac439c9d6",
+      "status": "adapted"
     },
     {
       "file": "results/smoke_result.json",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/smoke_result.json",
       "source_sha256": "961535091dcfafc52899bf4fe03b40d9c3e753abd4aa82ea77c8281bc1a465b7",
-      "delivered_sha256": "961535091dcfafc52899bf4fe03b40d9c3e753abd4aa82ea77c8281bc1a465b7",
-      "status": "unchanged"
+      "delivered_sha256": "be60c75f12e5229e347ff026392349265dfc0672108f078fda841691859d734a",
+      "status": "adapted"
     },
     {
       "file": "results/smoke_run.txt",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/smoke_run.txt",
       "source_sha256": "bf87df7b39eee1f48dd20fc467cbdc19f05e7e471df89d44919c723a532cca76",
-      "delivered_sha256": "bf87df7b39eee1f48dd20fc467cbdc19f05e7e471df89d44919c723a532cca76",
-      "status": "unchanged"
+      "delivered_sha256": "c4b614a6d6720069a836d76b0d6190b86369b875b43a256b61c413bee1b80758",
+      "status": "adapted"
     },
     {
       "file": "results/standalone_benchmark.json",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/standalone_benchmark.json",
       "source_sha256": "a5ba8ac7e12884a910fef71372c657e506fbcb5048bbd245fc26cb12dc05046e",
-      "delivered_sha256": "a5ba8ac7e12884a910fef71372c657e506fbcb5048bbd245fc26cb12dc05046e",
-      "status": "unchanged"
+      "delivered_sha256": "7eee358b31f6f4a55bd8c28039ac0023e82696ee9774ffa1a61242bae3a617a1",
+      "status": "adapted"
     },
     {
       "file": "results/test_results.txt",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/results/test_results.txt",
       "source_sha256": "a2d0604a8a8c649e25fb230c6794665390f97af7d85551d083c67869e5518eb3",
-      "delivered_sha256": "a2d0604a8a8c649e25fb230c6794665390f97af7d85551d083c67869e5518eb3",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/README.md",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/README.md",
-      "source_sha256": "a4f9d13846c37b7552865e70c717c3c5d604b2c6289e9794392725f9dc7a8e36",
-      "delivered_sha256": "a4f9d13846c37b7552865e70c717c3c5d604b2c6289e9794392725f9dc7a8e36",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/blackbox/__init__.py",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/blackbox/__init__.py",
-      "source_sha256": "13180cfd1c79fbdef6b143827ecebe5e0b816c3ca37f0069ddc1702f421a24e1",
-      "delivered_sha256": "13180cfd1c79fbdef6b143827ecebe5e0b816c3ca37f0069ddc1702f421a24e1",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/blackbox/__main__.py",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/blackbox/__main__.py",
-      "source_sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
-      "delivered_sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/blackbox/checkpoint.py",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/blackbox/checkpoint.py",
-      "source_sha256": "7f92c271219c164f6375bbd86a76304432b6ee3af3a8aa928a3c1f5683ae5e4c",
-      "delivered_sha256": "7f92c271219c164f6375bbd86a76304432b6ee3af3a8aa928a3c1f5683ae5e4c",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/blackbox/cli.py",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/blackbox/cli.py",
-      "source_sha256": "76222f45315e723d0a7b08c68ac747a6b9d0a3d21ae85c88e65a61444a1cc91a",
-      "delivered_sha256": "76222f45315e723d0a7b08c68ac747a6b9d0a3d21ae85c88e65a61444a1cc91a",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/blackbox/crypto.py",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/blackbox/crypto.py",
-      "source_sha256": "af892679e0a056ad26b0d35764ed43e9c689d045e9c121b9fffcc81213c5e2f0",
-      "delivered_sha256": "af892679e0a056ad26b0d35764ed43e9c689d045e9c121b9fffcc81213c5e2f0",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/blackbox/fieldkit_bridge.py",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/blackbox/fieldkit_bridge.py",
-      "source_sha256": "429fbf5deb4d25c7e52e6ada44c87c39bc762f2c9fcd56cdd9dcfe3f3e5a21b4",
-      "delivered_sha256": "429fbf5deb4d25c7e52e6ada44c87c39bc762f2c9fcd56cdd9dcfe3f3e5a21b4",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/blackbox/recorder.py",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/blackbox/recorder.py",
-      "source_sha256": "dbd0a4473bc66ca72d3c73214d1590b5d95c3573c7cbd3f75b906b8435f58e8a",
-      "delivered_sha256": "dbd0a4473bc66ca72d3c73214d1590b5d95c3573c7cbd3f75b906b8435f58e8a",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/blackbox/verify.py",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/blackbox/verify.py",
-      "source_sha256": "20353da36fa9655bcaeaefbed096f67025cefa3a686eeae837b398f50b839520",
-      "delivered_sha256": "20353da36fa9655bcaeaefbed096f67025cefa3a686eeae837b398f50b839520",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/pyproject.toml",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/pyproject.toml",
-      "source_sha256": "89cf011934c30a53f325f64643d1b6f402930416c0d41c230ed4856b572a69d3",
-      "delivered_sha256": "89cf011934c30a53f325f64643d1b6f402930416c0d41c230ed4856b572a69d3",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/tests/test_attacks.py",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/tests/test_attacks.py",
-      "source_sha256": "9d52d4deea911d660249b67f2ca28222a76ad4eb7f1bfe72a8c4fc84350885a9",
-      "delivered_sha256": "9d52d4deea911d660249b67f2ca28222a76ad4eb7f1bfe72a8c4fc84350885a9",
-      "status": "unchanged"
-    },
-    {
-      "file": "services/accountability/blackbox-py/tests/test_fieldkit_bridge.py",
-      "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/services/accountability/blackbox-py/tests/test_fieldkit_bridge.py",
-      "source_sha256": "4a90d3a8a04f9273617eabb42eea06bb13528354ff0c04edaf2e2d81031445ea",
-      "delivered_sha256": "4a90d3a8a04f9273617eabb42eea06bb13528354ff0c04edaf2e2d81031445ea",
-      "status": "unchanged"
+      "delivered_sha256": "095e3c49d5327fbda330e5c58035a9ab76c7a464a5d86c44934085b187ec681c",
+      "status": "adapted"
     },
     {
       "file": "tests/test_atlantean_core.py",
@@ -637,22 +462,22 @@
       "file": "tests/test_evie_atlantean.py",
       "source": null,
       "source_sha256": null,
-      "delivered_sha256": "ae3188c9d17f7b75912f306579dd1af6ae8e5442aad6c50a5de7f4dd83e0fce3",
+      "delivered_sha256": "e42c154d13e6f78ac28cd441ad231876de068ee4c3be218c368478e5a921803b",
       "status": "generated"
     },
     {
       "file": "tests/test_pvram_overlay.py",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/tests/test_pvram_overlay.py",
       "source_sha256": "528f1d956639b8303dd6a54bf0d8eda77b65fc1284c50f41ef0f2d45891dd56e",
-      "delivered_sha256": "528f1d956639b8303dd6a54bf0d8eda77b65fc1284c50f41ef0f2d45891dd56e",
-      "status": "unchanged"
+      "delivered_sha256": "f052c72159f491ec5260792b7699df93b89f6c14d3bd4cc745d63cf3e949695b",
+      "status": "adapted"
     },
     {
       "file": "tests/test_standalone.py",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/tests/test_standalone.py",
       "source_sha256": "12d428b48c4cc338958394cb31727d5964cec1f43b25d046e467e34d97581e80",
-      "delivered_sha256": "12d428b48c4cc338958394cb31727d5964cec1f43b25d046e467e34d97581e80",
-      "status": "unchanged"
+      "delivered_sha256": "56c0aab04c2325e9be4d946cf0d1e36a106b05f8062dad416e777d8fb161674a",
+      "status": "adapted"
     },
     {
       "file": "tests/test_tokenizer.py",
@@ -700,8 +525,8 @@
       "file": "training/train_smoke.py",
       "source": "AZ-LLM_Standalone_pVRAM-T3n_v0.1.0 (1)(1).zip::AZ-LLM-Standalone/training/train_smoke.py",
       "source_sha256": "6cd03acfaa0017fb6c43977c6ddd9a48009f3f8df46458712c6b6cb1e721fcfb",
-      "delivered_sha256": "6cd03acfaa0017fb6c43977c6ddd9a48009f3f8df46458712c6b6cb1e721fcfb",
-      "status": "unchanged"
+      "delivered_sha256": "a9ee09d2efe68a063ba13a5e27163976054406b078c580ac9b2a3748126da5bd",
+      "status": "adapted"
     }
   ],
   "note": "Previous source map retained under docs/upstream. The current manifest covers the source map itself."

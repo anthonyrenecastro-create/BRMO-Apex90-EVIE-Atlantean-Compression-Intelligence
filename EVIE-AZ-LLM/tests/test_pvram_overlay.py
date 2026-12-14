@@ -54,7 +54,7 @@ def test_event_redaction_and_failure(tmp_path):
     assert len(events)==2 and 'private' not in repr(events)
     def fail(_): raise OSError('unavailable')
     with TieredMemory(tmp_path,ram_bytes=10,disk_bytes=100,event_sink=fail) as m:
-        m.put('k',b'x'); assert m.stats()['audit_failures']==1
+        m.put('k',b'x'); assert m.stats()['event_sink_failures']==1
 
 @pytest.mark.parametrize('tier',['ram','disk'])
 def test_kv_parity_and_rollover(tmp_path,tier):
@@ -72,20 +72,3 @@ def test_gpu_roundtrip(tmp_path):
     with TieredMemory(tmp_path,ram_bytes=10,disk_bytes=100,gpu_bytes=10) as m:
         m.put('g',b'gpu',tier='gpu'); assert m.get('g')==b'gpu'; m.move('g','ram'); assert m.get('g')==b'gpu'
 
-def test_blackbox_signed_bridge(tmp_path,monkeypatch):
-    from pathlib import Path
-    from research.pvram.manager import blackbox_sink
-    root=Path(__file__).resolve().parents[1]
-    monkeypatch.syspath_prepend(str(root/'services/accountability/blackbox-py'))
-    from blackbox.crypto import FileSigner,PublicKey
-    from blackbox.recorder import Recorder
-    from blackbox.verify import verify
-    signer=FileSigner.generate(); ledger=tmp_path/'ledger.jsonl'; vault=tmp_path/'vault.jsonl'
-    recorder=Recorder(ledger,signer,vault=vault)
-    with TieredMemory(tmp_path,ram_bytes=100,disk_bytes=100,event_sink=blackbox_sink(recorder)) as m:
-        m.put('secret-name',b'secret-value'); m.move('secret-name','disk'); assert m.get('secret-name')==b'secret-value'
-        assert m.stats()['audit_failures']==0
-    recorder.close()
-    report=verify(ledger,PublicKey.of(signer),vault_path=vault)
-    assert report.ok and report.entries==3 and report.vault_checked==3
-    assert 'secret' not in vault.read_text()

@@ -34,8 +34,8 @@ checkpoint weights. Metadata records mode, scale, reads and writes, not field or
 prompt contents. Scratch remains unencrypted and can survive abnormal process
 termination; pVRAM budgets exclude transient tensors and allocator overhead.
 
-The original FastAPI, token auth, local corpus training, tokenizer, and BlackBox
-recording path remain. The standalone Quadra Flask/social governance wrapper
+The original FastAPI, token auth, local corpus training, and tokenizer
+remain. The standalone Quadra Flask/social governance wrapper
 was not merged: it is not needed for native language generation and would add a
 second service and unrelated provider capability. The existing API is loopback
 only. No cloud, GitHub push, network service or external model was used.
@@ -69,15 +69,15 @@ See `../results/atlantean_test_results.txt` and
 `../results/atlantean_paired_smoke.json` for the current release. All original
 v0.1.0 results remain historical. Tests cover original weights, zero coupling,
 causality, mask, batch independence, solver stability, gradients, storage and
-context rollover, checkpoint integrity, API auth, audit and capacity fallback.
-The CUDA and FieldKit tests require unavailable capabilities.
+context rollover, checkpoint integrity, API auth and capacity fallback.
+The CUDA test requires an unavailable capability.
 
 On the five-seed example trial, mean final next-byte validation loss was
 3.492782 (original), 3.492042 (field-free LIF), 3.492016 (coupled). The paired
 coupled-minus-LIF mean was -0.0000265, with sample SD 0.0000711. The three-update
 runs took mean 0.078 s, 0.944 s, and 2.046 s respectively, including validation
-and audit within the local trainer. These measurements are specific to this
+within the local trainer. These measurements are specific to this
 small CPU setup, and do not show a meaningful benefit. The hybrid demo's greedy
 8-token completion agreed across full-context, RAM, and disk paths. RAM and disk
-paths each performed 16 SPI-state reads and 17 writes; all three receipts
-verified locally. Scratch disk was cleaned up after inference.
+paths each performed 16 SPI-state reads and 17 writes. Scratch disk was
+cleaned up after inference.

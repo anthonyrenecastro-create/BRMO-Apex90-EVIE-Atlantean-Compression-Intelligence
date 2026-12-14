@@ -2,14 +2,13 @@
 No dataset download, no external model weights. Not instruction tuning.
 """
 from __future__ import annotations
-import hashlib, json, math, time
+import hashlib, json, math, time, uuid
 from dataclasses import replace
 from pathlib import Path
 import torch
 from models.transformer.model import AZTransformer, lm_loss
 from models.transformer.config import research_config, smoke_config
-from models.transformer.checkpoint import save_checkpoint, model_hash, load_checkpoint
-from .audit import Audit
+from models.transformer.checkpoint import save_checkpoint, load_checkpoint
 
 
 def _corpus(path):
@@ -64,12 +63,8 @@ def train_text(train_path, validation_path, output, *, config='smoke', steps=100
                 x=windows(val,val_starts[start:start+batch]); npos=x.shape[0]*(cfg.context-1)
                 total+=float(lm_loss(model(x),x,torch.ones_like(x)))*npos; n+=npos
         return total/n,n
-    audit=Audit(Path(runtime)/'audit','training')
     started=time.perf_counter()
     try:
-        audit.note({'event':'train_start','train_sha256':th,'validation_sha256':vh,'config':cfg.to_dict(),
-                    'seed':seed,'steps':steps,'batch':batch,'lr':lr,'device':str(device),
-                    'rights_confirmed_by_operator':True,'initial_model_hash':init_hash})
         initial_val,nval=evaluate(); losses=[]
         model.train()
         for step in range(steps):
@@ -86,19 +81,15 @@ def train_text(train_path, validation_path, output, *, config='smoke', steps=100
               'final_train_loss':losses[-1],'initial_validation_loss':initial_val,'final_validation_loss':final_val,
               'validation_label_positions':nval,'training_label_positions':steps*batch*(cfg.context-1)}
         out.parent.mkdir(parents=True,exist_ok=True)
-        temp=out.with_name(out.name+'.tmp-'+audit.id)
+        temp=out.with_name(out.name+'.tmp-'+uuid.uuid4().hex)
         try:
             save_checkpoint(model,temp,meta=meta)
             digest=hashlib.sha256(temp.read_bytes()).hexdigest()
-            audit.note({'event':'train_end',**meta,'model_hash':model_hash(model),'checkpoint_sha256':digest})
-            receipt=audit.finish()
-            # Publish only after audit succeeds; no overwrite intended.
+            # Publish the completed checkpoint; no overwrite intended.
             if out.exists(): raise FileExistsError(out)
             temp.replace(out)
         finally: temp.unlink(missing_ok=True)
-        return {**meta,'parameters':model.num_parameters(),'checkpoint':str(out),'receipt':receipt,
+        return {**meta,'parameters':model.num_parameters(),'checkpoint':str(out),'checkpoint_sha256':digest,
                 'elapsed_seconds':time.perf_counter()-started}
     except BaseException:
-        try: audit.note({'event':'training_failed'}); audit.finish()
-        except Exception: pass
         raise
