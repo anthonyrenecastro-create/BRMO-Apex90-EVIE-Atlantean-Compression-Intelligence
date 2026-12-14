@@ -1,0 +1,87 @@
+{
+  "dataset": {
+    "path": "/content/enwik9",
+    "bytes": 1000000000,
+    "sha256": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+    "train_bytes": 990000000,
+    "holdout_bytes": 10000000,
+    "holdout_offset": 990000000
+  },
+  "preset": "evie-ce-6m",
+  "config": {
+    "name": "evie-ce-6m",
+    "d_model": 320,
+    "n_layer": 5,
+    "n_head": 5,
+    "context": 256,
+    "vocab_size": 257,
+    "mlp_expansion": 4,
+    "rope_theta": 10000.0,
+    "dropout": 0.0,
+    "parameter_count": 6229760
+  },
+  "parameters": 6229760,
+  "weight_bytes": {
+    "fp32": {
+      "precision": "fp32",
+      "parameters": 6229760,
+      "stored_bytes": 24919040,
+      "quantization_overhead_bytes": 0,
+      "hutter_counted_twice_bytes": 49838080
+    },
+    "fp16": {
+      "precision": "fp16",
+      "parameters": 6229760,
+      "stored_bytes": 12459520,
+      "quantization_overhead_bytes": 0,
+      "hutter_counted_twice_bytes": 24919040
+    },
+    "int8": {
+      "precision": "int8",
+      "parameters": 6229760,
+      "stored_bytes": 6230016,
+      "quantization_overhead_bytes": 256,
+      "hutter_counted_twice_bytes": 12460032
+    },
+    "int4": {
+      "precision": "int4",
+      "parameters": 6229760,
+      "stored_bytes": 3115136,
+      "quantization_overhead_bytes": 256,
+      "hutter_counted_twice_bytes": 6230272
+    }
+  },
+  "torch_version": "2.14.1+cu130",
+  "threads": 4,
+  "device": "cuda",
+  "cuda_device_name": "Tesla T4",
+  "seed": 20261212,
+  "steps_run": 4000,
+  "start_step": 16000,
+  "end_step": 20000,
+  "batch_size": 64,
+  "context": 256,
+  "tokens_seen_this_run": 65536000,
+  "base_lr": 0.0006,
+  "runtime_seconds": 1241.6029588249999,
+  "train_loss_nats_first10_mean": 0.8923886477947235,
+  "train_loss_nats_last10_mean": 0.8903134167194366,
+  "holdout_initial": {
+    "bytes_evaluated": 262144,
+    "cross_entropy_nats_per_byte": 0.9164724461734295,
+    "bits_per_byte": 1.3221902532057843
+  },
+  "holdout_final": {
+    "bytes_evaluated": 262144,
+    "cross_entropy_nats_per_byte": 0.9011468142271042,
+    "bits_per_byte": 1.3000800399983312
+  },
+  "checkpoint": "/content/drive/MyDrive/evie-ce-6m-final/checkpoint-evie-ce-6m-step20000.pt",
+  "checkpoint_bytes": 74800527,
+  "checkpoint_sha256": "42a36d39eaa70702d946ad3276dee9c791a14e8573b45ae153b876500903bec3",
+  "limitations": [
+    "float CPU inference, not fixed-point deterministic competition inference",
+    "holdout bpb is predictor cross-entropy, not a complete archive result",
+    "quantized accuracy not yet measured"
+  ]
+}
