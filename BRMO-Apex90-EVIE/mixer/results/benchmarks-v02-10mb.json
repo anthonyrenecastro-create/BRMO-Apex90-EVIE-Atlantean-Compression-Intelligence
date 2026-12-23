@@ -1,0 +1,146 @@
+[
+ {
+  "window": "enwik9-200m-10mb",
+  "config": "v0.1-default",
+  "args": [],
+  "input": 10000000,
+  "archive": 2394635,
+  "bpb": 1.9157,
+  "compress_s": 73.8,
+  "decompress_s": 73.6,
+  "exact": true,
+  "peak_rss_mb": 176.3
+ },
+ {
+  "window": "enwik9-200m-10mb",
+  "config": "dict-64k",
+  "args": [
+   "--dict",
+   "dict-64k.bin"
+  ],
+  "input": 10000000,
+  "archive": 2392044,
+  "bpb": 1.9136,
+  "compress_s": 68.3,
+  "decompress_s": 67.6,
+  "exact": true,
+  "peak_rss_mb": 194.0
+ },
+ {
+  "window": "enwik9-200m-10mb",
+  "config": "dict-256k",
+  "args": [
+   "--dict",
+   "dict-256k.bin"
+  ],
+  "input": 10000000,
+  "archive": 2411375,
+  "bpb": 1.9291,
+  "compress_s": 61.9,
+  "decompress_s": 60.4,
+  "exact": true,
+  "peak_rss_mb": 194.0
+ },
+ {
+  "window": "enwik9-200m-10mb",
+  "config": "xml",
+  "args": [
+   "--xml"
+  ],
+  "input": 10000000,
+  "archive": 2359097,
+  "bpb": 1.8873,
+  "compress_s": 75.4,
+  "decompress_s": 76.8,
+  "exact": true,
+  "peak_rss_mb": 200.9
+ },
+ {
+  "window": "enwik9-200m-10mb",
+  "config": "dict64k+xml",
+  "args": [
+   "--dict",
+   "dict-64k.bin",
+   "--xml"
+  ],
+  "input": 10000000,
+  "archive": 2400601,
+  "bpb": 1.9205,
+  "compress_s": 66.6,
+  "decompress_s": 66.0,
+  "exact": true,
+  "peak_rss_mb": 200.9
+ },
+ {
+  "window": "enwik9-500m-10mb",
+  "config": "v0.1-default",
+  "args": [],
+  "input": 10000000,
+  "archive": 806733,
+  "bpb": 0.6454,
+  "compress_s": 59.4,
+  "decompress_s": 60.2,
+  "exact": true,
+  "peak_rss_mb": 200.9
+ },
+ {
+  "window": "enwik9-500m-10mb",
+  "config": "dict-64k",
+  "args": [
+   "--dict",
+   "dict-64k.bin"
+  ],
+  "input": 10000000,
+  "archive": 756803,
+  "bpb": 0.6054,
+  "compress_s": 52.6,
+  "decompress_s": 54.6,
+  "exact": true,
+  "peak_rss_mb": 200.9
+ },
+ {
+  "window": "enwik9-500m-10mb",
+  "config": "dict-256k",
+  "args": [
+   "--dict",
+   "dict-256k.bin"
+  ],
+  "input": 10000000,
+  "archive": 755084,
+  "bpb": 0.6041,
+  "compress_s": 48.2,
+  "decompress_s": 48.7,
+  "exact": true,
+  "peak_rss_mb": 200.9
+ },
+ {
+  "window": "enwik9-500m-10mb",
+  "config": "xml",
+  "args": [
+   "--xml"
+  ],
+  "input": 10000000,
+  "archive": 784359,
+  "bpb": 0.6275,
+  "compress_s": 59.6,
+  "decompress_s": 61.8,
+  "exact": true,
+  "peak_rss_mb": 200.9
+ },
+ {
+  "window": "enwik9-500m-10mb",
+  "config": "dict64k+xml",
+  "args": [
+   "--dict",
+   "dict-64k.bin",
+   "--xml"
+  ],
+  "input": 10000000,
+  "archive": 756340,
+  "bpb": 0.6051,
+  "compress_s": 53.1,
+  "decompress_s": 52.7,
+  "exact": true,
+  "peak_rss_mb": 200.9
+ }
+]

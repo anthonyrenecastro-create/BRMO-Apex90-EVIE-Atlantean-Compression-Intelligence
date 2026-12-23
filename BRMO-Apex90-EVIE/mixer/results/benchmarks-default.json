@@ -1,0 +1,28 @@
+[
+  {
+    "label": "full-nosse-default-200m-10mb",
+    "offset": 200000000,
+    "size": 10000000,
+    "args": [],
+    "archive_bytes": 2394635,
+    "bpb": 1.915708,
+    "compress_s": 74.38,
+    "decompress_s": 75.49,
+    "peak_rss_mb_children_max": 166.1,
+    "sha256_exact": true,
+    "src_sha256": "4bf78df25cde18f9ceb4466fecd6646f169da40011b765fd346afca5eacf9f9e"
+  },
+  {
+    "label": "full-nosse-default-500m-10mb",
+    "offset": 500000000,
+    "size": 10000000,
+    "args": [],
+    "archive_bytes": 806733,
+    "bpb": 0.6453864,
+    "compress_s": 60.83,
+    "decompress_s": 62.05,
+    "peak_rss_mb_children_max": 166.1,
+    "sha256_exact": true,
+    "src_sha256": "17dfa1d4d228170583555711d5aab51a740475da194657f3db272a0b31a0d7af"
+  }
+]

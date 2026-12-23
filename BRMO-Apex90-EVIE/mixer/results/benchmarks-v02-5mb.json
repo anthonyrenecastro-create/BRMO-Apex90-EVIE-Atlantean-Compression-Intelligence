@@ -1,0 +1,232 @@
+[
+ {
+  "window": "enwik9-200m-5mb",
+  "config": "v0.1-default",
+  "args": [],
+  "input": 5000000,
+  "archive": 1271106,
+  "bpb": 2.0338,
+  "compress_s": 38.6,
+  "decompress_s": 38.4,
+  "exact": true,
+  "peak_rss_mb": 163.8
+ },
+ {
+  "window": "enwik9-200m-5mb",
+  "config": "dict-64k",
+  "args": [
+   "--dict",
+   "dict-64k.bin"
+  ],
+  "input": 5000000,
+  "archive": 1272485,
+  "bpb": 2.036,
+  "compress_s": 35.2,
+  "decompress_s": 35.1,
+  "exact": true,
+  "peak_rss_mb": 178.9
+ },
+ {
+  "window": "enwik9-200m-5mb",
+  "config": "dict-256k",
+  "args": [
+   "--dict",
+   "dict-256k.bin"
+  ],
+  "input": 5000000,
+  "archive": 1282379,
+  "bpb": 2.0518,
+  "compress_s": 32.2,
+  "decompress_s": 32.3,
+  "exact": true,
+  "peak_rss_mb": 178.9
+ },
+ {
+  "window": "enwik9-200m-5mb",
+  "config": "dict-1m",
+  "args": [
+   "--dict",
+   "dict-1m.bin"
+  ],
+  "input": 5000000,
+  "archive": 1281696,
+  "bpb": 2.0507,
+  "compress_s": 31.2,
+  "decompress_s": 30.9,
+  "exact": true,
+  "peak_rss_mb": 180.7
+ },
+ {
+  "window": "enwik9-200m-5mb",
+  "config": "xml",
+  "args": [
+   "--xml"
+  ],
+  "input": 5000000,
+  "archive": 1250916,
+  "bpb": 2.0015,
+  "compress_s": 39.2,
+  "decompress_s": 39.5,
+  "exact": true,
+  "peak_rss_mb": 181.5
+ },
+ {
+  "window": "enwik9-200m-5mb",
+  "config": "xml+numbers",
+  "args": [
+   "--xml-numbers"
+  ],
+  "input": 5000000,
+  "archive": 1254005,
+  "bpb": 2.0064,
+  "compress_s": 39.4,
+  "decompress_s": 39.5,
+  "exact": true,
+  "peak_rss_mb": 181.8
+ },
+ {
+  "window": "enwik9-200m-5mb",
+  "config": "dyn-dict",
+  "args": [
+   "--dyn-dict"
+  ],
+  "input": 5000000,
+  "archive": 1291572,
+  "bpb": 2.0665,
+  "compress_s": 32.9,
+  "decompress_s": 33.0,
+  "exact": true,
+  "peak_rss_mb": 181.8
+ },
+ {
+  "window": "enwik9-200m-5mb",
+  "config": "dict256k+xml",
+  "args": [
+   "--dict",
+   "dict-256k.bin",
+   "--xml"
+  ],
+  "input": 5000000,
+  "archive": 1287162,
+  "bpb": 2.0595,
+  "compress_s": 31.5,
+  "decompress_s": 31.5,
+  "exact": true,
+  "peak_rss_mb": 182.5
+ },
+ {
+  "window": "enwik9-500m-5mb",
+  "config": "v0.1-default",
+  "args": [],
+  "input": 5000000,
+  "archive": 401676,
+  "bpb": 0.6427,
+  "compress_s": 30.1,
+  "decompress_s": 30.3,
+  "exact": true,
+  "peak_rss_mb": 182.5
+ },
+ {
+  "window": "enwik9-500m-5mb",
+  "config": "dict-64k",
+  "args": [
+   "--dict",
+   "dict-64k.bin"
+  ],
+  "input": 5000000,
+  "archive": 377096,
+  "bpb": 0.6034,
+  "compress_s": 27.2,
+  "decompress_s": 26.4,
+  "exact": true,
+  "peak_rss_mb": 182.5
+ },
+ {
+  "window": "enwik9-500m-5mb",
+  "config": "dict-256k",
+  "args": [
+   "--dict",
+   "dict-256k.bin"
+  ],
+  "input": 5000000,
+  "archive": 375344,
+  "bpb": 0.6006,
+  "compress_s": 24.4,
+  "decompress_s": 24.8,
+  "exact": true,
+  "peak_rss_mb": 182.5
+ },
+ {
+  "window": "enwik9-500m-5mb",
+  "config": "dict-1m",
+  "args": [
+   "--dict",
+   "dict-1m.bin"
+  ],
+  "input": 5000000,
+  "archive": 376866,
+  "bpb": 0.603,
+  "compress_s": 24.2,
+  "decompress_s": 23.4,
+  "exact": true,
+  "peak_rss_mb": 182.5
+ },
+ {
+  "window": "enwik9-500m-5mb",
+  "config": "xml",
+  "args": [
+   "--xml"
+  ],
+  "input": 5000000,
+  "archive": 390011,
+  "bpb": 0.624,
+  "compress_s": 29.6,
+  "decompress_s": 29.8,
+  "exact": true,
+  "peak_rss_mb": 182.5
+ },
+ {
+  "window": "enwik9-500m-5mb",
+  "config": "xml+numbers",
+  "args": [
+   "--xml-numbers"
+  ],
+  "input": 5000000,
+  "archive": 392870,
+  "bpb": 0.6286,
+  "compress_s": 29.5,
+  "decompress_s": 29.0,
+  "exact": true,
+  "peak_rss_mb": 182.5
+ },
+ {
+  "window": "enwik9-500m-5mb",
+  "config": "dyn-dict",
+  "args": [
+   "--dyn-dict"
+  ],
+  "input": 5000000,
+  "archive": 385111,
+  "bpb": 0.6162,
+  "compress_s": 25.2,
+  "decompress_s": 25.2,
+  "exact": true,
+  "peak_rss_mb": 182.5
+ },
+ {
+  "window": "enwik9-500m-5mb",
+  "config": "dict256k+xml",
+  "args": [
+   "--dict",
+   "dict-256k.bin",
+   "--xml"
+  ],
+  "input": 5000000,
+  "archive": 378718,
+  "bpb": 0.6059,
+  "compress_s": 24.4,
+  "decompress_s": 23.9,
+  "exact": true,
+  "peak_rss_mb": 182.5
+ }
+]
